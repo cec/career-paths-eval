@@ -84,6 +84,9 @@
 <polyline fill="none" stroke="#16a34a" stroke-width="2.5" stroke-dasharray="6,4" stroke-linejoin="round" stroke-linecap="round" points="78.0,524.0 123.4,524.0 168.8,524.0 214.2,524.0 259.6,524.0 304.9,524.0 350.3,501.5 395.7,477.9 441.1,451.4 486.5,424.1 531.9,395.0 577.3,365.2 622.7,335.0 668.1,304.3 713.4,273.2 758.8,241.7 804.2,210.0 849.6,178.1 895.0,145.8"/>
 <circle cx="622.7" cy="335.0" r="3" fill="#16a34a" stroke="#ffffff" stroke-width="1"/>
 <circle cx="895.0" cy="145.8" r="4" fill="#16a34a" stroke="#ffffff" stroke-width="1.2"/>
+<polyline fill="none" stroke="#db2777" stroke-width="2.5" stroke-dasharray="3,3" stroke-linejoin="round" stroke-linecap="round" points="78.0,524.0 123.4,524.0 168.8,524.0 214.2,524.0 259.6,524.0 304.9,524.0 350.3,524.0 395.7,497.5 441.1,471.1 486.5,444.3 531.9,417.6 577.3,390.5 622.7,363.4 668.1,336.1 713.4,308.7 758.8,281.1 804.2,253.4 849.6,225.5 895.0,197.5"/>
+<circle cx="622.7" cy="363.4" r="3" fill="#db2777" stroke="#ffffff" stroke-width="1"/>
+<circle cx="895.0" cy="197.5" r="4" fill="#db2777" stroke="#ffffff" stroke-width="1.2"/>
 <polyline fill="none" stroke="#d97706" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="78.0,524.0 123.4,524.0 168.8,524.0 214.2,524.0 259.6,504.2 304.9,484.4 350.3,464.4 395.7,444.4 441.1,424.1 486.5,403.9 531.9,383.4 577.3,363.0 622.7,342.3 668.1,321.6 713.4,300.7 758.8,279.8 804.2,258.6 849.6,237.5 895.0,216.2"/>
 <circle cx="622.7" cy="342.3" r="3" fill="#d97706" stroke="#ffffff" stroke-width="1"/>
 <circle cx="895.0" cy="216.2" r="4" fill="#d97706" stroke="#ffffff" stroke-width="1.2"/>
@@ -97,8 +100,10 @@
 <text x="907" y="209.8" font-size="11.3" font-weight="600" fill="#b91c1c">Medicina FMH: 1,44M</text>
 <line x1="899" y1="188.3" x2="905" y2="225.8" stroke="#7c3aed" stroke-width="0.9" opacity="0.5"/>
 <text x="907" y="229.8" font-size="11.3" font-weight="600" fill="#7c3aed">Psicologia FSP: 1,35M</text>
-<line x1="899" y1="216.2" x2="905" y2="245.8" stroke="#d97706" stroke-width="0.9" opacity="0.5"/>
-<text x="907" y="249.8" font-size="11.3" font-weight="600" fill="#d97706">Insegnante SE: 1,24M</text>
+<line x1="899" y1="197.5" x2="905" y2="245.8" stroke="#db2777" stroke-width="0.9" opacity="0.5"/>
+<text x="907" y="249.8" font-size="11.3" font-weight="600" fill="#db2777">Liceo (SM2): 1,32M</text>
+<line x1="899" y1="216.2" x2="905" y2="265.8" stroke="#d97706" stroke-width="0.9" opacity="0.5"/>
+<text x="907" y="269.8" font-size="11.3" font-weight="600" fill="#d97706">Insegnante SE: 1,24M</text>
 <text x="78" y="578" font-size="10.2" fill="#64748b">Valori in CHF lordi reali (base 2026, 100% FTE). Esclusi tasse universitarie, costi formazione FSP (~44k), imposte, turni/picchetti medici e possibili incarichi parziali DFA.</text>
 <text x="1102" y="578" font-size="10" fill="#94a3b8" text-anchor="end">melat-uni-search · dic. 2026</text>
 </svg>

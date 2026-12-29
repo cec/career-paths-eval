@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Insegnante liceale (Scuole di maturità / SM2 — Sekundarstufe II / Gymnasium) — Ricerca Universitaria 2027</title>
+  <style>
+:root {
+  --bg: #f6f8fb;
+  --surface: #ffffff;
+  --surface-alt: #f0f4f9;
+  --text: #1b2430;
+  --muted: #526071;
+  --border: #d8e0ea;
+  --accent: #1d4f91;
+  --accent-soft: #e8f0fb;
+  --code-bg: #eef2f7;
+  --quote-bg: #f2f6fc;
+  --shadow: 0 2px 10px rgba(20, 35, 60, 0.06);
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(29, 79, 145, 0.28);
+}
+
+a:hover {
+  border-bottom-color: var(--accent);
+  background: rgba(29, 79, 145, 0.05);
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 1px 4px rgba(15, 25, 45, 0.04);
+}
+
+.topbar-inner {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 0.65rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.6rem;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--text);
+  margin-right: 0.85rem;
+  border: none;
+  letter-spacing: -0.01em;
+}
+
+.brand:hover { background: none; color: var(--accent); }
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.nav-links a {
+  border: none;
+  padding: 0.32rem 0.7rem;
+  border-radius: 6px;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--muted);
+  transition: background 0.15s, color 0.15s;
+}
+
+.nav-links a:hover {
+  background: var(--surface-alt);
+  color: var(--text);
+}
+
+.nav-links a.active {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.container {
+  max-width: 1220px;
+  margin: 1.75rem auto 3.5rem;
+  padding: 0 1.25rem;
+}
+
+article.doc {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 2.25rem 2.5rem;
+  box-shadow: var(--shadow);
+}
+
+h1 {
+  font-size: 1.95rem;
+  line-height: 1.25;
+  margin: 0 0 1rem;
+  color: #0f2138;
+  letter-spacing: -0.02em;
+  border-bottom: 2px solid var(--accent-soft);
+  padding-bottom: 0.65rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+  line-height: 1.3;
+  margin: 2.25rem 0 0.85rem;
+  color: #14335c;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: 4.5rem;
+}
+
+h3 {
+  font-size: 1.12rem;
+  line-height: 1.35;
+  margin: 1.65rem 0 0.6rem;
+  color: #1b2f4a;
+  scroll-margin-top: 4.5rem;
+}
+
+h4 {
+  font-size: 1rem;
+  margin: 1.25rem 0 0.45rem;
+  color: var(--muted);
+  scroll-margin-top: 4.5rem;
+}
+
+p {
+  margin: 0.65rem 0;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 1.85rem 0;
+}
+
+ul, ol {
+  margin: 0.55rem 0 0.85rem;
+  padding-left: 1.5rem;
+}
+
+li {
+  margin: 0.3rem 0;
+}
+
+li > ul, li > ol {
+  margin: 0.25rem 0 0.35rem;
+}
+
+blockquote {
+  margin: 1rem 0 1.2rem;
+  padding: 0.85rem 1.15rem;
+  background: var(--quote-bg);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 8px 8px 0;
+  color: #243447;
+  font-size: 0.95rem;
+}
+
+blockquote p {
+  margin: 0.3rem 0;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.87em;
+  background: var(--code-bg);
+  color: #1a3250;
+  padding: 0.12em 0.38em;
+  border-radius: 4px;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1rem 0 1.4rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  background: var(--surface);
+}
+
+thead th {
+  background: var(--surface-alt);
+  color: #132d50;
+  font-weight: 600;
+  text-align: left;
+  padding: 0.7rem 0.85rem;
+  border-bottom: 2px solid var(--border);
+  vertical-align: bottom;
+}
+
+tbody td {
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid #e6ecf3;
+  vertical-align: top;
+}
+
+tbody tr:nth-child(even) {
+  background: #fafbfd;
+}
+
+tbody tr:hover {
+  background: #f1f5fb;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+details.toc {
+  margin: 1.1rem 0 1.75rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.65rem 1rem;
+}
+
+details.toc summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: #14335c;
+  user-select: none;
+}
+
+details.toc ul {
+  margin: 0.6rem 0 0.2rem;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+}
+
+details.toc li {
+  margin: 0.2rem 0;
+}
+
+details.toc li.toc-h3 {
+  margin-left: 1.1rem;
+  font-size: 0.86rem;
+}
+
+details.toc a {
+  border: none;
+  color: var(--muted);
+}
+
+details.toc a:hover {
+  color: var(--accent);
+  background: none;
+  text-decoration: underline;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.25rem 1.35rem;
+  box-shadow: var(--shadow);
+  transition: transform 0.12s, border-color 0.15s;
+  color: var(--text);
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  background: var(--surface);
+}
+
+.card h3 {
+  margin: 0 0 0.45rem;
+  color: var(--accent);
+  font-size: 1.12rem;
+}
+
+.card p {
+  margin: 0 0 0.85rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+  flex: 1;
+}
+
+.card .badge {
+  align-self: flex-start;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+}
+
+.meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.75rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  margin: 1.25rem 0;
+  font-size: 0.9rem;
+}
+
+.meta-item strong {
+  display: block;
+  color: #14335c;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.15rem;
+}
+
+footer.doc-footer {
+  max-width: 1220px;
+  margin: 1.5rem auto 2.5rem;
+  padding: 0 1.25rem;
+  font-size: 0.83rem;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  article.doc { padding: 1.35rem 1.15rem; }
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.22rem; }
+  table { font-size: 0.82rem; }
+  thead th, tbody td { padding: 0.5rem 0.6rem; }
+}
+
+@media print {
+  body { background: #ffffff; font-size: 10pt; }
+  .topbar, details.toc { display: none !important; }
+  .container { max-width: none; margin: 0; padding: 0; }
+  article.doc { border: none; box-shadow: none; padding: 0; }
+  .table-wrap { overflow: visible; border: none; }
+  table { font-size: 8.5pt; }
+  a { color: #000000; border: none; }
+  h2, h3 { page-break-after: avoid; }
+  tr { page-break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+  <nav class="topbar"><div class="topbar-inner"><a class="brand" href="../index.html">Ricerca Universitaria 2027</a><div class="nav-links"><a href="../index.html" class="">Indice</a><a href="../shortlist.html">Shortlist</a><a href="../ritorno-economico.html">Ritorno economico</a><a href="psicologia-neuropsicologia.html">Psicologia</a><a href="diritto.html">Diritto</a><a href="medicina-neuropsicologia.html">Medicina</a><a href="insegnante-scuola-elementare-ticino.html">DFA Locarno</a><a href="farmacia.html">Farmacia</a><a href="insegnante-liceale.html" class="active">Liceo (SM2)</a><a href="../rankings.html">Ranking</a></div></div></nav>
+  <main class="container">
+    <article class="doc">
+      <h1 id="insegnante-liceale-scuole-di-maturita-sm2-sekundarstufe-ii-gymnasium">Insegnante liceale (Scuole di maturità / SM2 — <em>Sekundarstufe II</em> / <em>Gymnasium</em>)</h1>
+
+<details class="toc">
+<summary>Indice della pagina</summary>
+<ul>
+<li><a href="#1-panoramica-del-percorso-e-abilitazione-sm2-cdpe-edk">1. Panoramica del percorso e abilitazione SM2 (CDPE/EDK)</a></li>
+<li class="toc-h3"><a href="#fase-1-formazione-disciplinare-universitaria-5-anni-300-ects">Fase 1 — Formazione disciplinare universitaria (5 anni, 300 ECTS)</a></li>
+<li class="toc-h3"><a href="#sinergie-con-gli-altri-percorsi-del-progetto">Sinergie con gli altri percorsi del progetto</a></li>
+<li class="toc-h3"><a href="#fase-2-abilitazione-pedagogica-sm2-60-ects-riconosciuta-cdpe-edk">Fase 2 — Abilitazione pedagogica SM2 (60 ECTS, riconosciuta CDPE/EDK)</a></li>
+<li><a href="#2-valutazione-universita-per-il-master-disciplinare">2. Valutazione università per il Master disciplinare</a></li>
+<li class="toc-h3"><a href="#nota-di-contesto-eccellenze-svizzero-tedesche-bachelor-in-tedesco">Nota di contesto — Eccellenze svizzero-tedesche (Bachelor in tedesco)</a></li>
+<li class="toc-h3"><a href="#scheda-descrittiva-istituti-di-abilitazione-pedagogica-sm2-senza-ranking-universitari">Scheda descrittiva — Istituti di abilitazione pedagogica SM2 (senza ranking universitari)</a></li>
+<li><a href="#3-riepilogo-dei-ranking-utilizzati">3. Riepilogo dei ranking utilizzati</a></li>
+<li><a href="#4-proiezione-salariale-fase-di-abilitazione-sm2-e-primi-3-anni-post-abilitazione">4. Proiezione salariale — Fase di abilitazione SM2 e primi 3 anni post-abilitazione</a></li>
+<li class="toc-h3"><a href="#classificazioni-ufficiali-verificate">Classificazioni ufficiali verificate</a></li>
+<li class="toc-h3"><a href="#tabella-comparativa-stipendi-chf-lordo-annuo-100-fte-13-mensilita">Tabella comparativa stipendi (CHF lordo annuo, 100% FTE, 13 mensilità)</a></li>
+<li class="toc-h3"><a href="#note-operative-cruciali-sugli-stipendi-20262027">Note operative cruciali sugli stipendi 2026–2027</a></li>
+<li><a href="#5-fonti-e-scadenze-chiave-per-l-a-a-2027-2028">5. Fonti e scadenze chiave per l&#x27;a.a. 2027/2028</a></li>
+<li class="toc-h3"><a href="#scadenze-di-ammissione">Scadenze di ammissione</a></li>
+<li class="toc-h3"><a href="#fonti-principali-verificate">Fonti principali verificate</a></li>
+</ul>
+</details>
+
+<blockquote>
+<p><strong>Ultimo aggiornamento:</strong> 29 dicembre 2026<br><strong>Inizio previsto degli studi universitari:</strong> autunno 2027 (a.a. 2027/2028)<br><strong>Paesi/regioni per il percorso universitario:</strong> Svizzera, Italia / UE (con priorità linguistica <strong>1ª Italiano, 2ª Inglese, 3ª Francese</strong>)<br><strong>Cantoni di abilitazione e mercato del lavoro di riferimento:</strong> <strong>Canton Ticino</strong> e <strong>Canton Berna</strong><br><strong>Budget / tasse:</strong> da valutare in una fase successiva (tasse di riferimento riportate a titolo informativo ove disponibili)</p>
+</blockquote>
+
+<hr>
+
+<h2 id="1-panoramica-del-percorso-e-abilitazione-sm2-cdpe-edk">1. Panoramica del percorso e abilitazione SM2 (CDPE/EDK)</h2>
+
+<p>Il percorso per insegnare nei licei e nelle scuole di maturità svizzere (<strong>SM2 / <em>Sekundarstufe II</em> / <em>Gymnasium</em></strong>, fascia 15–19 anni) si articola in <strong>due fasi distinte</strong> riconosciute a livello intercantonale dalla <strong>CDPE/EDK</strong> (<em>Conferenza delle direttrici e dei direttori cantonali della pubblica educazione</em>):</p>
+
+<h3 id="fase-1-formazione-disciplinare-universitaria-5-anni-300-ects">Fase 1 — Formazione disciplinare universitaria (5 anni, 300 ECTS)</h3>
+
+<ul>
+<li><strong>Bachelor universitario (180 ECTS, 3 anni)</strong> + <strong>Master universitario (120 ECTS, 2 anni; in alcuni casi 90 ECTS)</strong> nella materia d'insegnamento scelta, conseguito in Svizzera oppure in Italia/UE con titolo riconosciuto equivalente.
+</li>
+<li><strong>Requisiti ECTS per la 1ª materia:</strong> secondo i regolamenti CDPE/EDK e i criteri del <strong>DFA/ASP SUPSI di Locarno</strong>, occorre un Master universitario nella disciplina e almeno <strong>150 ECTS complessivi nella materia</strong> (tra Bachelor, Master ed eventuale dottorato/post-diploma) con copertura degli ambiti disciplinari previsti dal Piano quadro CDPE. Presso <strong>HEP-BEJUNE</strong> la soglia minima indicata per la filiera C (DEEM) è di <strong>120 ECTS</strong> nella disciplina (di cui almeno 30 a livello Master), con requisiti specifici per economia, diritto, psicologia e pedagogia.
+</li>
+<li><strong>Ruolo strategico della 2ª materia (<em>Minor</em>):</strong> in Svizzera la maggior parte dei licei preferisce docenti abilitati su <strong>due materie</strong> (che facilitano enormemente il raggiungimento di un incarico vicino al 100%). La seconda materia può essere strutturata già nel Bachelor/Master (es. <em>Major/Minor</em>) oppure aggiunta in seguito come <strong>diploma d'estensione</strong> (tipicamente 17–37+ ECTS di formazione disciplinare/didattica aggiuntiva secondo l'ateneo e le direttive CDPE).
+</li>
+</ul>
+
+<h3 id="sinergie-con-gli-altri-percorsi-del-progetto">Sinergie con gli altri percorsi del progetto</h3>
+
+<p>Se non si desidera decidere immediatamente se dedicarsi alla scuola o alla libera professione/clinica/industria, tre lauree già analizzate nel progetto offrono una <strong>doppia opzione concreta</strong> verso l'insegnamento liceale:</p>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Percorso parallelo del progetto</th><th>Possibile materia liceale SM2</th><th>Condizione chiave da verificare</th></tr></thead>
+<tbody>
+<tr><td><a href="diritto.html">Diritto</a></td><td><strong>Economia e diritto</strong> (<em>Wirtschaft und Recht</em>)</td><td>Integrare sufficienti crediti in <strong>economia politica/aziendale</strong> oltre al diritto (requisiti specifici DFA/HEP/PHBern e CDPE).</td></tr>
+<tr><td><a href="psicologia-neuropsicologia.html">Psicologia (con Master in Neuropsicologia)</a></td><td><strong>Psicologia e pedagogia</strong> (opzione complementare nei licei)</td><td>Verificare i crediti minimi di <strong>pedagogia/filosofia</strong> richiesti dal regolamento d'ammissione dell'ASP/DFA e la disponibilità di posti (materia a domanda limitata).</td></tr>
+<tr><td><a href="farmacia.html">Farmacia (Farmacista)</a> / Scienze</td><td><strong>Chimica</strong> o <strong>Biologia</strong></td><td>Controllare preventivamente l'equivalenza e il volume di ECTS puramente disciplinari (es. chimica generale/organica/fisica o biologia molecolare/ecologia) riconosciuti dalla CDPE per il diploma SM2.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="fase-2-abilitazione-pedagogica-sm2-60-ects-riconosciuta-cdpe-edk">Fase 2 — Abilitazione pedagogica SM2 (60 ECTS, riconosciuta CDPE/EDK)</h3>
+
+<ul>
+<li><strong>Distinzione fondamentale al DFA/ASP SUPSI di Locarno:</strong>
+
+<ul>
+<li><em>Master of Arts SUPSI in insegnamento per il livello secondario I</em> → abilita alle <strong>scuole medie</strong> (11–15 anni).
+</li>
+<li><strong><em>Diploma d'insegnamento per le scuole di maturità</em></strong> (SM2 / SMS) → abilita ai <strong>licei e alle scuole cantonali di commercio</strong> (15–19 anni).
+</li>
+</ul></li>
+<li><strong>Volume e durata:</strong> <strong>60 ECTS</strong> articolati in didattica disciplinare (min. 10 ECTS per materia secondo CDPE), scienze dell'educazione, pratica professionale in classe e ricerca educativa. Durata tipica: <strong>1 anno a tempo pieno (2 semestri)</strong> oppure <strong>2 anni (fino a 3 anni max al DFA, fino a 7 semestri alla PHBern) in modalità <em>part-time</em> / parallela al lavoro</strong>.
+</li>
+<li><strong>Riconoscimento intercantonale:</strong> il diploma SM2 rilasciato da DFA/ASP SUPSI, PHBern o HEP-BEJUNE è riconosciuto a livello svizzero dalla <strong>CDPE/EDK</strong>.
+</li>
+</ul>
+
+<blockquote>
+<p>[!WARNING] <strong>Vincolo linguistico critico per il Canton Berna</strong><br>L'ordine di preferenza personale è <strong>Italiano (1ª) &gt; Inglese (2ª) &gt; Francese (3ª)</strong>. Tuttavia, per essere ammessi all'abilitazione e <strong>insegnare nei licei del Canton Berna</strong>, è obbligatorio un livello <strong>C2</strong> (o C1–C2 secondo istituto/materia) nella lingua d'insegnamento cantonale:</p>
+
+<ul>
+<li><strong>Tedesco C2</strong> (C1–C2 per PHBern) per i licei germanofoni della città e del cantone di Berna.
+</li>
+<li><strong>Francese C2</strong> per <strong>HEP-BEJUNE</strong> e i licei francofoni del <strong>Giura bernese / Bienne (<em>Biel/Bienne</em>)</strong>.
+</li>
+</ul>
+
+<p>Senza una padronanza C2 in tedesco o francese, il mercato naturale di riferimento per un profilo italofono rimane il <strong>Canton Ticino</strong> (oppure l'insegnamento dell'italiano/inglese come lingua seconda in un altro cantone, che richiede comunque padronanza operativa alta nella lingua scolastica locale).</p>
+</blockquote>
+
+<hr>
+
+<h2 id="2-valutazione-universita-per-il-master-disciplinare">2. Valutazione università per il Master disciplinare</h2>
+
+<p>Poiché la materia d'insegnamento non è ancora stata scelta, la tabella seguente confronta i principali <strong>atenei multidisciplinari</strong> accessibili in <strong>italiano, inglese o francese</strong> (con preferenza <strong>IT &gt; EN &gt; FR</strong>). Per il contesto generale si riportano <strong>QS World University Rankings 2027</strong>, <strong>THE World University Rankings 2026</strong> e <strong>ShanghaiRanking ARWU 2026</strong>; come indicatore per macro-area disciplinare si riportano i <strong>QS World University Rankings by Broad Subject Area 2026</strong> (<em>Arts &amp; Humanities</em>, <em>Natural Sciences</em>, <em>Social Sciences &amp; Management</em>).</p>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Università</th><th>Paese/Città</th><th>Programma</th><th>Ranking materia</th><th>Ranking generale</th><th>Fonte e anno</th><th>Lingua</th><th>Note chiave</th></tr></thead>
+<tbody>
+<tr><td><strong>Sorbonne Université</strong></td><td>Francia / Parigi</td><td><em>Licence</em> (180 ECTS) + <em>Master</em> (120 ECTS) — Lettere, Lingue, Storia, Scienze naturali, Matematica, Fisica, Chimica, Biologia</td><td>QS <em>Natural Sciences</em> <strong>#13</strong>; <em>Arts &amp; Humanities</em> top 50–52 <em>(riferimento distinto: Paris 1 Panthéon-Sorbonne <code>#18</code>)</em>; <em>Social Sciences &amp; Mgmt</em> <code>N/D</code></td><td>QS WUR 2027: <strong>#73</strong><br>THE 2026: <strong>#76</strong><br>ARWU 2026: <strong>#55</strong></td><td>QS Broad 2026, QS WUR 2027, THE 2026, ARWU 2026</td><td>FR</td><td>Eccellenza assoluta in scienze naturali e umanistiche in francese. <strong>Attenzione:</strong> distinta da <em>Paris 1 Panthéon-Sorbonne</em> (QS WUR 2027 <code>=246</code>, più forte in diritto/economia/scienze umane). Dopo l'ed. 2026 ha annunciato il ritiro dalla fornitura dati a THE. Accesso L1 via <strong>Parcoursup</strong>.</td></tr>
+<tr><td><strong>Università di Bologna (Alma Mater Studiorum)</strong></td><td>Italia / Bologna</td><td>Laurea triennale + Magistrale (300 ECTS) — gamma completa di materie liceali (Lettere, Lingue, Storia, Filosofia, Matematica, Fisica, Biologia, Chimica, Economia, Diritto)</td><td>QS <em>Arts &amp; Humanities</em> <strong>#49</strong>; <em>Social Sciences &amp; Mgmt</em> <strong>#64</strong>; <em>Natural Sciences</em> <strong>=103</strong></td><td>QS WUR 2027: <strong>=123</strong><br>THE 2026: <strong>#130</strong><br>ARWU 2026: <strong>201–300</strong></td><td>QS Broad 2026, QS WUR 2027, THE 2026, ARWU 2026</td><td>IT / EN</td><td>Miglior compromesso <strong>italofono multidisciplinare</strong> per varietà di materie liceali, reputazione internazionale e costi contenuti. Ideale se si punta a 1ª + 2ª materia o a lauree in italiano/inglese.</td></tr>
+<tr><td><strong>Sapienza Università di Roma</strong></td><td>Italia / Roma</td><td>Laurea triennale + Magistrale (300 ECTS) — copertura completa umanistica, scientifica, economico-giuridica</td><td>QS <em>Natural Sciences</em> <strong>#44</strong>; <em>Arts &amp; Humanities</em>: <code>N/D</code> macro-area <em>(eccellenze singole: Classics <code>#1</code>, Archaeology <code>#7</code>, History of Art <code>#7</code>)</em>; <em>Social Sciences &amp; Mgmt</em> <code>N/D</code></td><td>QS WUR 2027: <strong>=111</strong><br>THE 2026: <strong>=170</strong><br>ARWU 2026: <strong>151–200</strong> <em>(1ª in Italia ex aequo)</em></td><td>QS Broad 2026, QS WUR 2027, THE 2026, ARWU 2026</td><td>IT / EN</td><td>Ateneo italiano n. 1 in QS WUR 2027 e ARWU 2026 (ex aequo con Padova). Riferimento assoluto per <strong>Lettere classiche/storia/storia dell'arte</strong> e <strong>Fisica/Scienze naturali</strong>.</td></tr>
+<tr><td><strong>Université de Genève (UNIGE)</strong></td><td>Svizzera / Ginevra</td><td><em>Bachelor</em> (180) + <em>Master</em> (120) — Lettere, Lingue moderne, Storia, Filosofia, Biologia, Chimica, Fisica, Matematica, Scienze sociali, Economia, Diritto</td><td>QS <em>Arts &amp; Humanities</em> <strong>=124</strong>; <em>Natural Sciences</em> <strong>=151</strong>; <em>Social Sciences &amp; Mgmt</em> <strong>=238</strong></td><td>QS WUR 2027: <strong>#168</strong><br>THE 2026: <strong>=163</strong><br>ARWU 2026: <strong>#55</strong></td><td>QS Broad 2026, QS WUR 2027, THE 2026, ARWU 2026</td><td>FR <em>(alcuni Master EN)</em></td><td>Miglior ateneo svizzero francofono nei ranking globali di ricerca (ARWU <code>#55</code>). Ottima compatibilità con le tabelle ECTS <strong>CDPE/DFA</strong> e possibilità di conseguire un <em>Minor</em> o studiare lingue/scienze in ambiente internazionale.</td></tr>
+<tr><td><strong>Università di Padova (UniPD)</strong></td><td>Italia / Padova</td><td>Laurea triennale + Magistrale (300 ECTS) — tutte le principali materie liceali (incl. Psicologia, Biologia, Fisica, Geologia, Lettere, Storia, Matematica)</td><td>QS <em>Natural Sciences</em> <strong>#111</strong>; <em>Arts &amp; Humanities</em> <strong>#138</strong>; <em>Social Sciences &amp; Mgmt</em> <strong>#228</strong></td><td>QS WUR 2027: <strong>#204</strong><br>THE 2026: <strong>201–250</strong><br>ARWU 2026: <strong>151–200</strong></td><td>QS Broad 2026, QS WUR 2027, THE 2026, ARWU 2026</td><td>IT / EN</td><td>Eccellente alternativa italofona (più vicina al Ticino rispetto a Roma), fortissima in <strong>Scienze naturali/Terra</strong>, <strong>Psicologia</strong> (THE Psychology top 100) e <strong>Lettere/Storia</strong>.</td></tr>
+<tr><td><strong>Université de Lausanne (UNIL)</strong></td><td>Svizzera / Losanna</td><td><em>Bachelor</em> (180) + <em>Master</em> (120) — Lettere, Lingue, Storia, Geografia/Geoscienze, Biologia, Economia (HEC), Diritto, Scienze sociali</td><td>QS Broad Subject Area (dato aggregato): <code>N/D</code> <em>(punti di forza verificati: HEC/Business, Law, Sociology, Life Sciences)</em></td><td>QS WUR 2027: <strong>=233</strong><br>THE 2026: <strong>=129</strong><br>ARWU 2026: <strong>201–300</strong></td><td>QS WUR 2027, THE 2026, ARWU 2026</td><td>FR <em>(diversi Master EN)</em></td><td>Forte posizionamento in <strong>THE 2026</strong> (<code>=129</code>, davanti a UNIGE). Ottimo per <strong>Biologia/Geoscienze</strong>, <strong>Economia/Diritto</strong> e <strong>Lettere</strong> in Svizzera romanda; collegamento diretto con la formazione pedagogica romanda (HEP Vaud).</td></tr>
+<tr><td><strong>Università degli Studi di Milano (La Statale)</strong></td><td>Italia / Milano</td><td>Laurea triennale + Magistrale (300 ECTS) — ampia offerta umanistica, scientifica, giuridica ed economica</td><td>QS Broad: <em>Life Sciences &amp; Medicine</em> <strong>#76</strong> <em>(contesto)</em>; singoli punti di forza: <em>Philosophy</em> <code>51–100</code>, <em>Sociology</em> <code>#93</code>; <em>A&amp;H / NS / SS&amp;M</em> aggregati <code>N/D</code></td><td>QS WUR 2027: <strong>#270</strong><br>THE 2026: <strong>301–350</strong><br>ARWU 2026: <strong>201–300</strong></td><td>QS Broad 2026, QS WUR 2027, THE 2026, ARWU 2026</td><td>IT / EN</td><td>Scelta molto pratica per vicinanza geografica al <strong>Canton Ticino</strong> (possibile pendolarismo o facile rientro). Ottima copertura per <strong>Filosofia, Lettere, Chimica/Biologia/Farmacia</strong> e <strong>Diritto</strong>.</td></tr>
+<tr><td><strong>Università della Svizzera italiana (USI)</strong></td><td>Svizzera / Lugano</td><td><em>Bachelor</em> (180) + <em>Master</em> (120) — <strong>solo per materie coperte</strong>: <em>Lingua, letteratura e civiltà italiana</em>, <em>Scienze economiche / Economics</em>, <em>Informatica / Data Science</em></td><td>QS Broad Subject Area: <code>N/D</code> <em>(ateneo giovane e specialistico, non copre le facoltà classiche complete)</em></td><td>QS WUR 2027: <strong>=456</strong><br>THE 2026: <strong>251–300</strong><br>ARWU 2026: <strong>601–700</strong></td><td>QS WUR 2027, THE 2026, ARWU 2026</td><td>IT / EN</td><td>Unica università <strong>italofona in Svizzera</strong>, con grande vantaggio territoriale per un futuro accesso al <strong>DFA di Locarno</strong>. <strong>Limite:</strong> non offre Biologia, Chimica, Fisica, Matematica pura, Storia o Lingue straniere (francese/tedesco/inglese). Ideale per <strong>Italiano</strong>, <strong>Economia</strong> o <strong>Informatica</strong>.</td></tr>
+<tr><td><strong>Université de Fribourg (UNIFR)</strong></td><td>Svizzera / Friburgo</td><td><em>Bachelor</em> (180) + <em>Master</em> (120) — Lettere, Lingue, Storia, Diritto, Economia, Psicologia, Biologia, Chimica, Fisica, Matematica, Informatica</td><td>QS Broad Subject Area: <code>N/D</code> <em>(struttura di piccole dimensioni penalizzata nei ranking bibliometrici)</em></td><td>QS WUR 2027: <strong>=670</strong><br>THE 2026: <strong>401–450</strong><br>ARWU 2026: <strong>901–1000</strong></td><td>QS WUR 2027, THE 2026, ARWU 2026</td><td>FR <em>(o bilingue FR/DE)</em></td><td><strong>Vantaggio strategico unico:</strong> università bilingue FR/DE vicina a <strong>Berna</strong>; ottima per consolidare una <strong>2ª lingua nazionale</strong> (francese o tedesco) e conseguire doppie discipline (<em>Major/Minor</em>) compatibili sia con <strong>HEP-BEJUNE</strong> sia con <strong>PHBern</strong>.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="nota-di-contesto-eccellenze-svizzero-tedesche-bachelor-in-tedesco">Nota di contesto — Eccellenze svizzero-tedesche (Bachelor in tedesco)</h3>
+
+<p>Gli atenei svizzero-tedeschi non rientrano nella tabella principale per il vincolo linguistico (<strong>tedesco richiesto al Bachelor</strong>), ma restano i vertici assoluti svizzeri per ricerca e reputazione accademica (e molti offrono Master in inglese):</p>
+
+<ul>
+<li><strong>ETH Zürich</strong> — QS WUR 2027: <strong><code>=8</code></strong> · THE 2026: <strong><code>#11</code></strong> · ARWU 2026: <strong><code>#19</code></strong> <em>(riferimento mondiale per Matematica, Fisica, Chimica, Biologia, Informatica; offre anche il Lehrdiplom proprio)</em>.
+</li>
+<li><strong>University of Zurich (UZH)</strong> — QS WUR 2027: <strong><code>=98</code></strong> · THE 2026: <strong><code>N/D</code></strong> <em>(ritiro volontario dalla classifica THE)</em> · ARWU 2026: <strong><code>#65</code></strong>.
+</li>
+<li><strong>University of Basel (UNIBAS)</strong> — QS WUR 2027: <strong><code>=150</code></strong> · THE 2026: <strong><code>#120</code></strong> · ARWU 2026: <strong><code>#91</code></strong>.
+</li>
+<li><strong>University of Bern (UNIBE)</strong> — QS WUR 2027: <strong><code>=191</code></strong> · THE 2026: <strong><code>#108</code></strong> · ARWU 2026: <strong><code>101–150</code></strong> <em>(partner naturale della PHBern per il percorso integrato/parallelo verso il LDM nel Canton Berna)</em>.
+</li>
+</ul>
+
+<hr>
+
+<h3 id="scheda-descrittiva-istituti-di-abilitazione-pedagogica-sm2-senza-ranking-universitari">Scheda descrittiva — Istituti di abilitazione pedagogica SM2 <em>(senza ranking universitari)</em></h3>
+
+<p>Gli istituti pedagogici (<strong>ASP / DFA / PH / HEP</strong>) non vengono valutati tramite ranking universitari globali di ricerca: la scelta dipende dal <strong>cantone d'insegnamento</strong>, dalla <strong>lingua</strong> e dalla <strong>riconoscibilità CDPE/EDK</strong>.</p>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Istituto</th><th>Sede / Cantone</th><th>Titolo esatto SM2 (CDPE/EDK)</th><th>Crediti e durata</th><th>Requisiti d'ammissione e lingue</th><th>Tasse indicative e scadenze</th></tr></thead>
+<tbody>
+<tr><td><strong>DFA/ASP SUPSI</strong></td><td>Locarno (Stabile A), <strong>Canton Ticino</strong></td><td><strong><em>Diploma d'insegnamento per le scuole di maturità</em></strong> (SMS / licei e scuole cantonali di commercio)</td><td><strong>60 ECTS</strong> — modalità <em>part-time</em> (<strong>da 1 anno</strong>, estendibile fino a <strong>3 anni</strong> max)</td><td>Master universitario (90–120 ECTS) + <strong>almeno 150 ECTS</strong> nella disciplina (Bachelor + Master + eventuale post-diploma). <strong>Italiano</strong>; certificazioni C1/C2 per le lingue insegnate. <strong>Numero programmato</strong>; <strong>non</strong> è ammessa l'ammissione su dossier. Possibilità di valutare un incarico in servizio in parallelo (da verificare annualmente con DECS/DFA).</td><td>Da a.a. <strong>2027/2028</strong>: <strong>CHF 1'000/sem.</strong> (residenti CH / ASUP) · <strong>CHF 2'000/sem.</strong> (altri). Iscrizione tipica: metà nov. – <strong>17 febbraio 2027</strong> (avvio set. 2027).</td></tr>
+<tr><td><strong>PHBern (<em>Institut Sekundarstufe II</em>)</strong></td><td>Berna, <strong>Canton Berna</strong></td><td><strong><em>Lehrdiplom für Maturitätsschulen (LDM)</em></strong></td><td><strong>60 ECTS</strong> — tempo pieno (<strong>2 semestri</strong>) o <em>part-time</em> / <em>berufsbegleitend</em> (fino a <strong>7 semestri</strong>)</td><td>Master universitario consecutivo (o parallelo al Master UNIBE) in 1 o 2 materie liceali riconosciute. <strong>Tedesco C1–C2</strong> obbligatorio (per non germanofoni / titoli non in tedesco); <strong>C2</strong> nella lingua seconda insegnata (da depositare al più tardi prima del diploma).</td><td><strong>CHF 750/sem.</strong> (residenti CH, + tasse amministrative). Scadenze tipiche: <strong>31 marzo</strong> (sem. autunnale) · <strong>31 ottobre</strong> (sem. primaverile). Verificare date esatte per singola materia su <code>phbern.ch</code>.</td></tr>
+<tr><td><strong>HEP-BEJUNE</strong></td><td>Bienne / La Chaux-de-Fonds / Porrentruy (<strong>BE francofono</strong>, JU, NE)</td><td><strong><em>DEEM — Diplôme d'enseignement pour les écoles de maturité</em></strong> (<em>Filière C</em>, Secondaire II)</td><td><strong>60 ECTS</strong> — tempo pieno (<strong>2 semestri</strong>) o <em>part-time</em> (<strong>2 anni</strong>)</td><td>Master universitario nella disciplina + <strong>≥120 ECTS</strong> disciplinari (di cui <strong>≥30 a livello Master</strong>; criteri specifici per economia, diritto, psicologia e pedagogia). <strong>Francese C2</strong> (esame d'ammissione salvo maturità svizzera francofona); certificato <strong>C2</strong> per lingua seconda entro il <strong>15 agosto</strong> precedente l'avvio.</td><td>Finestra d'iscrizione annuale: <strong>1° novembre – 31 gennaio</strong> precedente il rientro autunnale. Tasse semestrali esatte: <code>Non verificato</code> (verificare su <code>hep-bejune.ch</code>).</td></tr>
+</tbody>
+</table>
+</div>
+
+<hr>
+
+<h2 id="3-riepilogo-dei-ranking-utilizzati">3. Riepilogo dei ranking utilizzati</h2>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Sistema di ranking</th><th>Edizione / Anno</th><th>Categoria esatta valutata</th><th>Nota metodologica sintetica</th><th>Avvertenze e limiti d'uso</th><th>URL fonte ufficiale</th></tr></thead>
+<tbody>
+<tr><td><strong>QS World University Rankings (generale)</strong></td><td><strong>2027</strong> <em>(pubbl. giu. 2026)</em></td><td>Ranking generale d'ateneo</td><td>Reputazione accademica, reputazione presso datori di lavoro, citazioni per docente, rapporto docenti/studenti, internazionalizzazione, rete di ricerca globale e sostenibilità.</td><td>Usato come contesto trasversale perché la materia liceale non è ancora selezionata.</td><td><a href="https://www.topuniversities.com/world-university-rankings" target="_blank" rel="noopener noreferrer">topuniversities.com</a></td></tr>
+<tr><td><strong>QS World University Rankings by Subject — Broad Areas</strong></td><td><strong>2026</strong></td><td><em>Arts &amp; Humanities</em>, <em>Natural Sciences</em>, <em>Social Sciences &amp; Management</em></td><td>5 indicatori (Scopus): <em>Academic Reputation</em>, <em>Employer Reputation</em>, <em>Citations per Paper</em>, <em>H-index</em>, <em>International Research Network (IRN)</em> con pesi ricalibrati per macro-area.</td><td>Macro-aree molto ampie: quando sarà scelta la materia esatta (es. Matematica, Biologia, Storia, Italiano), occorrerà incrociare le <strong>classifiche per singola disciplina</strong>. Alcuni atenei piccoli (USI, UNIFR) o aggregati non hanno rank pubblico per macro-area (<code>N/D</code>).</td><td><a href="https://www.topuniversities.com/subject-rankings" target="_blank" rel="noopener noreferrer">topuniversities.com/subject-rankings</a></td></tr>
+<tr><td><strong>Times Higher Education (THE) WUR</strong></td><td><strong>2026</strong></td><td>Ranking generale d'ateneo</td><td>18 indicatori su 5 pilastri: <em>Teaching</em>, <em>Research Environment</em>, <em>Research Quality</em>, <em>International Outlook</em>, <em>Industry</em>.</td><td><strong>UZH</strong> non partecipa volontariamente a THE. <strong>Sorbonne Université</strong> compare al <code>#76</code> nell'ed. 2026 ma ha annunciato il ritiro dalla condivisione dati per i cicli successivi.</td><td><a href="https://www.timeshighereducation.com" target="_blank" rel="noopener noreferrer">timeshighereducation.com</a></td></tr>
+<tr><td><strong>ShanghaiRanking ARWU</strong></td><td><strong>2026</strong></td><td>Ranking generale d'ateneo</td><td>Indicatori bibliometrici e di eccellenza pura: premi Nobel/Fields (alumni e staff), <em>Highly Cited Researchers</em>, pubblicazioni su <em>Nature/Science</em>, citazioni Web of Science, output pro capite.</td><td>Penalizza strutturalmente gli atenei di piccole dimensioni (USI, UNIFR) e le facoltà umanistiche/giuridiche non anglofone.</td><td><a href="https://www.shanghairanking.com" target="_blank" rel="noopener noreferrer">shanghairanking.com</a></td></tr>
+</tbody>
+</table>
+</div>
+
+<p><em>Nota trasversale:</em> nessun ranking internazionale misura la qualità della preparazione didattica SM2, l'allineamento ai programmi liceali svizzeri né il riconoscimento <strong>CDPE/EDK</strong>.</p>
+
+<hr>
+
+<h2 id="4-proiezione-salariale-fase-di-abilitazione-sm2-e-primi-3-anni-post-abilitazione">4. Proiezione salariale — Fase di abilitazione SM2 e primi 3 anni post-abilitazione</h2>
+
+<p>Tutti i valori riportati sono <strong>lordi annui in CHF</strong>, riferiti a un grado d'occupazione del <strong>100% (FTE)</strong> e ripartiti su <strong>13 mensilità</strong> (escluse indennità familiari/sociali e deduzioni sociali/fiscali).</p>
+
+<h3 id="classificazioni-ufficiali-verificate">Classificazioni ufficiali verificate</h3>
+
+<ul>
+<li><strong>Canton Ticino</strong> (<a href="https://www.ti.ch" target="_blank" rel="noopener noreferrer"><code>RL 173.310</code></a> <em>Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato</em>, ed. vigente; scala stipendi ufficiale valida dal <strong>01.01.2026</strong>, verificata su <a href="https://github.com/cec/career-paths-eval/blob/main/scala_stipendi_ticino_2026.pdf" target="_blank" rel="noopener noreferrer"><code>scala_stipendi_ticino_2026.pdf</code></a>):
+
+<ul>
+<li><strong>Docente SMS</strong> (<em>Scuola media superiore</em> — licei e scuole cantonali di commercio): <strong>Classe 10</strong> <em>(docente di musica strumentale: Classe 9; vicedirettore SMS: Classe 11; direttore FD SMS: Classe 13)</em>.
+</li>
+<li><strong>Riduzione durante formazione / assenza di abilitazione (<code>art. 10 LStip</code>, RL 173.300):</strong> fino a <strong>2 classi inferiore</strong> per un massimo di 2 anni (quindi <strong>Classe 8</strong> o <strong>Classe 9</strong>, secondo decisione dell'autorità di nomina).
+</li>
+<li><strong>Onere settimanale (<code>RL 406.150</code>):</strong> <strong>24 ore-lezione</strong> a tempo pieno in generale (incluse opzioni complementari); <strong>27 ore-lezione</strong> per educazione fisica e sportiva, arti visive e musica strumentale.
+</li>
+<li><strong>Maturazione aumenti (<code>art. 12 LStip</code>):</strong> uno scatto all'inizio di ogni anno scolastico se nel precedente anno scolastico sono stati compiuti almeno <strong>4 mesi continui di servizio</strong>.
+</li>
+</ul></li>
+<li><strong>Canton Berna</strong> (<code>wpgl.be.ch</code>, <em>LAV Anhang 1 zu Art. 27</em> &amp; <em>Art. 29 LAV</em>, scala ufficiale valida dal <strong>01.01.2026</strong>):
+
+<ul>
+<li><strong>Gymnasium / Mittelschulen</strong> (incl. 1° anno del ciclo liceale): <strong>Gehaltsklasse 15 (GK 15)</strong>.
+</li>
+<li><strong>Riduzione durante formazione / assenza di diploma LDM (<code>art. 29 LAV</code>, <em>Vorstufenabzug</em>):</strong> <strong>−15%</strong> se manca integralmente la formazione pedagogico-didattica (Master presente); <strong>min. −7,5%</strong> se parzialmente completata; <strong>−25%</strong> se mancano sia formazione disciplinare sia pedagogico-didattica <em>(il −10% riguarda altre fattispecie specifiche LAV)</em>.
+</li>
+<li><strong>Onere settimanale (<code>LAV Anhang 3A zu Art. 42 Abs. 2</code>):</strong> <strong>23 lezioni/settimana</strong> su 39 settimane scolastiche (4,35%/lezione), oppure <strong>23,5 lezioni/settimana</strong> su 38 settimane scolastiche (4,26%/lezione); tempo di lavoro annuo di riferimento <code>Art. 40 LAV</code>: ~<strong>1'930 ore</strong>.
+</li>
+</ul></li>
+</ul>
+
+<blockquote>
+<p>[!NOTE] <strong>Nota di trasparenza sulla cifra esatta GK 15 del Canton Berna (01.01.2026)</strong><br>Dalla tabella ufficiale <code>be.ch</code> <em>Gehaltsklassentabelle ab 01.01.2026 Lehrkräfte</em> (valori mensili senza 13ª) sono stati verificati testualmente <strong>GK 01</strong> (<code>4'593.50</code>/mese), <strong>GK 07</strong> (<code>6'145.45</code>), <strong>GK 11</strong> (<code>7'180.10</code>), <strong>GK 12</strong> (<code>7'438.75</code>) e <strong>GK 13</strong> (<code>7'697.45</code>). Il passo tra classi consecutive è rigorosamente lineare (<strong><code>+258.66 CHF/mese</code></strong>, scarto max 5 centesimi per arrotondamento). Poiché la pag. 2 del PDF con la cella puntuale di GK 15 non era integralmente indicizzata nelle fonti aperte, <strong>i valori di GK 15 sono derivati esattamente tramite il passo lineare ufficiale</strong> (<code>GK 13 + 2 × 258.6625 = 8'214.78 CHF/mese</code>, <code>× 13 = CHF 106'792/anno</code> al <em>Grundgehalt</em>; <code>× 1,5775 = CHF 168'465/anno</code> alla <em>Stufe +77</em>) e risultano pienamente confermati dal riscontro indipendente svizzero <code>sport-ausbildung.ch</code> (~CHF 107'000 ingresso – CHF 168'000–169'000 max). <strong>Per calcoli contrattuali definitivi verificare sul <code>Gehaltsrechner</code> ufficiale <code>wpgl.be.ch</code>.</strong></p>
+</blockquote>
+
+<h3 id="tabella-comparativa-stipendi-chf-lordo-annuo-100-fte-13-mensilita">Tabella comparativa stipendi (CHF lordo annuo, 100% FTE, 13 mensilità)</h3>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Fase di carriera</th><th>Canton Ticino — Classe 10 (RL 173.310, scala 01.01.2026)</th><th>Canton Berna — GK 15 (LAV Anhang 1, scala 01.01.2026)*</th><th>Differenza BE vs TI</th></tr></thead>
+<tbody>
+<tr><td><strong>Durante abilitazione SM2</strong> <em>(solo se assunti in servizio senza diploma; se studio FT: CHF 0)</em></td><td><strong>CHF 78'611</strong> <em>(Cl. 8, aum. 0, −2 cl. ex art. 10 LStip; 6'047.00/mese)</em><br>oppure <strong>CHF 83'633</strong> <em>(Cl. 9, aum. 0, −1 cl.; 6'433.30/mese)</em></td><td><strong>≈ CHF 90'773</strong> <em>(−15% art. 29 LAV, solo Master disciplinare; ~6'982.55/mese)</em><br>oppure <strong>≈ CHF 98'783</strong> <em>(−7,5%, formazione parziale; ~7'598.65/mese)</em><br><em>(−25% senza entrambe: ≈ CHF 80'094)</em></td><td><strong>+15% / +18%</strong> <em>(a parità di riduzione tipica)</em></td></tr>
+<tr><td><strong>Anno 1 post-abilitazione</strong> <em>(ingresso pieno abilitato)</em></td><td><strong>CHF 88'633</strong> <em>(Cl. 10, aum. 0; <strong>6'817.90/mese</strong>)</em></td><td><strong>≈ CHF 106'792</strong> <em>(GK 15, Stufe 00 / 100,00%; <strong>~8'214.80/mese</strong>)</em></td><td><strong>+CHF 18'159 (+20,5%)</strong></td></tr>
+<tr><td><strong>Anno 2 post-abilitazione</strong></td><td><strong>CHF 91'968</strong> <em>(Cl. 10, aum. 1; <strong>7'074.50/mese</strong>)</em></td><td><strong>≈ CHF 107'593</strong> <em>(ipotesi +1 Stufe / 100,75%; ~8'276.40/mese)</em>†</td><td><strong>+CHF 15'625 (+17,0%)</strong></td></tr>
+<tr><td><strong>Anno 3 post-abilitazione</strong></td><td><strong>CHF 95'303</strong> <em>(Cl. 10, aum. 2; <strong>7'330.95/mese</strong>)</em></td><td><strong>≈ CHF 108'394</strong> <em>(ipotesi +2 Stufen / 101,50%; ~8'338.00/mese)</em>†</td><td><strong>+CHF 13'091 (+13,7%)</strong></td></tr>
+<tr><td><strong>Massimo di classe</strong> <em>(fine carriera)</em></td><td><strong>CHF 141'990</strong> <em>(Cl. 10, aum. 24; <strong>10'922.30/mese</strong>)</em></td><td><strong>≈ CHF 168'465</strong> <em>(GK 15, Stufe +77 / 157,75%; <strong>~12'958.85/mese</strong>)</em></td><td><strong>+CHF 26'475 (+18,6%)</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<p><em>* Valori GK 15 derivati linearmente dalla progressione esatta verificata su <code>be.ch</code> 01.01.2026 (vedi nota sopra). Stipendio netto indicativo non calcolato in tabella perché varia sensibilmente per comune di domicilio, imposte alla fonte/ordinarie, stato civile, casse pensioni e contributi AVS/AI/IPG/AD.</em><br><em>† Nel Canton Berna la progressione per *Stufen</em> (+0,75% per <em>Stufe</em>, 77 livelli totali oltre al <em>Grundgehalt</em>) <strong>non è automatica</strong> ogni anno come lo scatto ticinese, ma dipende dagli stanziamenti approvati annualmente dal Gran Consiglio (misure salariali individuali).*</p>
+
+<h3 id="note-operative-cruciali-sugli-stipendi-20262027">Note operative cruciali sugli stipendi 2026–2027</h3>
+
+<ol>
+<li><strong>Carovita e misure salariali 2026–2027:</strong>
+
+<ul>
+<li><strong>Canton Ticino:</strong> per il <strong>2027</strong> il Consiglio di Stato (dicembre 2026) ha fissato la compensazione del rincaro allo <strong>+0,5%</strong> per dipendenti statali e docenti (raddoppiando la proposta iniziale dello 0,25%, ma ancora contestata dai sindacati VPOD/OCST/SIT rispetto al carovita cumulato dal 2020). Applicando il +0,5% a titolo orientativo alla scala 2026, Anno 1 post-abilitazione salirebbe a circa <strong>CHF 89'076</strong> (<code>Non verificato</code> su scala ufficiale 2027 non ancora pubblicata).
+</li>
+<li><strong>Canton Berna:</strong> per il <strong>2026</strong> sono state concesse misure pari all'<strong>1,7%</strong> per i docenti (+0,2% carovita + 1,5% aumenti individuali); per il <strong>2027</strong> il Gran Consiglio e il Governo hanno stanziato nuovamente l'<strong>1,7%</strong> complessivo per il corpo docente (<strong>+0,4% carovita</strong> generale + <strong>1,3% progressioni individuali</strong>). Inoltre dall'a.s. <strong>2027/2028</strong> anche brevi incarichi a partire da <strong>2 settimane</strong> (prima 3) vengono conteggiati ai fini dell'esperienza salariale.
+</li>
+</ul></li>
+<li><strong>Incarichi parziali iniziali:</strong> la tabella è al <strong>100% FTE</strong>, ma nei primi anni post-abilitazione molti docenti liceali lavorano al <strong>40%–80%</strong> (spesso completando l'orario tra due sedi scolastiche o insegnando una <strong>2ª materia</strong>). Le discipline con maggiore fabbisogno (es. Informatica, Matematica, Fisica, Chimica, lingue in alcuni contesti) offrono un accesso più rapido a percentuali elevate rispetto a materie umanistiche più sature.
+</li>
+<li><strong>Progressione a lungo termine:</strong> lo stipendio di partenza in Ticino cresce molto rapidamente nei primi anni (+3'335 CHF/anno tra aum. 0 e aum. 3, pari al +3,8%/anno), mentre il Canton Berna parte nettamente più in alto (<strong>+20,5%</strong> ad Anno 1) e offre un massimo di classe più elevato (<strong>~CHF 168'465 vs CHF 141'990</strong>), ma richiede il requisito linguistico <strong>C2 DE o C2 FR</strong> e una progressione più graduale legata alle decisioni annuali del Gran Consiglio.
+</li>
+</ol>
+
+<hr>
+
+<h2 id="5-fonti-e-scadenze-chiave-per-l-a-a-2027-2028">5. Fonti e scadenze chiave per l'a.a. 2027/2028</h2>
+
+<h3 id="scadenze-di-ammissione">Scadenze di ammissione</h3>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Fase / Istituzione</th><th>Scadenza / Finestra</th><th>Note importanti</th></tr></thead>
+<tbody>
+<tr><td><strong>Bachelor Svizzera</strong> (UNIGE, UNIL, UNIFR, USI)</td><td><strong>30 aprile 2027</strong> <em>(senza visto)</em></td><td><strong>Nessun portale centrale tipo Parcoursup:</strong> candidatura individuale per ogni ateneo. Per candidati <strong>con obbligo di visto</strong> a <strong>UNIGE</strong>: <strong>28 febbraio 2027</strong>.</td></tr>
+<tr><td><strong>Bachelor Francia — Parcoursup 2027</strong> (es. <em>Sorbonne Université</em>)</td><td>Apertura <strong>17 dic. 2026</strong> · Vœux <strong>18 gen. – 11 mar. 2027</strong> · Conferma dossier <strong>1° apr. 2027</strong></td><td>Fase principale d'ammissione: <strong>1° giu. – 10 lug. 2027</strong> (classifica <em>en attente</em>: 4–7 giu. 2027). Fase complementare: <strong>10 giu. – 9 set. 2027</strong>.</td></tr>
+<tr><td><strong>Bachelor Italia</strong> (Bologna, Padova, Milano Statale, Sapienza)</td><td>Finestre <strong>primavera–estate 2027</strong> <em>(date puntuali <code>N/D</code>, bandi non ancora pubblicati)</em></td><td>Molti corsi richiedono test <strong>TOLC CISIA</strong> (<em>TOLC-SU</em>, <em>TOLC-S</em>, <em>TOLC-E</em>, <em>TOLC-I</em>, <em>TOLC-F</em>) e successiva candidatura separata sul portale d'ateneo (es. <em>Studenti Online</em> UNIBO).</td></tr>
+<tr><td><strong>Abilitazione SM2 — DFA/ASP SUPSI (Locarno)</strong> <em>(benchmark ciclo 2027; futuro dopo il Master ~2032)</em></td><td>Apertura metà nov. · Chiusura <strong>17 febbraio 2027</strong> <em>(avvio set. 2027)</em></td><td>Numero programmato; nessuna ammissione su dossier.</td></tr>
+<tr><td><strong>Abilitazione SM2 — PHBern</strong> <em>(benchmark)</em></td><td><strong>31 marzo</strong> <em>(sem. autunnale)</em> · <strong>31 ottobre</strong> <em>(sem. primaverile)</em></td><td>Verificare eventuali anticipi per singole discipline e requisiti C1–C2 su <code>phbern.ch</code>.</td></tr>
+<tr><td><strong>Abilitazione SM2 — HEP-BEJUNE (DEEM)</strong> <em>(benchmark)</em></td><td><strong>1° novembre – 31 gennaio</strong> <em>(per rientro autunnale)</em></td><td>Certificato <strong>C2 lingua seconda</strong> da consegnare entro il <strong>15 agosto</strong> precedente l'inizio dei corsi.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="fonti-principali-verificate">Fonti principali verificate</h3>
+
+<ul>
+<li><strong>Normativa e stipendi Canton Ticino:</strong>
+
+<ul>
+<li><a href="https://github.com/cec/career-paths-eval/blob/main/scala_stipendi_ticino_2026.pdf" target="_blank" rel="noopener noreferrer"><code>scala_stipendi_ticino_2026.pdf</code></a> — Scala stipendi valida dal 1° gennaio 2026 (DFE / Ufficio degli stipendi e delle assicurazioni TI).
+</li>
+<li><a href="https://www.ti.ch" target="_blank" rel="noopener noreferrer"><code>RL 173.310</code></a> — <em>Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato</em> (11 luglio 2017): Docente SMS <strong>Classe 10</strong>.
+</li>
+<li><a href="https://www.lexfind.ch" target="_blank" rel="noopener noreferrer"><code>RL 173.300</code> (LStip)</a> — <em>Legge sugli stipendi degli impiegati dello Stato e dei docenti</em>: <strong>art. 10</strong> (riduzione fino a 2 classi per max 2 anni) e <strong>art. 12</strong> (maturazione aumenti dopo 4 mesi).
+</li>
+<li><a href="https://www.ti.ch" target="_blank" rel="noopener noreferrer"><code>RL 406.150</code></a> — <em>Regolamento concernente l'onere d'insegnamento dei docenti</em> (24 ore-lezione; 27 per ed. fisica, arti visive, musica strumentale).
+</li>
+<li>Carovita 2027 TI (+0,5%): <a href="https://www.rsi.ch" target="_blank" rel="noopener noreferrer">RSI</a>, <a href="https://www.cdt.ch" target="_blank" rel="noopener noreferrer">CdT</a>, <a href="https://www.vpod-ticino.ch" target="_blank" rel="noopener noreferrer">VPOD Ticino</a> (dicembre 2026).
+</li>
+</ul></li>
+<li><strong>Normativa e stipendi Canton Berna:</strong>
+
+<ul>
+<li><a href="https://wpgl.sites.be.ch/wpgl_de/index/anstellungsbedingungen/gehalt/gehaltsklassentabellen.html" target="_blank" rel="noopener noreferrer">WPGL Kanton Bern — Gehaltsklassentabellen Lehrpersonen 2026</a> — tabelle ufficiali dal 01.01.2026 (verifica testuale GK 01, 07, 11, 12, 13; GK 15 derivata linearmente).
+</li>
+<li><em>Verordnung über die Anstellung der Lehrkräfte (LAV)</em>: <strong>Anhang 1 zu Art. 27</strong> (Gymnasium = <strong>GK 15</strong>), <strong>Art. 29</strong> (<em>Vorstufenabzug</em>: −7,5% / −15% / −25%), <strong>Art. 40</strong> (~1'930 h/anno), <strong>Anhang 3A zu Art. 42 Abs. 2</strong> (23 lezioni / 39 sett. o 23,5 / 38 sett.) — consultabile su <a href="https://www.be.ch" target="_blank" rel="noopener noreferrer">be.ch</a> e <a href="https://www.lexfind.ch" target="_blank" rel="noopener noreferrer">lexfind.ch</a>.
+</li>
+<li>Riscontro indipendente salari Gymnasium BE: <a href="https://www.sport-ausbildung.ch" target="_blank" rel="noopener noreferrer">sport-ausbildung.ch</a>.
+</li>
+<li>Misure salariali 2026 (+0,2% carovita + 1,5% ind.) e 2027 (+0,4% carovita + 1,3% ind.) e modifica esperienza 2 settimane (a.s. 2027/28): <a href="https://www.be.ch" target="_blank" rel="noopener noreferrer">be.ch</a>, <a href="https://www.bildungbern.ch" target="_blank" rel="noopener noreferrer">bildungbern.ch</a>, <a href="https://www.vpod.ch" target="_blank" rel="noopener noreferrer">vpod.ch</a>.
+</li>
+</ul></li>
+<li><strong>Abilitazione SM2 / Istituti pedagogici:</strong>
+
+<ul>
+<li><strong>DFA/ASP SUPSI Locarno:</strong> <a href="https://www.supsi.ch" target="_blank" rel="noopener noreferrer">supsi.ch</a> · <a href="https://www.orientamento.ch" target="_blank" rel="noopener noreferrer">orientamento.ch</a> <em>(Diploma d'insegnamento per le scuole di maturità, 60 ECTS, 150 ECTS disciplinari, scadenza 17.02.2027, tasse 2027/28 CHF 1'000/2'000 sem.)</em>.
+</li>
+<li><strong>PHBern (<em>Institut Sekundarstufe II</em>):</strong> <a href="https://www.phbern.ch" target="_blank" rel="noopener noreferrer">phbern.ch</a> · <a href="https://www.berufsberatung.ch" target="_blank" rel="noopener noreferrer">berufsberatung.ch</a> · <a href="https://www.eduwo.ch" target="_blank" rel="noopener noreferrer">eduwo.ch</a> <em>(LDM 60 ECTS, CHF 750/sem., scadenze 31.03 / 31.10)</em>.
+</li>
+<li><strong>HEP-BEJUNE:</strong> <a href="https://www.hep-bejune.ch" target="_blank" rel="noopener noreferrer">hep-bejune.ch</a> · <a href="https://www.berufsberatung.ch" target="_blank" rel="noopener noreferrer">berufsberatung.ch</a> <em>(DEEM / filière C, 60 ECTS, ≥120 ECTS, francese C2, scadenza 01.11–31.01)</em>.
+</li>
+</ul></li>
+<li><strong>Ranking e ammissioni universitarie:</strong>
+
+<ul>
+<li><a href="https://www.topuniversities.com/world-university-rankings" target="_blank" rel="noopener noreferrer">QS World University Rankings 2027</a> · <a href="https://www.topuniversities.com/subject-rankings" target="_blank" rel="noopener noreferrer">QS Subject Rankings 2026</a>
+</li>
+<li><a href="https://www.timeshighereducation.com" target="_blank" rel="noopener noreferrer">THE World University Rankings 2026</a> · <a href="https://www.shanghairanking.com/rankings/arwu/2026" target="_blank" rel="noopener noreferrer">ARWU 2026</a> · <a href="https://www.universityrankings.ch" target="_blank" rel="noopener noreferrer">universityrankings.ch</a>
+</li>
+<li><a href="https://www.parcoursup.gouv.fr" target="_blank" rel="noopener noreferrer">Parcoursup 2027</a> · <a href="https://www.unige.ch" target="_blank" rel="noopener noreferrer">unige.ch</a> · <a href="https://www.usi.ch" target="_blank" rel="noopener noreferrer">usi.ch</a> · <a href="https://www.unibo.it" target="_blank" rel="noopener noreferrer">unibo.it</a> · <a href="https://www.unipd.it" target="_blank" rel="noopener noreferrer">unipd.it</a> · <a href="https://www.unimi.it" target="_blank" rel="noopener noreferrer">unimi.it</a> · <a href="https://www.uniroma1.it" target="_blank" rel="noopener noreferrer">uniroma1.it</a>
+</li>
+</ul></li>
+</ul>
+    </article>
+  </main>
+  <footer class="doc-footer">
+    <span>Convertito da <a href="https://github.com/cec/career-paths-eval/blob/main/paths/insegnante-liceale.md" target="_blank" rel="noopener noreferrer">paths/insegnante-liceale.md</a></span>
+    <span>Ultimo aggiornamento: 29 dicembre 2026</span>
+  </footer>
+</body>
+</html>

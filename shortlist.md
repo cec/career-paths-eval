@@ -9,7 +9,7 @@
 
 ---
 
-## 1. Confronto sintetico dei 5 percorsi
+## 1. Confronto sintetico dei 6 percorsi
 
 | Percorso | Report completo | Durata studi di base | Praticantato / perfezionamento post-laurea | Realizzabilità linguistica (IT > EN > FR) | Criticità strutturale principale |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -18,6 +18,7 @@
 | **Medicina con Master in Neuropsicologia** | [medicina-neuropsicologia.md](file:///home/cec/core/family/melat-uni-search/paths/medicina-neuropsicologia.md) | **6 anni** (BMed + MMed o ciclo unico IT/UE) | **6 anni** (Medico assistente per specializzazione **FMH** in Neurologia o Psichiatria; **MEBEKO** per titoli UE) | **Buona in IT/EN** (IT/Irlanda) e **FR** (CH romanda / Francia); BMed partner USI è solo in tedesco | **Non esiste un corso unico "Medicina + Master Neuropsicologia":** integrare con FMH + MD-PhD / Master II livello IT / CAS |
 | **Insegnante di scuola elementare (DFA Locarno)** | [insegnante-scuola-elementare-ticino.md](file:///home/cec/core/family/melat-uni-search/paths/insegnante-scuola-elementare-ticino.md) | **3 anni** (180 ECTS, tempo pieno) | **Nessuno** (pratica integrata nel Bachelor; abilitazione **CDPE/EDK** immediata in tutta la CH) | **Ottima in IT** (1ª lingua) per il Ticino; **critica per Berna** (tedesco C2 o francese C2 oltre il B2 DFA) | In Ticino frequente avvio con **incarichi parziali/supplenze** prima del 100%; accesso a Berna limitato dal requisito linguistico |
 | **Farmacia (Farmacista)** | [farmacia.md](file:///home/cec/core/family/melat-uni-search/paths/farmacia.md) | **5 anni** (3 BSc + 2 MSc CH, incl. 25–30 sett. tirocinio; 5 anni ciclo unico IT/UE) | **FPH Officina:** **2 anni** (per gestire/fatturare LAMal) · **FPH Ospedale:** **3 anni** (**MEBEKO** per LM-13 Farmacia) | **Ottima:** opzioni solide in IT, EN (Rimini/TCD) e FR (UNIGE, Parigi) | Per l'officina in Svizzera serve **Farmacia (LM-13)** (evitare **CTF**); scadenze già chiuse per ETH MSc esteri e imminenti per Irlanda |
+| **Insegnante liceale (SM2)** | [insegnante-liceale.md](file:///home/cec/core/family/melat-uni-search/paths/insegnante-liceale.md) | **5 anni** (3 BSc + 2 MSc disciplinare, 300 ECTS) | **1–3 anni** (*Diploma SM2 / LDM / DEEM*, **60 ECTS**, **CDPE/EDK**) | **Ottima in IT/FR** per il Ticino; **critica per Berna** (tedesco C2 o francese C2) | Scegliere 1ª e 2ª materia (≥150 ECTS) con sbocchi al liceo; forti sinergie possibili con Diritto, Psicologia e Farmacia |
 
 ---
 
@@ -64,6 +65,10 @@
 ### 2.5 Insegnante di scuola elementare in Ticino *(istituto già definito)*
 - **DFA/ASP SUPSI di Locarno** — *Bachelor of Arts SUPSI in insegnamento per il livello elementare* (180 ECTS, 3 anni, italiano, numero programmato). Nessun confronto universitario richiesto.
 
+### 2.6 Insegnante liceale (Scuole di maturità / SM2)
+- **Top università multidisciplinari (Master disciplinare 300 ECTS, IT/EN/FR):** **Sorbonne Université** (FR, QS 2027 `#73`, *NS* `#13`), **Bologna** (IT/EN, QS 2027 `=123`, *A&H* `#49`, *SS&M* `#64`), **Sapienza Roma** (IT/EN, QS 2027 `=111`, *NS* `#44`), **UNIGE** (FR, QS 2027 `#168`, ARWU `#55`), **Padova** (IT/EN, QS 2027 `#204`, *NS* `#111`). *(Vedi [insegnante-liceale.md](file:///home/cec/core/family/melat-uni-search/paths/insegnante-liceale.md) per dettagli su USI, UNIL, UNIFR e atenei DE.)*
+- **Istituti di abilitazione pedagogica SM2 (60 ECTS, CDPE/EDK, senza ranking):** **DFA/ASP SUPSI (Locarno, IT)** · **PHBern (DE, *Institut Sekundarstufe II*)** · **HEP-BEJUNE (FR, *DEEM*)**.
+
 ---
 
 ## 3. Confronto salariale unificato — Praticantato / perfezionamento e primi 3 anni successivi (CHF lordo annuo, 100% FTE)
@@ -82,13 +87,14 @@
 | **Farmacia → Specialista FPH** | **Tirocinio Master** *(25–30 sett.)*<br>**FPH Officina** *(2 anni)*<br>**FPH Ospedale** *(3 anni)* | Pro-rata `~48'000–54'000` *(ufficiale `N/D`)*<br>Officina: `~70'000–85'000`<br>Ospedale: `90'000–130'000+` *(cl. EOC `N/D`)* | Pro-rata `~50'000–60'000` *(ufficiale `N/D`)*<br>Officina: `~88'400–97'750`<br>Ospedale: `90'000–115'000` *(LB 18–20 GAV 2026)* |
 | | **Post-FPH Anno 1** *(Officina)*<br>**Post-FPH Anno 2** *(Officina)*<br>**Post-FPH Anno 3** *(Officina)*<br>**Anni 1–3 post-FPH** *(Ospedale)* | `~85'000–95'000`<br>`~88'000–100'000`<br>`~90'000–105'000+`<br>`~98'600–130'000+` *(LStip Cl. 12–14 min `98.6k–108.7k`)* | `~104'000–110'477`<br>`~105'175–115'000`<br>`~110'477–125'000+`<br>`~120'000–159'570` *(LB 22 GAV 2026)* |
 | **Insegnante SE (DFA Locarno)** | *Nessun praticantato post-diploma*<br>**Anno 1**<br>**Anno 2**<br>**Anno 3** | **Cl. 6+5 (Aum. 5):** **`80'161`**<br>**Aum. 6:** **`82'112`**<br>**Aum. 7:** **`84'064`** *(max `107'475`; att. % parziali)* | **GK 07 (Stufe 0):** **`79'890.85`**<br>`N/D` *(rif. `80'490–81'089`)*<br>`N/D` *(rif. `81'089–82'288`; max **`126'028`**)* |
+| **Insegnante liceale (SM2)** | **Durante abilitazione SM2** *(in servizio)*<br>**Post-abil. Anno 1**<br>**Post-abil. Anno 2**<br>**Post-abil. Anno 3** | Cl. 8/9: **`78'611` / `83'633`** *(art. 10 LStip)*<br>**Cl. 10 (Aum. 0):** **`88'633`**<br>**Aum. 1:** **`91'968`**<br>**Aum. 2:** **`95'303`** *(max `141'990`)* | −15%/−7,5%: **`≈ 90'773` / `98'783`** *(art. 29 LAV)*<br>**GK 15\* (St. 0):** **`≈ 106'792`**<br>*(rif. +1 St.)* `≈ 107'593`<br>*(rif. +2 St.)* `≈ 108'394` *(max **`≈ 168'465`**)* |
 
 *Nota adeguamenti 2027 già deliberati (tabelle PDF al franco non ancora pubblicate al 29/12/2026):* **Ticino** +0,5% carovita Stato/docenti 2027; **Berna** +0,4% carovita + 1,3% progressioni individuali Stato/docenti 2027 e +0,7% generale Insel Gruppe 2027.
 
 > **Confronto grafico del ritorno economico complessivo (Anni 1–18: 2027–2045):**  
 > Vedi [ritorno-economico.md](file:///home/cec/core/family/melat-uni-search/ritorno-economico.md) (con grafici SVG statici e tabelle anno per anno) e la versione interattiva [ritorno-economico.html](file:///home/cec/core/family/melat-uni-search/html/ritorno-economico.html).  
-> - **Top 3 cumulato al 18° anno — Canton Ticino (CHF lordi base 2026):** **1° Medicina FMH** (`1'567'306`) · **2° Farmacia Osp.** (`1'441'632`) · **3° Psicologia FSP** (`1'320'127`). *(Insegnante SE DFA con ipotesi realistica **1 scatto ogni 2 anni**: `1'283'676`, 5° posto).*  
-> - **Top 3 cumulato al 18° anno — Canton Berna (CHF lordi base 2026):** **1° Farmacia Osp.** (`1'619'500`) · **2° Farmacia Off.** (`1'526'200`) · **3° Avvocato** (`1'484'150`). *(Medicina FMH: `1'439'193`, 5ª con stima prudente Oberarzt ma pendenza più alta; Insegnante SE DFA con 1 scatto/2 anni: `1'242'402`, 7°).*
+> - **Top 3 cumulato al 18° anno — Canton Ticino (CHF lordi base 2026):** **1° Medicina FMH** (`1'567'306`) · **2° Farmacia Osp.** (`1'441'632`) · **3° Psicologia FSP** (`1'320'127`). *(Con 1 scatto ogni 2 anni: **Insegnante SE DFA** `1'283'676`, 5°; **Liceo SM2** `1'149'090`, 8°).*  
+> - **Top 3 cumulato al 18° anno — Canton Berna (CHF lordi base 2026):** **1° Farmacia Osp.** (`1'619'500`) · **2° Farmacia Off.** (`1'526'200`) · **3° Avvocato** (`1'484'150`). *(Medicina FMH: `1'439'193`, 5ª; **Liceo SM2**: `1'317'546`, 7° — già sopra il DFA `1'242'402`, 8°).*
 
 ---
 
@@ -105,7 +111,8 @@
 | **10 febbraio 2027** | Diritto — **LUISS** | I sessione ammissione |
 | **12 febbraio 2027** | Medicina — **Vita-Salute San Raffaele** | Chiusura iscrizione test (prove UE/IT 20 feb e 6 mar 2027) |
 | **15 febbraio 2027** | Medicina — **Svizzera (MEDON / swissuniversities)** | **SCADENZA PERENTORIA** preiscrizione per tutte le facoltà svizzere (poi EMS **9 lug 2027** se applicabile) |
-| **28 febbraio 2027** | **UNIGE** (Psicologia, Diritto, Farmacia) · **UNIL/UNINE** (Farmacia con visto) | Scadenza candidature esterne / obbligo visto |
+| **17 febbraio 2027** | **DFA/ASP SUPSI Locarno** (Diploma SM2 — *solo dopo Master*) | Benchmark annuale iscrizione abilitazione liceale (avvio settembre 2027) |
+| **28 febbraio 2027** | **UNIGE** (Psicologia, Diritto, Farmacia, Lettere/Scienze) · **UNIL/UNINE** (Farmacia con visto) | Scadenza candidature esterne / obbligo visto |
 | **1 marzo 2027** | Psicologia — **KU Leuven** (MSc non-EEA) · Diritto — **Sciences Po** (Round 3) | Scadenza finale Round 3 / MSc non-EEA |
 | **7 marzo 2027** | Psicologia — **Padova** (*Psychological Science*, EN, non-UE) | Finestra *apply.unipd.it* 7 gen – 7 mar 2027 (monitorare bando UE/IT) |
 | **11 marzo 2027** | Medicina & Farmacia — **Francia (*Parcoursup*)** · Medicina — **Humanitas** | Formulazione voti Sorbonne / Paris Cité / Paris-Saclay (conferma 1° apr); scadenza HUMAT |
