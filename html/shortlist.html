@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shortlist e Confronto Trasversale dei Percorsi — Ricerca Universitaria 2027</title>
+  <style>
+:root {
+  --bg: #f6f8fb;
+  --surface: #ffffff;
+  --surface-alt: #f0f4f9;
+  --text: #1b2430;
+  --muted: #526071;
+  --border: #d8e0ea;
+  --accent: #1d4f91;
+  --accent-soft: #e8f0fb;
+  --code-bg: #eef2f7;
+  --quote-bg: #f2f6fc;
+  --shadow: 0 2px 10px rgba(20, 35, 60, 0.06);
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(29, 79, 145, 0.28);
+}
+
+a:hover {
+  border-bottom-color: var(--accent);
+  background: rgba(29, 79, 145, 0.05);
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 1px 4px rgba(15, 25, 45, 0.04);
+}
+
+.topbar-inner {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 0.65rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.6rem;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--text);
+  margin-right: 0.85rem;
+  border: none;
+  letter-spacing: -0.01em;
+}
+
+.brand:hover { background: none; color: var(--accent); }
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.nav-links a {
+  border: none;
+  padding: 0.32rem 0.7rem;
+  border-radius: 6px;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--muted);
+  transition: background 0.15s, color 0.15s;
+}
+
+.nav-links a:hover {
+  background: var(--surface-alt);
+  color: var(--text);
+}
+
+.nav-links a.active {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.container {
+  max-width: 1220px;
+  margin: 1.75rem auto 3.5rem;
+  padding: 0 1.25rem;
+}
+
+article.doc {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 2.25rem 2.5rem;
+  box-shadow: var(--shadow);
+}
+
+h1 {
+  font-size: 1.95rem;
+  line-height: 1.25;
+  margin: 0 0 1rem;
+  color: #0f2138;
+  letter-spacing: -0.02em;
+  border-bottom: 2px solid var(--accent-soft);
+  padding-bottom: 0.65rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+  line-height: 1.3;
+  margin: 2.25rem 0 0.85rem;
+  color: #14335c;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: 4.5rem;
+}
+
+h3 {
+  font-size: 1.12rem;
+  line-height: 1.35;
+  margin: 1.65rem 0 0.6rem;
+  color: #1b2f4a;
+  scroll-margin-top: 4.5rem;
+}
+
+h4 {
+  font-size: 1rem;
+  margin: 1.25rem 0 0.45rem;
+  color: var(--muted);
+  scroll-margin-top: 4.5rem;
+}
+
+p {
+  margin: 0.65rem 0;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 1.85rem 0;
+}
+
+ul, ol {
+  margin: 0.55rem 0 0.85rem;
+  padding-left: 1.5rem;
+}
+
+li {
+  margin: 0.3rem 0;
+}
+
+li > ul, li > ol {
+  margin: 0.25rem 0 0.35rem;
+}
+
+blockquote {
+  margin: 1rem 0 1.2rem;
+  padding: 0.85rem 1.15rem;
+  background: var(--quote-bg);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 8px 8px 0;
+  color: #243447;
+  font-size: 0.95rem;
+}
+
+blockquote p {
+  margin: 0.3rem 0;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.87em;
+  background: var(--code-bg);
+  color: #1a3250;
+  padding: 0.12em 0.38em;
+  border-radius: 4px;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1rem 0 1.4rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  background: var(--surface);
+}
+
+thead th {
+  background: var(--surface-alt);
+  color: #132d50;
+  font-weight: 600;
+  text-align: left;
+  padding: 0.7rem 0.85rem;
+  border-bottom: 2px solid var(--border);
+  vertical-align: bottom;
+}
+
+tbody td {
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid #e6ecf3;
+  vertical-align: top;
+}
+
+tbody tr:nth-child(even) {
+  background: #fafbfd;
+}
+
+tbody tr:hover {
+  background: #f1f5fb;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+details.toc {
+  margin: 1.1rem 0 1.75rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.65rem 1rem;
+}
+
+details.toc summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: #14335c;
+  user-select: none;
+}
+
+details.toc ul {
+  margin: 0.6rem 0 0.2rem;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+}
+
+details.toc li {
+  margin: 0.2rem 0;
+}
+
+details.toc li.toc-h3 {
+  margin-left: 1.1rem;
+  font-size: 0.86rem;
+}
+
+details.toc a {
+  border: none;
+  color: var(--muted);
+}
+
+details.toc a:hover {
+  color: var(--accent);
+  background: none;
+  text-decoration: underline;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.25rem 1.35rem;
+  box-shadow: var(--shadow);
+  transition: transform 0.12s, border-color 0.15s;
+  color: var(--text);
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  background: var(--surface);
+}
+
+.card h3 {
+  margin: 0 0 0.45rem;
+  color: var(--accent);
+  font-size: 1.12rem;
+}
+
+.card p {
+  margin: 0 0 0.85rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+  flex: 1;
+}
+
+.card .badge {
+  align-self: flex-start;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+}
+
+.meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.75rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  margin: 1.25rem 0;
+  font-size: 0.9rem;
+}
+
+.meta-item strong {
+  display: block;
+  color: #14335c;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.15rem;
+}
+
+footer.doc-footer {
+  max-width: 1220px;
+  margin: 1.5rem auto 2.5rem;
+  padding: 0 1.25rem;
+  font-size: 0.83rem;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  article.doc { padding: 1.35rem 1.15rem; }
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.22rem; }
+  table { font-size: 0.82rem; }
+  thead th, tbody td { padding: 0.5rem 0.6rem; }
+}
+
+@media print {
+  body { background: #ffffff; font-size: 10pt; }
+  .topbar, details.toc { display: none !important; }
+  .container { max-width: none; margin: 0; padding: 0; }
+  article.doc { border: none; box-shadow: none; padding: 0; }
+  .table-wrap { overflow: visible; border: none; }
+  table { font-size: 8.5pt; }
+  a { color: #000000; border: none; }
+  h2, h3 { page-break-after: avoid; }
+  tr { page-break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+  <nav class="topbar"><div class="topbar-inner"><a class="brand" href="index.html">Ricerca Universitaria 2027</a><div class="nav-links"><a href="index.html" class="">Indice</a><a href="shortlist.html" class="active">Shortlist</a><a href="ritorno-economico.html">Ritorno economico</a><a href="paths/psicologia-neuropsicologia.html">Psicologia</a><a href="paths/diritto.html">Diritto</a><a href="paths/medicina-neuropsicologia.html">Medicina</a><a href="paths/insegnante-scuola-elementare-ticino.html">DFA Locarno</a><a href="paths/farmacia.html">Farmacia</a><a href="rankings.html">Ranking</a></div></div></nav>
+  <main class="container">
+    <article class="doc">
+      <h1 id="shortlist-e-confronto-trasversale-dei-percorsi">Shortlist e Confronto Trasversale dei Percorsi</h1>
+
+<details class="toc">
+<summary>Indice della pagina</summary>
+<ul>
+<li><a href="#1-confronto-sintetico-dei-5-percorsi">1. Confronto sintetico dei 5 percorsi</a></li>
+<li><a href="#2-shortlist-delle-migliori-opzioni-formative-allineate-a-it-en-fr">2. Shortlist delle migliori opzioni formative (allineate a IT / EN / FR)</a></li>
+<li class="toc-h3"><a href="#2-1-psicologia-con-master-in-neuropsicologia">2.1 Psicologia (con Master in Neuropsicologia)</a></li>
+<li class="toc-h3"><a href="#2-2-diritto">2.2 Diritto</a></li>
+<li class="toc-h3"><a href="#2-3-medicina-con-integrazione-neurologia-neuroscienze-neuropsicologia">2.3 Medicina (con integrazione Neurologia / Neuroscienze / Neuropsicologia)</a></li>
+<li class="toc-h3"><a href="#2-4-farmacia-farmacista">2.4 Farmacia (Farmacista)</a></li>
+<li class="toc-h3"><a href="#2-5-insegnante-di-scuola-elementare-in-ticino-istituto-gia-definito">2.5 Insegnante di scuola elementare in Ticino (istituto già definito)</a></li>
+<li><a href="#3-confronto-salariale-unificato-praticantato-perfezionamento-e-primi-3-anni-successivi-chf-lordo-annuo-100-fte">3. Confronto salariale unificato — Praticantato / perfezionamento e primi 3 anni successivi (CHF lordo annuo, 100% FTE)</a></li>
+<li><a href="#4-scadenze-urgenti-per-l-inizio-2027-a-partire-dal-29-dicembre-2026">4. Scadenze urgenti per l&#x27;inizio 2027 (a partire dal 29 dicembre 2026)</a></li>
+<li><a href="#5-prossima-fase-consigliata-valutazione-costi-di-studio-e-imposte">5. Prossima fase consigliata: valutazione costi di studio e imposte</a></li>
+</ul>
+</details>
+
+<blockquote>
+<p><strong>Ultimo aggiornamento:</strong> 29 dicembre 2026<br><strong>Anno di inizio previsto:</strong> 2027 (a.a. 2027/2028)<br><strong>Lingue di insegnamento (priorità):</strong> 1ª Italiano · 2ª Inglese · 3ª Francese<br><strong>Area di ricerca:</strong> Svizzera, Italia / UE <em>(DFA/ASP SUPSI di Locarno già definito per il percorso insegnante SE)</em><br><strong>Mercati salariali confrontati:</strong> <strong>Canton Ticino</strong> e <strong>Canton Berna</strong> (CHF lordo annuo, 100% FTE)<br><strong>Costi / tasse universitarie / borse di studio:</strong> <em>da valutare nella fase successiva</em></p>
+</blockquote>
+
+<hr>
+
+<h2 id="1-confronto-sintetico-dei-5-percorsi">1. Confronto sintetico dei 5 percorsi</h2>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Percorso</th><th>Report completo</th><th>Durata studi di base</th><th>Praticantato / perfezionamento post-laurea</th><th>Realizzabilità linguistica (IT &gt; EN &gt; FR)</th><th>Criticità strutturale principale</th></tr></thead>
+<tbody>
+<tr><td><strong>Psicologia (con Master in Neuropsicologia)</strong></td><td><a href="paths/psicologia-neuropsicologia.html">psicologia-neuropsicologia.md</a></td><td><strong>5 anni</strong> (3 BSc + 2 MSc)</td><td><strong>~5 anni</strong> (assistente in formazione per titolo federale <strong>Neuropsicologo/a FSP</strong>; titoli UE richiedono <strong>PsyCo / UFSP</strong>)</td><td><strong>Ottima:</strong> opzioni forti in IT, EN e FR (inclusa Svizzera romanda)</td><td>Costo della formazione post-laurea (~CHF 44k rif. UZH), selettività tirocini e -10% tariffario IV/UV/MV 2025 per assistenti</td></tr>
+<tr><td><strong>Diritto</strong></td><td><a href="paths/diritto.html">diritto.md</a></td><td><strong>4,5–5 anni</strong> (BLaw + MLaw CH; 5 anni IT)</td><td><strong>Avvocatura:</strong> praticantato <strong>24 mesi (TI)</strong> / <strong>18 mesi (BE)</strong> + esame brevetto · <strong>Giurista:</strong> nessuno</td><td><strong>Buona in FR</strong> (CH romanda) e <strong>IT/EN</strong> (IT/UE); atenei svizzero-tedeschi solo in DE al Bachelor</td><td><strong>Territorialità del diritto:</strong> per brevetto d'avvocato/magistratura in TI o BE serve <strong>diritto svizzero</strong>; l'USI <strong>non</strong> ha facoltà di diritto</td></tr>
+<tr><td><strong>Medicina con Master in Neuropsicologia</strong></td><td><a href="paths/medicina-neuropsicologia.html">medicina-neuropsicologia.md</a></td><td><strong>6 anni</strong> (BMed + MMed o ciclo unico IT/UE)</td><td><strong>6 anni</strong> (Medico assistente per specializzazione <strong>FMH</strong> in Neurologia o Psichiatria; <strong>MEBEKO</strong> per titoli UE)</td><td><strong>Buona in IT/EN</strong> (IT/Irlanda) e <strong>FR</strong> (CH romanda / Francia); BMed partner USI è solo in tedesco</td><td><strong>Non esiste un corso unico "Medicina + Master Neuropsicologia":</strong> integrare con FMH + MD-PhD / Master II livello IT / CAS</td></tr>
+<tr><td><strong>Insegnante di scuola elementare (DFA Locarno)</strong></td><td><a href="paths/insegnante-scuola-elementare-ticino.html">insegnante-scuola-elementare-ticino.md</a></td><td><strong>3 anni</strong> (180 ECTS, tempo pieno)</td><td><strong>Nessuno</strong> (pratica integrata nel Bachelor; abilitazione <strong>CDPE/EDK</strong> immediata in tutta la CH)</td><td><strong>Ottima in IT</strong> (1ª lingua) per il Ticino; <strong>critica per Berna</strong> (tedesco C2 o francese C2 oltre il B2 DFA)</td><td>In Ticino frequente avvio con <strong>incarichi parziali/supplenze</strong> prima del 100%; accesso a Berna limitato dal requisito linguistico</td></tr>
+<tr><td><strong>Farmacia (Farmacista)</strong></td><td><a href="paths/farmacia.html">farmacia.md</a></td><td><strong>5 anni</strong> (3 BSc + 2 MSc CH, incl. 25–30 sett. tirocinio; 5 anni ciclo unico IT/UE)</td><td><strong>FPH Officina:</strong> <strong>2 anni</strong> (per gestire/fatturare LAMal) · <strong>FPH Ospedale:</strong> <strong>3 anni</strong> (<strong>MEBEKO</strong> per LM-13 Farmacia)</td><td><strong>Ottima:</strong> opzioni solide in IT, EN (Rimini/TCD) e FR (UNIGE, Parigi)</td><td>Per l'officina in Svizzera serve <strong>Farmacia (LM-13)</strong> (evitare <strong>CTF</strong>); scadenze già chiuse per ETH MSc esteri e imminenti per Irlanda</td></tr>
+</tbody>
+</table>
+</div>
+
+<hr>
+
+<h2 id="2-shortlist-delle-migliori-opzioni-formative-allineate-a-it-en-fr">2. Shortlist delle migliori opzioni formative (allineate a IT / EN / FR)</h2>
+
+<h3 id="2-1-psicologia-con-master-in-neuropsicologia">2.1 Psicologia (con Master in Neuropsicologia)</h3>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Scelta</th><th>Paese / Lingua</th><th>Ranking chiave</th><th>Perché è in shortlist</th></tr></thead>
+<tbody>
+<tr><td><strong>Università di Padova</strong></td><td>Italia · IT / EN</td><td>QS Psych <code>#48</code> (1ª IT) · THE Psych <code>#95</code></td><td>Miglior compromesso assoluto per lingua, qualità e neuropsicologia clinica (LM-51 <em>Cognitive Neuroscience and Clinical Neuropsychology</em> abilitante).</td></tr>
+<tr><td><strong>Université de Genève (UNIGE)</strong></td><td>Svizzera · FR</td><td>GRAS Psych <code>101–150</code> · QS WUR <code>#168</code></td><td>Miglior scelta svizzera in francese: titolo conforme LPPsi e sede del <strong>MAS in Neuropsicologia</strong> post-laurea (60 ECTS).</td></tr>
+<tr><td><strong>Maastricht University (UM)</strong></td><td>Paesi Bassi · EN</td><td>QS WUR <code>#239</code> <em>(THE top 50–100 storico)</em></td><td>Unica opzione olandese di punta con <strong>Bachelor in inglese confermato per il 2027/28</strong> (<em>numerus fixus</em>, PBL) + Master <em>Neuropsychology</em>. <em>(UvA sta dismettendo la track EN; KU Leuven ha BSc solo NL.)</em></td></tr>
+<tr><td><strong>Sapienza Università di Roma</strong></td><td>Italia · IT / EN</td><td>QS Psych <code>#=57</code> · THE Psych <code>101–125</code> · GRAS <code>101–150</code></td><td>Forte solidità clinica con doppia scelta al Master LM-51 (<em>IT</em> o <em>EN</em>).</td></tr>
+<tr><td><strong>Università di Bologna (Cesena)</strong></td><td>Italia · IT</td><td>QS Psych <code>101–150</code> · THE Psych <code>151–175</code> · THE <code>#130</code></td><td>Master LM-51 <em>Neuroscienze e riabilitazione neuropsicologica</em> tra i più mirati in Italia (accesso libero con verifica requisiti).</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="2-2-diritto">2.2 Diritto</h3>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Scelta</th><th>Paese / Lingua</th><th>Ranking chiave</th><th>Perché è in shortlist</th></tr></thead>
+<tbody>
+<tr><td><strong>Université de Genève (UNIGE)</strong></td><td>Svizzera · FR <em>(+ DE/EN al Master)</em></td><td>QS Law <code>#=81</code> · QS WUR 2027 <code>#168</code></td><td>Miglior ateneo romando nei ranking di diritto; <strong>via diretta</strong> al MLaw svizzero e hub internazionale.</td></tr>
+<tr><td><strong>Université de Fribourg (UNIFR)</strong></td><td>Svizzera · FR <em>(o bilingue FR/DE)</em></td><td>QS WUR 2027 <code>=670</code> <em>(bias GRAS/QS su civil law)</em></td><td>Meta storica degli studenti ticinesi; eccellente ponte FR/DE utile anche per lavorare nel <strong>Canton Berna</strong>.</td></tr>
+<tr><td><strong>Université de Lausanne (UNIL)</strong></td><td>Svizzera · FR</td><td>QS Law <code>151–200</code> · QS WUR 2027 <code>=233</code></td><td>Solida alternativa romanda in diritto svizzero, vicina al Tribunale federale.</td></tr>
+<tr><td><strong>Università di Bologna (UniBo)</strong></td><td>Italia · IT</td><td>QS Law <code>#=41</code> · THE Law <code>#32</code> · GRAS <code>51–75</code></td><td>1ª italiana in tutti i ranking globali di diritto <em>(per diritto IT/UE o ruoli internazionali, <strong>non</strong> abilita direttamente in CH)</em>.</td></tr>
+<tr><td><strong>Università Bocconi</strong> <em>(o <strong>Maastricht</strong>)</em></td><td>Italia · IT / EN <em>(NL · EN)</em></td><td>Bocconi: QS Law <code>#=54</code> · Maastricht: QS <code>#=67</code>, THE <code>#=24</code></td><td>Migliori opzioni <em>Global / European Law</em> in <strong>inglese</strong> (carriere aziendali/compliance/istituzioni UE).</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="2-3-medicina-con-integrazione-neurologia-neuroscienze-neuropsicologia">2.3 Medicina (con integrazione Neurologia / Neuroscienze / Neuropsicologia)</h3>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Scelta</th><th>Paese / Lingua</th><th>Ranking chiave</th><th>Perché è in shortlist</th></tr></thead>
+<tbody>
+<tr><td><strong>Università degli Studi di Milano (Statale)</strong></td><td>Italia · IT / EN (<em>IMS</em>)</td><td>QS Med <code>#65</code> (1ª IT) · GRAS <code>126–150</code></td><td>Eccellenza medica, vicina al Ticino, riconoscimento diretto <strong>MEBEKO</strong>; opzione IT (<em>Semestre Aperto</em>) o EN (<em>IMAT</em>).</td></tr>
+<tr><td><strong>Alma Mater Studiorum – Bologna</strong></td><td>Italia · IT / EN</td><td>QS Med <code>#76</code> · GRAS <code>101–150</code> · THE <code>#130</code></td><td>Miglior equilibrio tra ranking di materia e ranking generale in Italia; riconoscimento diretto MEBEKO.</td></tr>
+<tr><td><strong>Università degli Studi di Padova</strong></td><td>Italia · IT / EN</td><td>QS Med <code>#104</code> · QS <code>#233</code> <em>(2027: <code>#204</code>)</em></td><td>Polo storico di riferimento per <strong>neuroscienze e neuropsicologia</strong> (Master <em>NeuroCARE</em> / <em>Carlo Umiltà</em>).</td></tr>
+<tr><td><strong>Université de Genève (UNIGE)</strong></td><td>Svizzera · FR</td><td>QS Med <code>#136</code> · GRAS <code>101–150</code> · ARWU <code>#55</code></td><td>Accesso <strong>senza EMS</strong> (selezione fine 1° anno <em>concours</em>), sinergia HUG e <strong>MD-PhD in Neuroscienze</strong>.</td></tr>
+<tr><td><strong>Sorbonne Université</strong> <em>(o <strong>Trinity College Dublin</strong>)</em></td><td>Francia · FR <em>(Irlanda · EN)</em></td><td>Sorbonne: QS Med <code>=41</code> · TCD: QS Med <code>#95</code></td><td>Eccellenze UE di vertice con riconoscimento MEBEKO <em>(scadenze imminenti: HPAT 15 gen 2027; Parcoursup 18 gen – 11 mar 2027)</em>.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="2-4-farmacia-farmacista">2.4 Farmacia (Farmacista)</h3>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Scelta</th><th>Paese / Lingua</th><th>Ranking chiave</th><th>Perché è in shortlist</th></tr></thead>
+<tbody>
+<tr><td><strong>Université de Genève (ISPSO)</strong></td><td>Svizzera · FR</td><td>QS Pharm <code>#71</code> · GRAS <code>151–200*</code> · QS WUR 2027 <code>#168</code></td><td>Unica via svizzera completa in francese per l'esame federale (1° anno possibile anche a UNIL/UNINE).</td></tr>
+<tr><td><strong>Università degli Studi di Milano (Statale)</strong></td><td>Italia · IT</td><td>QS Pharm <code>#52</code> · GRAS <code>#23</code> · CENSIS <code>5° (95 pt)</code></td><td>Miglior compromesso IT per qualità scientifica, vicinanza al Ticino e riconoscimento diretto MEBEKO (LM-13 Farmacia).</td></tr>
+<tr><td><strong>Sapienza Università di Roma</strong></td><td>Italia · IT</td><td>QS Pharm <code>=48</code> · GRAS <code>#49</code> · QS WUR 2027 <code>=111</code></td><td>1ª in Italia in QS <em>Pharmacy &amp; Pharmacology</em> 2026 e Top 50 in GRAS 2026.</td></tr>
+<tr><td><strong>Trinity College Dublin (TCD)</strong></td><td>Irlanda · EN</td><td>QS Pharm <code>=28</code> · GRAS <code>201–300</code> · QS WUR 2027 <code>75</code></td><td>Miglior opzione anglofona UE con <strong>MPharm 5 anni integrato</strong> (CAO <code>TR072</code>, abilitante UE).</td></tr>
+<tr><td><strong>Università di Bologna / Campus di Rimini</strong></td><td>Italia · IT / EN</td><td>QS Pharm <code>101–150</code> · GRAS <code>101–150</code> · CENSIS <code>4°</code></td><td>Doppio binario pubblico abilitante <strong>Farmacia (IT)</strong> e <strong><em>Pharmacy</em> (EN, Rimini, ~100 posti)</strong> con riconoscimento diretto MEBEKO.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p><em>Nota <strong>USI Lugano</strong>: non offre Psicologia clinica (solo MSc non clinico in *Health Communication</em>), non offre Diritto svizzero, non offre Farmacia e per Medicina offre solo il <strong>Master (3 anni)</strong>, con il Bachelor partner obbligatoriamente in <strong>tedesco</strong> a Basilea o Berna.*</p>
+
+<h3 id="2-5-insegnante-di-scuola-elementare-in-ticino-istituto-gia-definito">2.5 Insegnante di scuola elementare in Ticino <em>(istituto già definito)</em></h3>
+
+<ul>
+<li><strong>DFA/ASP SUPSI di Locarno</strong> — <em>Bachelor of Arts SUPSI in insegnamento per il livello elementare</em> (180 ECTS, 3 anni, italiano, numero programmato). Nessun confronto universitario richiesto.
+</li>
+</ul>
+
+<hr>
+
+<h2 id="3-confronto-salariale-unificato-praticantato-perfezionamento-e-primi-3-anni-successivi-chf-lordo-annuo-100-fte">3. Confronto salariale unificato — Praticantato / perfezionamento e primi 3 anni successivi (CHF lordo annuo, 100% FTE)</h2>
+
+<blockquote>
+<p><strong>Criterio applicato:</strong> per i <strong>4 percorsi con praticantato, assistenza o perfezionamento post-laurea</strong>, la tabella riporta <strong>tutta la fase formativa/praticantato</strong> seguita dai <strong>primi 3 anni post-abilitazione (Anno 1, Anno 2, Anno 3)</strong>. Per <strong>Insegnante SE (DFA)</strong> e <strong>Diritto — Giurista senza brevetto</strong> non c'è praticantato post-laurea obbligatorio, quindi i 3 anni coincidono con l'ingresso in servizio. <strong>Tutti gli importi sono lordi annui in CHF</strong>; il <strong>netto</strong> è <code>N/D</code> (dipende da comune, stato civile e cassa pensioni).</p>
+</blockquote>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Percorso / Ruolo</th><th>Fase</th><th>Canton Ticino (CHF lordo/anno)</th><th>Canton Berna (CHF lordo/anno)</th></tr></thead>
+<tbody>
+<tr><td><strong>Psicologia → Neuropsicologia FSP</strong></td><td><strong>Formazione FSP (Anni 1–5)</strong><br><em>Anno 1 → Anno 5</em></td><td><strong>Cl. 8:</strong> <code>78'611 → 90'127</code><br><strong>Cl. 9 (<em>Psic. II</em>):</strong> <code>83'633 → 96'051</code> <em>(LStip 2026)</em></td><td><strong>GAV Spitäler LB 17–19:</strong> min <code>77'443–85'389</code> <em>(mercato <code>~74k–95k+</code>; Anno 4–5 verso LB 20–21 min <code>89'834–94'609</code>)</em></td></tr>
+<tr><td></td><td><strong>Post-FSP Anno 1</strong><br><strong>Post-FSP Anno 2</strong><br><strong>Post-FSP Anno 3</strong></td><td><strong>Cl. 10 (<em>Psic. I</em>):</strong> <code>88'633</code> <em>(o <code>98'638–101'972</code> con scatti)</em> · <strong>Cl. 11:</strong> <code>93'625</code><br><strong>Cl. 10:</strong> <code>91'968</code> · <strong>Cl. 11:</strong> <code>97'194</code><br><strong>Cl. 10:</strong> <code>95'303</code> · <strong>Cl. 11:</strong> <code>100'764</code></td><td><strong>LB 22:</strong> <code>99'732 – 159'571</code> <em>(GK 22–24 VS: <code>91'567–101'977</code>)</em><br><strong>LB 22–23:</strong> min <code>99'732–105'214</code> <em>(scatto fisso <code>N/D</code>)</em><br><strong>LB 23–24:</strong> min <code>105'214–111'069</code> <em>(max <code>177'711</code>)</em></td></tr>
+<tr><td><strong>Diritto — Scenario A (Avvocatura)</strong></td><td><strong>Praticantato / <em>Rechtspraktikum</em></strong><br><em>TI: 24 mesi · BE: 18 mesi + esame</em></td><td><strong>Anno 1:</strong> Studio <code>27'300</code> · Stato <code>24'000</code><br><strong>Anno 2:</strong> Studio <code>32'500</code> · Stato <code>24'000</code></td><td><strong>Anno 1:</strong> Studio <code>24'000–32'500</code> · Trib./BE <code>38'338–48'282</code> <em>(Fed <code>54'000–58'500</code>)</em><br><strong>Anno 2:</strong> mesi 13–18 pro-rata · mesi 19–24 esame (<code>N/D</code>)</td></tr>
+<tr><td></td><td><strong>Post-brevetto Anno 1</strong><br><strong>Post-brevetto Anno 2</strong><br><strong>Post-brevetto Anno 3</strong></td><td>Studio: <code>~75'000–100'000</code> <em>(Stato Cl. 10/11: da <code>88'633</code>/<code>93'625</code>)</em><br>Studio: <code>~75'000–100'000+</code> <em>(scatto Stato <code>N/D</code>)</em><br>Studio: <code>N/D</code> puntuale <em>(media agg. tutte anz. <code>~103'015</code>; finanza <code>&gt;100–110k</code>)</em></td><td>Studio: <code>~90'000–115'000</code> <em>(GK 23 6. VS <code>96'601</code>)</em><br>Studio: <code>~100'000–122'000</code> <em>(media tutte anz. <code>116k–122k</code>)</em><br>Studio: <code>~110'000–130'000+</code> <em>(curva GK 23 <code>N/D</code>)</em></td></tr>
+<tr><td><strong>Diritto — Scenario B (Giurista senza brevetto)</strong></td><td><em>Nessun praticantato</em><br><strong>Anni 1–3 d'impiego</strong></td><td><strong>Stato Cl. 9/10:</strong> da <code>83'633</code> / <code>88'633</code> <em>(max <code>141'990</code>)</em><br><strong>Privato:</strong> <code>65'000–85'000</code> <em>(finanza <code>90'000–105'000</code>)</em></td><td><strong>Stato GK 23:</strong> <code>96'408–169'509</code> <em>(6. VS <code>96'601</code>)</em><br><strong>Privato:</strong> <code>82'000–110'000</code> <em>(ass./fin. <code>100'000–115'000</code>)</em></td></tr>
+<tr><td><strong>Medicina → Specializzazione FMH</strong> <em>(escl. turni e picchetti)</em></td><td><strong>Medico assistente (Anni 1–6 FMH)</strong><br><em>Totale 6 anni</em></td><td><strong>EOC:</strong> <code>86'697 → 94'952 → 103'259 → 111'514 → 119'795 → 128'050</code> <em>(tot. <strong><code>644'267</code></strong>)</em></td><td><strong>Insel:</strong> <code>94'557 → 97'374 → 100'191 → 103'008 → 105'825 → 108'643</code> <em>(tot. <strong><code>609'598</code></strong>; Reg. <strong><code>613'724</code></strong>)</em></td></tr>
+<tr><td></td><td><strong>Post-FMH Anno 1</strong> <em>(Capoclinica/Oberarzt)</em><br><strong>Post-FMH Anno 2</strong><br><strong>Post-FMH Anno 3</strong></td><td><strong>EOC Capoclinica:</strong> <strong><code>139'932</code></strong> <em>(10'764 × 13)</em><br><strong>EOC Capoclinica:</strong> <strong><code>145'509</code></strong> <em>(11'193 × 13)</em><br><strong>EOC Capoclinica:</strong> <strong><code>151'060</code></strong> <em>(11'620 × 13)</em></td><td>Ingresso VSAO: <strong><code>~124'595</code></strong> <em>(LB 24 Reg.: <code>111'069–177'711</code>)</em><br><code>N/D</code> scatto fisso <em>(LB 24–25: <code>111'069–187'697</code>)</em><br><code>N/D</code> scatto fisso <em>(LB 25: <code>117'311–187'697</code>)</em></td></tr>
+<tr><td><strong>Farmacia → Specialista FPH</strong></td><td><strong>Tirocinio Master</strong> <em>(25–30 sett.)</em><br><strong>FPH Officina</strong> <em>(2 anni)</em><br><strong>FPH Ospedale</strong> <em>(3 anni)</em></td><td>Pro-rata <code>~48'000–54'000</code> <em>(ufficiale <code>N/D</code>)</em><br>Officina: <code>~70'000–85'000</code><br>Ospedale: <code>90'000–130'000+</code> <em>(cl. EOC <code>N/D</code>)</em></td><td>Pro-rata <code>~50'000–60'000</code> <em>(ufficiale <code>N/D</code>)</em><br>Officina: <code>~88'400–97'750</code><br>Ospedale: <code>90'000–115'000</code> <em>(LB 18–20 GAV 2026)</em></td></tr>
+<tr><td></td><td><strong>Post-FPH Anno 1</strong> <em>(Officina)</em><br><strong>Post-FPH Anno 2</strong> <em>(Officina)</em><br><strong>Post-FPH Anno 3</strong> <em>(Officina)</em><br><strong>Anni 1–3 post-FPH</strong> <em>(Ospedale)</em></td><td><code>~85'000–95'000</code><br><code>~88'000–100'000</code><br><code>~90'000–105'000+</code><br><code>~98'600–130'000+</code> <em>(LStip Cl. 12–14 min <code>98.6k–108.7k</code>)</em></td><td><code>~104'000–110'477</code><br><code>~105'175–115'000</code><br><code>~110'477–125'000+</code><br><code>~120'000–159'570</code> <em>(LB 22 GAV 2026)</em></td></tr>
+<tr><td><strong>Insegnante SE (DFA Locarno)</strong></td><td><em>Nessun praticantato post-diploma</em><br><strong>Anno 1</strong><br><strong>Anno 2</strong><br><strong>Anno 3</strong></td><td><strong>Cl. 6+5 (Aum. 5):</strong> <strong><code>80'161</code></strong><br><strong>Aum. 6:</strong> <strong><code>82'112</code></strong><br><strong>Aum. 7:</strong> <strong><code>84'064</code></strong> <em>(max <code>107'475</code>; att. % parziali)</em></td><td><strong>GK 07 (Stufe 0):</strong> <strong><code>79'890.85</code></strong><br><code>N/D</code> <em>(rif. <code>80'490–81'089</code>)</em><br><code>N/D</code> <em>(rif. <code>81'089–82'288</code>; max <strong><code>126'028</code></strong>)</em></td></tr>
+</tbody>
+</table>
+</div>
+
+<p><em>Nota adeguamenti 2027 già deliberati (tabelle PDF al franco non ancora pubblicate al 29/12/2026):</em> <strong>Ticino</strong> +0,5% carovita Stato/docenti 2027; <strong>Berna</strong> +0,4% carovita + 1,3% progressioni individuali Stato/docenti 2027 e +0,7% generale Insel Gruppe 2027.</p>
+
+<blockquote>
+<p><strong>Confronto grafico del ritorno economico complessivo (Anni 1–18: 2027–2045):</strong><br>Vedi <a href="ritorno-economico.html">ritorno-economico.md</a> (con grafici SVG statici e tabelle anno per anno) e la versione interattiva <a href="ritorno-economico.html">ritorno-economico.html</a>.</p>
+
+<ul>
+<li><strong>Top 3 cumulato al 18° anno — Canton Ticino (CHF lordi base 2026):</strong> <strong>1° Medicina FMH</strong> (<code>1'567'306</code>) · <strong>2° Farmacia Osp.</strong> (<code>1'441'632</code>) · <strong>3° Psicologia FSP</strong> (<code>1'320'127</code>). <em>(Insegnante SE DFA con ipotesi realistica <strong>1 scatto ogni 2 anni</strong>: <code>1'283'676</code>, 5° posto).</em>  
+</li>
+<li><strong>Top 3 cumulato al 18° anno — Canton Berna (CHF lordi base 2026):</strong> <strong>1° Farmacia Osp.</strong> (<code>1'619'500</code>) · <strong>2° Farmacia Off.</strong> (<code>1'526'200</code>) · <strong>3° Avvocato</strong> (<code>1'484'150</code>). <em>(Medicina FMH: <code>1'439'193</code>, 5ª con stima prudente Oberarzt ma pendenza più alta; Insegnante SE DFA con 1 scatto/2 anni: <code>1'242'402</code>, 7°).</em>
+</li>
+</ul>
+</blockquote>
+
+<hr>
+
+<h2 id="4-scadenze-urgenti-per-l-inizio-2027-a-partire-dal-29-dicembre-2026">4. Scadenze urgenti per l'inizio 2027 (a partire dal 29 dicembre 2026)</h2>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Scadenza</th><th>Percorso / Ateneo</th><th>Azione richiesta</th></tr></thead>
+<tbody>
+<tr><td><em>Già scaduta (30 nov 2026)</em></td><td>Farmacia — <strong>ETH Zürich</strong> (MSc da BSc estero)</td><td>Finestra chiusa per l'autunno 2027 <em>(BSc DE ancora aperto fino al 31 mar 2027)</em></td></tr>
+<tr><td><strong>13 gennaio 2027</strong></td><td>Diritto — <strong>Sciences Po Paris</strong></td><td>Round 2 ammissione internazionale (ultima finestra borsa Émile Boutmy)</td></tr>
+<tr><td><strong>15 gennaio 2027</strong></td><td>Psicologia &amp; Diritto — <strong>Maastricht University</strong> <em>(+ <strong>UvA</strong>)</em></td><td><strong>URGENTE:</strong> <em>numerus fixus</em> BSc su Studielink <em>(UvA: verificare stato track EN)</em></td></tr>
+<tr><td><strong>15 gennaio 2027</strong></td><td>Medicina — <strong>Irlanda (HPAT-Ireland)</strong></td><td>Chiusura iscrizione standard HPAT (richiede numero CAO preventivo; CAO ridotta <strong>20 gen</strong>, ordinaria <strong>1 feb 2027</strong>)</td></tr>
+<tr><td><strong>20 gen / 1 feb 2027</strong></td><td>Farmacia — <strong>Trinity College Dublin</strong> (<code>TR072</code>)</td><td><em>Early bird</em> CAO (<strong>20 gen</strong>) / chiusura normale (<strong>1 feb 2027</strong>, 17:00 GMT)</td></tr>
+<tr><td><strong>26 gennaio 2027</strong></td><td>Diritto — <strong>Università Bocconi</strong></td><td><em>Winter Session</em> (test online entro 21 gen 2027)</td></tr>
+<tr><td><strong>10 febbraio 2027</strong></td><td>Diritto — <strong>LUISS</strong></td><td>I sessione ammissione</td></tr>
+<tr><td><strong>12 febbraio 2027</strong></td><td>Medicina — <strong>Vita-Salute San Raffaele</strong></td><td>Chiusura iscrizione test (prove UE/IT 20 feb e 6 mar 2027)</td></tr>
+<tr><td><strong>15 febbraio 2027</strong></td><td>Medicina — <strong>Svizzera (MEDON / swissuniversities)</strong></td><td><strong>SCADENZA PERENTORIA</strong> preiscrizione per tutte le facoltà svizzere (poi EMS <strong>9 lug 2027</strong> se applicabile)</td></tr>
+<tr><td><strong>28 febbraio 2027</strong></td><td><strong>UNIGE</strong> (Psicologia, Diritto, Farmacia) · <strong>UNIL/UNINE</strong> (Farmacia con visto)</td><td>Scadenza candidature esterne / obbligo visto</td></tr>
+<tr><td><strong>1 marzo 2027</strong></td><td>Psicologia — <strong>KU Leuven</strong> (MSc non-EEA) · Diritto — <strong>Sciences Po</strong> (Round 3)</td><td>Scadenza finale Round 3 / MSc non-EEA</td></tr>
+<tr><td><strong>7 marzo 2027</strong></td><td>Psicologia — <strong>Padova</strong> (<em>Psychological Science</em>, EN, non-UE)</td><td>Finestra <em>apply.unipd.it</em> 7 gen – 7 mar 2027 (monitorare bando UE/IT)</td></tr>
+<tr><td><strong>11 marzo 2027</strong></td><td>Medicina &amp; Farmacia — <strong>Francia (<em>Parcoursup</em>)</strong> · Medicina — <strong>Humanitas</strong></td><td>Formulazione voti Sorbonne / Paris Cité / Paris-Saclay (conferma 1° apr); scadenza HUMAT</td></tr>
+<tr><td><strong>5 aprile 2027</strong></td><td><strong>DFA/ASP SUPSI Locarno</strong> (Insegnante SE, TP)</td><td>Scadenza iscrizioni online a.a. 2027/2028 <em>(Open Day: <strong>23 gen 2027</strong>)</em></td></tr>
+<tr><td><strong>30 aprile 2027</strong></td><td><strong>UNIL, UNIFR, UNINE, UNIBAS, UNIBE</strong> (e UNIGE senza visto)</td><td>Scadenza ordinaria titoli CH (Psicologia / Diritto / Farmacia)</td></tr>
+<tr><td><strong>Primavera–estate 2027</strong></td><td><strong>Italia statali</strong> (Medicina, Farmacia, Psicologia, Diritto)</td><td>Monitorare <strong>DM Medicina 2027/2028</strong>, test <strong>TOLC-F / CEnT-S</strong> (Farmacia / Rimini EN) e bandi d'ateneo</td></tr>
+</tbody>
+</table>
+</div>
+
+<hr>
+
+<h2 id="5-prossima-fase-consigliata-valutazione-costi-di-studio-e-imposte">5. Prossima fase consigliata: valutazione costi di studio e imposte</h2>
+
+<p>Per completare la decisione finale, il passo successivo (già pianificato in <a href="../AGENTS.md">AGENTS.md</a>) consisterà nel confrontare:</p>
+
+<ol>
+<li><strong>Tasse universitarie annuali</strong> (CH vs Italia fascia ISEE/forfettaria vs Paesi Bassi/Francia/Irlanda).
+</li>
+<li><strong>Costo della vita stimato</strong> per città (es. Ginevra/Friburgo/Losanna vs Padova/Bologna/Milano/Rimini vs Maastricht/Parigi/Dublino vs Locarno).
+</li>
+<li><strong>Borse di studio</strong> disponibili (es. aiuti cantonali <strong>Ticino</strong>, borse DSU italiane, borse d'ateneo) e <strong>costi di perfezionamento post-laurea</strong> (es. ~CHF 44k per FSP neuropsicologia/psicoterapia).
+</li>
+<li><strong>Potere d'acquisto netto stimato</strong> nei primi anni di carriera (confronto fiscale e costi abitativi Canton Ticino vs Canton Berna).
+</li>
+</ol>
+    </article>
+  </main>
+  <footer class="doc-footer">
+    <span>Convertito da <a href="../shortlist.md">shortlist.md</a></span>
+    <span>Ultimo aggiornamento: 29 dicembre 2026</span>
+  </footer>
+</body>
+</html>

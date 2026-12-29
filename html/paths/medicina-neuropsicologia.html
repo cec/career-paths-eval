@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Medicina con Master in Neuropsicologia — Ricerca Universitaria e Proiezione Salariale — Ricerca Universitaria 2027</title>
+  <style>
+:root {
+  --bg: #f6f8fb;
+  --surface: #ffffff;
+  --surface-alt: #f0f4f9;
+  --text: #1b2430;
+  --muted: #526071;
+  --border: #d8e0ea;
+  --accent: #1d4f91;
+  --accent-soft: #e8f0fb;
+  --code-bg: #eef2f7;
+  --quote-bg: #f2f6fc;
+  --shadow: 0 2px 10px rgba(20, 35, 60, 0.06);
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(29, 79, 145, 0.28);
+}
+
+a:hover {
+  border-bottom-color: var(--accent);
+  background: rgba(29, 79, 145, 0.05);
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 1px 4px rgba(15, 25, 45, 0.04);
+}
+
+.topbar-inner {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 0.65rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.6rem;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--text);
+  margin-right: 0.85rem;
+  border: none;
+  letter-spacing: -0.01em;
+}
+
+.brand:hover { background: none; color: var(--accent); }
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.nav-links a {
+  border: none;
+  padding: 0.32rem 0.7rem;
+  border-radius: 6px;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--muted);
+  transition: background 0.15s, color 0.15s;
+}
+
+.nav-links a:hover {
+  background: var(--surface-alt);
+  color: var(--text);
+}
+
+.nav-links a.active {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.container {
+  max-width: 1220px;
+  margin: 1.75rem auto 3.5rem;
+  padding: 0 1.25rem;
+}
+
+article.doc {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 2.25rem 2.5rem;
+  box-shadow: var(--shadow);
+}
+
+h1 {
+  font-size: 1.95rem;
+  line-height: 1.25;
+  margin: 0 0 1rem;
+  color: #0f2138;
+  letter-spacing: -0.02em;
+  border-bottom: 2px solid var(--accent-soft);
+  padding-bottom: 0.65rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+  line-height: 1.3;
+  margin: 2.25rem 0 0.85rem;
+  color: #14335c;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: 4.5rem;
+}
+
+h3 {
+  font-size: 1.12rem;
+  line-height: 1.35;
+  margin: 1.65rem 0 0.6rem;
+  color: #1b2f4a;
+  scroll-margin-top: 4.5rem;
+}
+
+h4 {
+  font-size: 1rem;
+  margin: 1.25rem 0 0.45rem;
+  color: var(--muted);
+  scroll-margin-top: 4.5rem;
+}
+
+p {
+  margin: 0.65rem 0;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 1.85rem 0;
+}
+
+ul, ol {
+  margin: 0.55rem 0 0.85rem;
+  padding-left: 1.5rem;
+}
+
+li {
+  margin: 0.3rem 0;
+}
+
+li > ul, li > ol {
+  margin: 0.25rem 0 0.35rem;
+}
+
+blockquote {
+  margin: 1rem 0 1.2rem;
+  padding: 0.85rem 1.15rem;
+  background: var(--quote-bg);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 8px 8px 0;
+  color: #243447;
+  font-size: 0.95rem;
+}
+
+blockquote p {
+  margin: 0.3rem 0;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.87em;
+  background: var(--code-bg);
+  color: #1a3250;
+  padding: 0.12em 0.38em;
+  border-radius: 4px;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1rem 0 1.4rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  background: var(--surface);
+}
+
+thead th {
+  background: var(--surface-alt);
+  color: #132d50;
+  font-weight: 600;
+  text-align: left;
+  padding: 0.7rem 0.85rem;
+  border-bottom: 2px solid var(--border);
+  vertical-align: bottom;
+}
+
+tbody td {
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid #e6ecf3;
+  vertical-align: top;
+}
+
+tbody tr:nth-child(even) {
+  background: #fafbfd;
+}
+
+tbody tr:hover {
+  background: #f1f5fb;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+details.toc {
+  margin: 1.1rem 0 1.75rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.65rem 1rem;
+}
+
+details.toc summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: #14335c;
+  user-select: none;
+}
+
+details.toc ul {
+  margin: 0.6rem 0 0.2rem;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+}
+
+details.toc li {
+  margin: 0.2rem 0;
+}
+
+details.toc li.toc-h3 {
+  margin-left: 1.1rem;
+  font-size: 0.86rem;
+}
+
+details.toc a {
+  border: none;
+  color: var(--muted);
+}
+
+details.toc a:hover {
+  color: var(--accent);
+  background: none;
+  text-decoration: underline;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.25rem 1.35rem;
+  box-shadow: var(--shadow);
+  transition: transform 0.12s, border-color 0.15s;
+  color: var(--text);
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  background: var(--surface);
+}
+
+.card h3 {
+  margin: 0 0 0.45rem;
+  color: var(--accent);
+  font-size: 1.12rem;
+}
+
+.card p {
+  margin: 0 0 0.85rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+  flex: 1;
+}
+
+.card .badge {
+  align-self: flex-start;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+}
+
+.meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.75rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  margin: 1.25rem 0;
+  font-size: 0.9rem;
+}
+
+.meta-item strong {
+  display: block;
+  color: #14335c;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.15rem;
+}
+
+footer.doc-footer {
+  max-width: 1220px;
+  margin: 1.5rem auto 2.5rem;
+  padding: 0 1.25rem;
+  font-size: 0.83rem;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  article.doc { padding: 1.35rem 1.15rem; }
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.22rem; }
+  table { font-size: 0.82rem; }
+  thead th, tbody td { padding: 0.5rem 0.6rem; }
+}
+
+@media print {
+  body { background: #ffffff; font-size: 10pt; }
+  .topbar, details.toc { display: none !important; }
+  .container { max-width: none; margin: 0; padding: 0; }
+  article.doc { border: none; box-shadow: none; padding: 0; }
+  .table-wrap { overflow: visible; border: none; }
+  table { font-size: 8.5pt; }
+  a { color: #000000; border: none; }
+  h2, h3 { page-break-after: avoid; }
+  tr { page-break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+  <nav class="topbar"><div class="topbar-inner"><a class="brand" href="../index.html">Ricerca Universitaria 2027</a><div class="nav-links"><a href="../index.html" class="">Indice</a><a href="../shortlist.html">Shortlist</a><a href="../ritorno-economico.html">Ritorno economico</a><a href="psicologia-neuropsicologia.html">Psicologia</a><a href="diritto.html">Diritto</a><a href="medicina-neuropsicologia.html" class="active">Medicina</a><a href="insegnante-scuola-elementare-ticino.html">DFA Locarno</a><a href="farmacia.html">Farmacia</a><a href="../rankings.html">Ranking</a></div></div></nav>
+  <main class="container">
+    <article class="doc">
+      <h1 id="medicina-con-master-in-neuropsicologia-ricerca-universitaria-e-proiezione-salariale">Medicina con Master in Neuropsicologia — Ricerca Universitaria e Proiezione Salariale</h1>
+
+<details class="toc">
+<summary>Indice della pagina</summary>
+<ul>
+<li><a href="#1-panoramica-del-percorso-e-verifica-strutturale">1. Panoramica del percorso e verifica strutturale</a></li>
+<li class="toc-h3"><a href="#1-1-realta-accademica-medicina-con-master-in-neuropsicologia-non-e-un-titolo-unico">1.1 Realtà accademica: &quot;Medicina con Master in Neuropsicologia&quot; non è un titolo unico</a></li>
+<li class="toc-h3"><a href="#1-2-come-un-medico-integra-la-neuropsicologia-e-le-neuroscienze">1.2 Come un medico integra la neuropsicologia e le neuroscienze</a></li>
+<li class="toc-h3"><a href="#1-3-confronto-decisionale-medicina-neurologia-neuropsicologia-vs-psicologia-neuropsicologia">1.3 Confronto decisionale: Medicina + Neurologia/Neuropsicologia vs Psicologia + Neuropsicologia</a></li>
+<li class="toc-h3"><a href="#1-4-allerta-scadenze-imminenti-per-l-a-a-2027-2028-al-29-dicembre-2026">1.4 Allerta scadenze imminenti per l&#x27;a.a. 2027/2028 (al 29 dicembre 2026)</a></li>
+<li class="toc-h3"><a href="#1-5-nota-lingue-e-vincolo-cittadinanza-residenza-in-svizzera">1.5 Nota lingue e vincolo cittadinanza/residenza in Svizzera</a></li>
+<li><a href="#2-tabella-comparativa-universita">2. Tabella comparativa università</a></li>
+<li class="toc-h3"><a href="#2-1-atenei-europei-esclusi-dalla-shortlist-md-per-vincolo-linguistico">2.1 Atenei europei esclusi dalla shortlist MD per vincolo linguistico</a></li>
+<li class="toc-h3"><a href="#2-2-top-5-opzioni-consigliate-allineate-a-it-en-fr">2.2 Top 5 opzioni consigliate (allineate a IT / EN / FR)</a></li>
+<li><a href="#3-riepilogo-dei-ranking-utilizzati">3. Riepilogo dei ranking utilizzati</a></li>
+<li class="toc-h3"><a href="#3-1-limiti-e-divergenze-tra-ranking">3.1 Limiti e divergenze tra ranking</a></li>
+<li><a href="#4-proiezione-salariale-assistenza-fmh-anni-16-e-primi-3-anni-post-fmh">4. Proiezione salariale (assistenza FMH Anni 1–6 e primi 3 anni post-FMH)</a></li>
+<li class="toc-h3"><a href="#4-1-fase-1-medico-assistente-assistenzarzt-anni-16-di-specializzazione-fmh">4.1 Fase 1 — Medico assistente / Assistenzarzt (Anni 1–6 di specializzazione FMH)</a></li>
+<li class="toc-h3"><a href="#4-2-fase-2-primi-3-anni-post-fmh-capoclinica-oberarzt-spitalfacharzt">4.2 Fase 2 — Primi 3 anni post-FMH: Capoclinica / Oberarzt / Spitalfacharzt</a></li>
+<li class="toc-h3"><a href="#4-3-note-contrattuali-indennita-orari-e-aggiornamenti-20262027">4.3 Note contrattuali, indennità, orari e aggiornamenti 2026–2027</a></li>
+<li class="toc-h3"><a href="#4-4-fonti-ufficiali-e-autorevoli-salariali">4.4 Fonti ufficiali e autorevoli salariali</a></li>
+<li><a href="#5-fonti-e-scadenze-critiche-per-l-a-a-2027-2028">5. Fonti e scadenze critiche per l&#x27;a.a. 2027/2028</a></li>
+<li class="toc-h3"><a href="#5-1-cronologia-operativa-delle-scadenze-2027">5.1 Cronologia operativa delle scadenze 2027</a></li>
+<li class="toc-h3"><a href="#5-2-fonti-ufficiali-principali">5.2 Fonti ufficiali principali</a></li>
+<li class="toc-h3"><a href="#5-3-dati-indicati-come-n-d-o-da-verificare-nei-prossimi-mesi">5.3 Dati indicati come N/D o da verificare nei prossimi mesi</a></li>
+</ul>
+</details>
+
+<blockquote>
+<p><strong>Data di aggiornamento:</strong> 29 dicembre 2026<br><strong>Anno di inizio previsto:</strong> Anno accademico 2027/2028<br><strong>Lingue target (ordine di preferenza):</strong> 1ª Italiano · 2ª Inglese · 3ª Francese<br><strong>Mercati di riferimento (stipendi):</strong> Canton Ticino e Canton Berna (Svizzera)<br><strong>Stato budget/tasse:</strong> Da valutare in una fase successiva (nessun ateneo escluso per motivi di costo)</p>
+</blockquote>
+
+<hr>
+
+<h2 id="1-panoramica-del-percorso-e-verifica-strutturale">1. Panoramica del percorso e verifica strutturale</h2>
+
+<h3 id="1-1-realta-accademica-medicina-con-master-in-neuropsicologia-non-e-un-titolo-unico">1.1 Realtà accademica: "Medicina con Master in Neuropsicologia" non è un titolo unico</h3>
+
+<p>In Svizzera, Italia e Unione Europea <strong>non esiste un unico corso di laurea standard denominato "Medicina con Master in Neuropsicologia"</strong>. Si tratta in realtà della combinazione di due ambiti distinti (medico-clinico e neuropsicologico/neuroscientifico) che si integrano in fasi successive:</p>
+
+<ol>
+<li><strong>Laurea in Medicina umana (6 anni)</strong>
+
+<ul>
+<li><strong>Svizzera:</strong> 3 anni di <em>Bachelor of Medicine</em> (BMed) + 3 anni di <em>Master of Medicine</em> (MMed), seguiti dall'<strong>Esame federale in medicina umana</strong>.
+</li>
+<li><strong>Italia / UE:</strong> 6 anni a ciclo unico (360 CFU/ECTS in <em>Medicina e Chirurgia</em> / <em>Medicine and Surgery</em>), riconosciuto in Svizzera tramite procedura di riconoscimento diretto <strong>MEBEKO</strong> (Ufficio federale della sanità pubblica – UFSP/BAG) per i diplomi UE/AELS (<a href="https://www.bag.admin.ch" target="_blank" rel="noopener noreferrer">bag.admin.ch</a>).
+</li>
+</ul></li>
+<li><strong>Abilitazione e requisito linguistico in Svizzera (MEBEKO / MedReg)</strong>
+
+<ul>
+<li>I documenti di domanda MEBEKO possono essere presentati in italiano, francese, tedesco o inglese.
+</li>
+<li>Per l'esercizio della professione medica e l'iscrizione nel registro <strong>MedReg</strong> è richiesto un livello almeno <strong>B2</strong> in una lingua ufficiale svizzera (italiano, francese o tedesco), dimostrabile tramite diploma linguistico riconosciuto (entro 6 anni), titolo universitario/perfezionamento nella lingua oppure almeno 3 anni di pratica recente.
+</li>
+</ul></li>
+<li><strong>Specializzazione medica federale FMH / SIWF (6 anni)</strong>
+
+<ul>
+<li>Dopo la laurea in Medicina, per lavorare come specialista clinico nell'ambito del cervello, della cognizione e del comportamento, i due titoli specialistici svizzeri principali regolati da SIWF/FMH sono:
+
+<ul>
+<li><strong>Neurologia FMH (6 anni):</strong> 1 anno di Medicina interna generale (stazionario), 3–4 anni di neurologia clinica/neuroriabilitazione (di cui almeno 2 in categoria A), 1–2 anni di neurofisiologia clinica e medicina del sonno, con fino a 1 anno opzionale riconoscibile in ricerca o discipline affini (inclusa psichiatria). Fonte: <a href="https://www.siwf.ch" target="_blank" rel="noopener noreferrer">SIWF</a> / <a href="https://www.swissneuro.ch" target="_blank" rel="noopener noreferrer">SwissNeuro</a>.
+</li>
+<li><strong>Psichiatria e psicoterapia FMH (6 anni):</strong> 4–5 anni in psichiatria e 1 anno di medicina somatica clinica (con possibili intersezioni/riconoscimenti). Fonte: <a href="https://www.siwf.ch" target="_blank" rel="noopener noreferrer">SIWF</a>.
+</li>
+</ul></li>
+</ul></li>
+</ol>
+
+<h3 id="1-2-come-un-medico-integra-la-neuropsicologia-e-le-neuroscienze">1.2 Come un medico integra la neuropsicologia e le neuroscienze</h3>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Strada integrativa</th><th>Dove e come funziona</th><th>Accessibilità per i medici</th><th>Valore / Limiti</th></tr></thead>
+<tbody>
+<tr><td><strong>a) MD-PhD o MSc/Dottorato in Neuroscienze</strong></td><td><strong>Svizzera:</strong> programmi MD-PhD (es. <strong>UNIGE</strong> <em>Faculty of Medicine</em> / <em>Geneva University Neurocenter</em>, 3–4 anni; <strong>UZH–ETH</strong> <em>Neuroscience Center Zurich – ZNZ</em> / <em>Life Science Zurich Graduate School</em>). Borse nazionali <em>Swiss National MD-PhD Fellowships</em> (SAMW/FNS, 2–3 anni).</td><td><strong>Alta</strong> (progettati espressamente per laureati in Medicina).</td><td>Ideale per profilo medico-ricercatore (<em>clinician-scientist</em>) in neuroscienze cognitive, neuroimaging o neurologia clinica.</td></tr>
+<tr><td><strong>b) Master universitari di II livello / Scuole di Specializzazione in Italia</strong></td><td><strong>Padova:</strong> <em>Master di II livello in Neuropsicologia Clinica "Carlo Umiltà"</em> (60 CFU, blended) e <em>NeuroCARE</em> (età evolutiva, spesso aperto anche a medici specialisti/specializzandi in Neurologia, NPI, Psichiatria, Fisiatria). <strong>Milano-Bicocca</strong> e <strong>Sapienza Roma:</strong> Scuole di Specializzazione quadriennali in Neuropsicologia (verifica bando annuale per eventuali posti/requisiti aperti ai medici).</td><td><strong>Parziale / variabile per bando</strong> (molti Master II livello in area psicologica richiedono la laurea in Psicologia; verificare sempre il singolo bando).</td><td>I Master universitari conferiscono CFU e perfezionamento, ma <strong>non sostituiscono</strong> la specializzazione medica e <strong>non abilitano</strong> alla psicoterapia.</td></tr>
+<tr><td><strong>c) Formazione continua CAS / DAS / MAS in Svizzera</strong></td><td><strong>UNIBE / Inselspital:</strong> <em>CAS in Brain Health</em> (15 ECTS, inglese, con EAN), pensato proprio per medici e professionisti sanitari. <strong>UNIGE</strong> (<em>MAS in Neuropsicologia</em>, 60 ECTS) e <strong>UZH</strong> (<em>DAS/MAS Neuropsychologie</em>).</td><td><strong>Alta per CAS interprofessionali (es. UNIBE Brain Health)</strong>; <strong>limitata/chiusa per i MAS in Neuropsicologia</strong> (storicamente riservati a chi ha un Master in Psicologia ai sensi della LPsy).</td><td>Il titolo federale/FSP di neuropsicologo resta di norma legato al percorso di Psicologia.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="1-3-confronto-decisionale-medicina-neurologia-neuropsicologia-vs-psicologia-neuropsicologia">1.3 Confronto decisionale: Medicina + Neurologia/Neuropsicologia vs Psicologia + Neuropsicologia</h3>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Criterio</th><th>Medicina + Specializzazione FMH (Neurologia / Psichiatria)</th><th>Psicologia + Master + Specializzazione FSP in Neuropsicologia</th></tr></thead>
+<tbody>
+<tr><td><strong>Durata fino al titolo specialistico</strong></td><td><strong>12 anni</strong> (6 anni laurea + 6 anni specializzazione FMH), con stipendio pieno già negli ultimi 6 anni come medico assistente.</td><td><strong>~10 anni</strong> (5 anni Bachelor+Master + ~5 anni formazione post-laurea FSP/MAS svolta lavorando).</td></tr>
+<tr><td><strong>Titolo rilasciato in Svizzera</strong></td><td>Medico specialista <strong>FMH</strong> (Neurologia o Psichiatria e psicoterapia).</td><td>Psicologo/a specialista in Neuropsicologia <strong>FSP</strong> (riconosciuto a livello federale, LPsy).</td></tr>
+<tr><td><strong>Focus clinico e diagnostico</strong></td><td>Diagnosi medica differenziale, esami strumentali (EEG, RMN, neurofisiologia), eziologia organica, gestione acuta (ictus, epilessia, demenze).</td><td>Valutazione psicometrica e cognitiva approfondita, profili neuropsicologici, riabilitazione cognitiva, <em>memory clinic</em> e neuropsicologia evolutiva/adulto.</td></tr>
+<tr><td><strong>Prescrizione farmacologica</strong></td><td><strong>Sì</strong> (piena responsabilità prescrittiva).</td><td><strong>No</strong>.</td></tr>
+<tr><td><strong>Ingresso universitario 2027</strong></td><td>Molto selettivo (EMS / <em>concours</em> / Semestre Aperto / IMAT / HPAT / LPS) e <strong>scadenze ravvicinate (gen–feb 2027)</strong>.</td><td>Generalmente meno vincolato (variabile per ateneo).</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="1-4-allerta-scadenze-imminenti-per-l-a-a-2027-2028-al-29-dicembre-2026">1.4 Allerta scadenze imminenti per l'a.a. 2027/2028 (al 29 dicembre 2026)</h3>
+
+<blockquote>
+<p>[!CAUTION] <strong>Scadenze critiche entro le prossime 7 settimane:</strong></p>
+
+<ul>
+<li><strong>15 gennaio 2027 (17:15 GMT):</strong> chiusura iscrizioni standard test <strong>HPAT-Ireland</strong> (richiede numero CAO preventivo!).
+</li>
+<li><strong>20 gennaio / 1° febbraio 2027:</strong> scadenza domanda <strong>CAO</strong> Irlanda (tariffa ridotta €35 / scadenza ordinaria €50 per TCD e UCD).
+</li>
+<li><strong>12 febbraio 2027 (ore 12:00):</strong> chiusura iscrizioni test <strong>Vita-Salute San Raffaele</strong> (corsi IT e IMD EN; candidati con titoli esteri devono registrarsi prima per la valutazione documenti).
+</li>
+<li><strong>15 febbraio 2027:</strong> <strong>scadenza perentoria di preiscrizione obbligatoria su MEDON (swissuniversities)</strong> per tutte le università svizzere di Medicina (senza questo passaggio non si può accedere né all'EMS né ai corsi 2027/2028).
+</li>
+<li><strong>18 gennaio – 11 marzo 2027:</strong> formulazione voti su <strong>Parcoursup</strong> Francia (Sorbonne Université / Université Paris Cité — nuova <em>Licence Portail Santé</em> dal 2027).
+</li>
+</ul>
+</blockquote>
+
+<h3 id="1-5-nota-lingue-e-vincolo-cittadinanza-residenza-in-svizzera">1.5 Nota lingue e vincolo cittadinanza/residenza in Svizzera</h3>
+
+<ul>
+<li><strong>Lingue:</strong> In Svizzera, solo <strong>UNIGE</strong> e <strong>UNIL</strong> offrono il Bachelor interamente in francese (3ª lingua). <strong>UNIFR</strong> è bilingue <strong>FR/DE</strong> (con esami a scelta in FR o DE, ma comprensione passiva della lingua partner richiesta). <strong>USI Lugano</strong> offre <strong>solo il Master (3 anni)</strong> in inglese e italiano clinico; il suo contingente di Bachelor (30 posti totali: 15 a Basilea, 15 a Berna) si svolge <strong>integralmente in tedesco</strong>. Gli atenei svizzeri leader nei ranking (<strong>UZH, UNIBE, UNIBAS</strong>) insegnano il Bachelor in <strong>tedesco</strong> e richiedono l'EMS.
+</li>
+<li><strong>Restrizioni per candidati stranieri in Svizzera:</strong> Chi <strong>non</strong> possiede passaporto svizzero né permesso di domicilio <strong>C</strong> o permesso <strong>B</strong> idoneo (es. ricongiungimento familiare di cittadini CH/UE-AELS, o B attività lucrativa con requisiti specifici di durata/attinenza sanitaria) <strong>non è ammesso</strong> agli studi di Medicina in Svizzera; un permesso di soggiorno solo per studio non è sufficiente (cfr. <a href="https://www.swissuniversities.ch" target="_blank" rel="noopener noreferrer">swissuniversities.ch</a>). La scadenza per dimostrare tali requisiti è il <strong>15 febbraio 2027</strong>.
+</li>
+</ul>
+
+<hr>
+
+<h2 id="2-tabella-comparativa-universita">2. Tabella comparativa università</h2>
+
+<blockquote>
+<p><strong>Legenda scope dei programmi:</strong> <code>[MD 6 anni]</code> = laurea completa in Medicina · <code>[Solo Master 3 anni]</code> = accesso successivo a un Bachelor svizzero · <code>[Contesto DE]</code> = eccellenza svizzera riportata per completezza, ma Bachelor in tedesco + test EMS.<br><strong>Nota ranking:</strong> I ranking <strong>per materia</strong> riportati nella colonna principale sono <strong>QS World University Rankings by Subject 2026 — Medicine</strong> (dove disponibili); tra parentesi sono riportati, quando verificati, <strong>GRAS 2026 — Clinical Medicine</strong> e <strong>THE Subject 2026 — Medical and Health</strong>. Per molte università europee la posizione esatta THE Subject 2026 non era accessibile pubblicamente nelle fonti verificate ed è indicata come <code>N/D</code>.</p>
+</blockquote>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Università</th><th>Paese/Città</th><th>Programma</th><th>Ranking materia</th><th>Ranking generale</th><th>Fonte e anno</th><th>Lingua</th><th>Note chiave</th></tr></thead>
+<tbody>
+<tr><td><strong>Sorbonne Université</strong></td><td>Francia / Parigi</td><td><code>[MD 6 anni]</code> <em>Licence Portail Santé (LPS)</em> → Medicina</td><td><strong>=41</strong> (score 76,5) — QS <em>Medicine</em>; THE Med&amp;Health: <code>N/D</code>; GRAS Clin. Med.: <code>N/D</code></td><td><strong>=72</strong> (QS World 2026)</td><td>QS Subject &amp; World 2026; <a href="https://sante.sorbonne-universite.fr" target="_blank" rel="noopener noreferrer">sante.sorbonne-universite.fr</a></td><td><strong>Francese</strong> (3ª)</td><td>1ª in Francia per Medicina in QS; forte rete ospedaliera AP-HP (Pitié-Salpêtrière). Dal 2027 passa da PASS/LAS alla nuova <strong>LPS</strong>. Parcoursup: 18 gen – 11 mar 2027.</td></tr>
+<tr><td><strong>Università degli Studi di Milano (Statale)</strong></td><td>Italia / Milano</td><td><code>[MD 6 anni]</code> <em>Medicina e Chirurgia</em> (IT) &amp; <em>International Medical School – IMS</em> (EN)</td><td><strong>65</strong> — QS <em>Medicine</em>; <strong>126–150</strong> — GRAS <em>Clinical Medicine</em>; THE Med&amp;Health: <code>N/D</code></td><td><strong>276</strong> (QS World 2026); <strong>301–350</strong> (THE World 2026)</td><td>QS 2026 (<a href="https://www.unimi.it" target="_blank" rel="noopener noreferrer">unimi.it</a>); GRAS 2026; THE 2026</td><td><strong>Italiano</strong> (1ª) o <strong>Inglese</strong> (2ª)</td><td>1ª in Italia per Medicina in QS 2026. IT: <strong>Semestre Aperto</strong>. EN (IMS, Ospedale Niguarda): <strong>IMAT</strong> (data 2027 attesa; italiano richiesto dal 3° anno per tirocini).</td></tr>
+<tr><td><strong>Alma Mater Studiorum – Università di Bologna</strong></td><td>Italia / Bologna</td><td><code>[MD 6 anni]</code> <em>Medicina e Chirurgia</em> (IT) &amp; <em>Medicine and Surgery</em> (EN)</td><td><strong>76</strong> (su 850) — QS <em>Medicine</em>; <strong>101–150</strong> — GRAS <em>Clinical Medicine</em>; THE Med&amp;Health: <code>N/D</code></td><td><strong>138</strong> (QS World 2026); <strong>130</strong> (THE World 2026)</td><td>QS 2026 (<a href="https://www.unibo.it" target="_blank" rel="noopener noreferrer">unibo.it</a>); GRAS 2026; THE 2026</td><td><strong>Italiano</strong> (1ª) o <strong>Inglese</strong> (2ª)</td><td>Ottimo equilibrio tra ranking materia e ranking generale. IT: <strong>Semestre Aperto</strong>. EN: <strong>IMAT</strong>.</td></tr>
+<tr><td><strong>Université Paris Cité</strong></td><td>Francia / Parigi</td><td><code>[MD 6 anni]</code> <em>Licence Portail Santé (LPS)</em> → Medicina</td><td><strong>80</strong> (score 71,2) — QS <em>Medicine</em>; THE Med&amp;Health: <code>N/D</code>; GRAS Clin. Med.: <code>N/D</code></td><td><strong>236</strong> (QS World 2026)</td><td>QS 2026; <a href="https://u-paris.fr" target="_blank" rel="noopener noreferrer">u-paris.fr</a></td><td><strong>Francese</strong> (3ª)</td><td>Polo medico-scientifico di primo piano a Parigi; dal 2027 transizione PASS/LAS → <strong>LPS</strong>. Parcoursup: 18 gen – 11 mar 2027.</td></tr>
+<tr><td><strong>Trinity College Dublin (TCD)</strong></td><td>Irlanda / Dublino</td><td><code>[MD 6 anni / 5 anni]</code> <em>Medicine</em> (MB BCh BAO)</td><td><strong>95</strong> — QS <em>Medicine</em>; THE Med&amp;Health: <code>N/D</code>; GRAS Clin. Med.: <code>N/D</code></td><td><strong>82</strong> (QS World 2026)</td><td>QS 2026 (<a href="https://www.tcd.ie" target="_blank" rel="noopener noreferrer">tcd.ie</a>)</td><td><strong>Inglese</strong> (2ª)</td><td>1ª in Irlanda per Medicina. Ammissione UE via <strong>CAO</strong> + <strong>HPAT-Ireland</strong> (nuovo punteggio 2027: max 625 + 150 = 775). <strong>HPAT: 15 gen 2027!</strong> CAO: 1 feb 2027.</td></tr>
+<tr><td><strong>Università degli Studi di Padova</strong></td><td>Italia / Padova</td><td><code>[MD 6 anni]</code> <em>Medicina e Chirurgia</em> (IT) &amp; <em>Medicine and Surgery</em> (EN)</td><td><strong>104</strong> — QS <em>Medicine</em> (area <em>Life Sciences &amp; Med.</em> <strong>100</strong>); GRAS/THE: <code>N/D</code></td><td><strong>233</strong> (QS World 2026); <strong>201–250</strong> (THE World 2026)</td><td>QS 2026 (<a href="https://www.unipd.it" target="_blank" rel="noopener noreferrer">unipd.it</a>); THE 2026</td><td><strong>Italiano</strong> (1ª) o <strong>Inglese</strong> (2ª)</td><td>Polo storico eccellente per <strong>neuroscienze e neuropsicologia</strong> (ospita anche Master <em>NeuroCARE</em> e <em>Carlo Umiltà</em>). IT: <strong>Semestre Aperto</strong>. EN: <strong>IMAT</strong>.</td></tr>
+<tr><td><strong>Sapienza Università di Roma</strong></td><td>Italia / Roma</td><td><code>[MD 6 anni]</code> <em>Medicina e Chirurgia</em> (IT) &amp; <em>Medicine and Surgery – Course F</em> (EN)</td><td><strong>=113</strong> (score 73,3)* — QS <em>Medicine</em>; <strong>176–200</strong> — GRAS <em>Clinical Medicine</em></td><td><strong>128</strong> (QS World 2026); <strong>170</strong> (THE World 2026)</td><td>QS 2026 (<a href="https://www.uniroma1.it" target="_blank" rel="noopener noreferrer">uniroma1.it</a>); GRAS 2026; THE 2026</td><td><strong>Italiano</strong> (1ª) o <strong>Inglese</strong> (2ª)</td><td>1° ateneo generalista italiano nel QS World 2026. *Nota: discrepanza tra fonti sul rank esatto Medicina 2026 (da verificare sul portale QS). Ospita la prima Scuola di Specializzazione in Neuropsicologia in Italia. IT: Semestre Aperto; EN: IMAT.</td></tr>
+<tr><td><strong>Université de Genève (UNIGE)</strong></td><td>Svizzera / Ginevra</td><td><code>[MD 6 anni]</code> BMed + MMed <em>Médecine humaine</em></td><td><strong>136</strong> — QS <em>Medicine</em>; <strong>101–150</strong> — GRAS <em>Clinical Medicine</em>; THE Med&amp;Health: <code>N/D</code></td><td><strong>155</strong> (QS World 2026); <strong>55</strong> (ARWU 2026)</td><td>QS 2026; ARWU/GRAS 2026 (<a href="https://www.unige.ch" target="_blank" rel="noopener noreferrer">unige.ch</a>)</td><td><strong>Francese</strong> (3ª)</td><td><strong>Nessun EMS</strong>, ma dura <strong>selezione fine 1° anno (<em>concours</em>)</strong>. Eccellenza neuroscienze (HUG, <em>Geneva University Neurocenter</em>, <strong>MD-PhD</strong>). <strong>swissuniversities: 15 feb 2027.</strong></td></tr>
+<tr><td><strong>University College Dublin (UCD)</strong></td><td>Irlanda / Dublino</td><td><code>[MD 6 anni / 5 anni]</code> <em>Medicine</em> (MB BCh BAO)</td><td><strong>=143</strong> (score 66,1) — QS <em>Medicine</em>; THE Med&amp;Health: <code>N/D</code>; GRAS: <code>N/D</code></td><td><strong>118</strong> (QS World 2026; <strong>100</strong> in QS 2027)</td><td>QS 2026/2027 (<a href="https://www.ucd.ie" target="_blank" rel="noopener noreferrer">ucd.ie</a>)</td><td><strong>Inglese</strong> (2ª)</td><td>Ammissione UE via <strong>CAO + HPAT</strong> (nuovo punteggio 2027: max 775). <strong>HPAT: 15 gen 2027!</strong> CAO: 1 feb 2027.</td></tr>
+<tr><td><strong>Università Vita-Salute San Raffaele</strong></td><td>Italia / Milano</td><td><code>[MD 6 anni]</code> <em>Medicina e Chirurgia</em> (IT) &amp; <em>IMD Program</em> (EN)</td><td><strong>164</strong> — QS <em>Medicine</em>; THE Med&amp;Health: <code>N/D</code>; GRAS: <code>N/D</code></td><td><code>N/D</code> (QS 2026)</td><td>QS Subject 2026 (<a href="https://www.unisr.it" target="_blank" rel="noopener noreferrer">unisr.it</a>)</td><td><strong>Italiano</strong> (1ª) o <strong>Inglese</strong> (2ª)</td><td>Ateneo privato ad altissima ricerca clinica (+55 posizioni in QS Medicine 2026). Test online proprio (2 sessioni, miglior punteggio). <strong>Scadenza: 12 feb 2027 (ore 12:00).</strong></td></tr>
+<tr><td><strong>Université de Lausanne (UNIL)</strong></td><td>Svizzera / Losanna</td><td><code>[MD 6 anni]</code> BMed + MMed <em>Médecine</em></td><td><strong>170</strong> — QS <em>Medicine</em>; GRAS/THE Med&amp;Health: <code>N/D</code></td><td><strong>212</strong> (QS World 2026); <strong>151–200</strong> (ARWU 2026)</td><td>QS 2026; ARWU 2026 (<a href="https://www.unil.ch" target="_blank" rel="noopener noreferrer">unil.ch</a>)</td><td><strong>Francese</strong> (3ª)</td><td><strong>Nessun EMS</strong>, selezione fine 1° anno (<em>concours</em>). Stretta sinergia con <strong>CHUV</strong> e polo neuroscienze romando (<em>Neuro-Romandie</em>). <strong>swissuniversities: 15 feb 2027.</strong></td></tr>
+<tr><td><strong>Università di Pavia</strong></td><td>Italia / Pavia</td><td><code>[MD 6 anni]</code> <em>Medicina e Chirurgia – Golfo</em> (IT) &amp; <em>Harvey Course</em> (EN)</td><td><strong>201–250</strong> — QS <em>Medicine</em>; GRAS/THE Med&amp;Health: <code>N/D</code></td><td><strong>423</strong> (QS World 2026)</td><td>QS 2026 (<a href="https://www.unipv.it" target="_blank" rel="noopener noreferrer">unipv.it</a>)</td><td><strong>Italiano</strong> (1ª) o <strong>Inglese</strong> (2ª)</td><td><em>Harvey Course</em> è il primo corso di Medicina in inglese in uno stato pubblico italiano (2009), Policlinico San Matteo. Vicinissima al Ticino. IT: Semestre Aperto; EN: IMAT.</td></tr>
+<tr><td><strong>Humanitas University</strong></td><td>Italia / Milano (Rozzano)</td><td><code>[MD 6 anni]</code> <em>Medicine and Surgery</em> (EN) &amp; <em>MEDTEC School</em> (EN)</td><td><strong>251–300</strong> — QS <em>Medicine</em>; THE Med&amp;Health: <code>N/D</code>; GRAS: <code>N/D</code></td><td><strong>251–300</strong> (THE World 2026)</td><td>QS 2026; THE 2026 (<a href="https://www.hunimed.eu" target="_blank" rel="noopener noreferrer">hunimed.eu</a>)</td><td><strong>Inglese</strong> (2ª)</td><td>Privata, campus internazionale. Test proprio <strong>HUMAT</strong> (online, 2 tornate: 18–19 mar e 8–9 apr 2027). <strong>Scadenza entrambe le tornate: 11 mar 2027</strong> (solo 2ª: 1 apr 2027).</td></tr>
+<tr><td><strong>Università della Svizzera italiana (USI)</strong></td><td>Svizzera / Lugano</td><td><code>[Solo Master 3 anni]</code> <em>Master of Medicine</em> (MMed, 180 ECTS)</td><td><strong>401–500</strong> — THE <em>Medical and Health</em> 2026; QS Med.: <code>N/D</code></td><td><strong>473</strong> (QS World 2026)</td><td>THE 2026; QS 2026 (<a href="https://www.usi.ch" target="_blank" rel="noopener noreferrer">usi.ch</a>)</td><td><strong>Inglese</strong> (teoria) + <strong>Italiano</strong> (tirocini clinici)</td><td><strong>Attenzione:</strong> non eroga il Bachelor in italiano! I 30 posti BMed USI si svolgono <strong>integralmente in tedesco</strong> a Basilea (15) o Berna (15), con rientro garantito a Lugano per il Master. Altri accessi da partner svizzeri (UNIBAS, UNIBE, ETH, UZH).</td></tr>
+<tr><td><strong>Université de Fribourg (UNIFR)</strong></td><td>Svizzera / Friburgo</td><td><code>[MD 6 anni]</code> BMed bilingue (3 anni) + MMed (3 anni)</td><td><code>N/D</code> (QS/THE/GRAS <em>Medicine</em> non verificato)</td><td><code>N/D</code></td><td><a href="https://www.unifr.ch" target="_blank" rel="noopener noreferrer">unifr.ch</a></td><td><strong>Bilingue FR/DE</strong></td><td><strong>Numerus clausus / EMS</strong> (test sostenibile in FR o DE). Esami a scelta in FR/DE, ma <strong>comprensione passiva del tedesco obbligatoria</strong>. <strong>swissuniversities: 15 feb 2027.</strong></td></tr>
+<tr><td><strong>Universität Zürich (UZH)</strong></td><td>Svizzera / Zurigo</td><td><code>[Contesto DE]</code> <code>[MD 6 anni]</code> BMed + MMed <em>Humanmedizin</em></td><td><strong>=62</strong> (score 73,1) — QS <em>Medicine</em>; <strong>76–100</strong> — GRAS <em>Clinical Medicine</em></td><td><strong>100</strong> (QS World 2026); <strong>65</strong> (ARWU 2026)</td><td>QS 2026; ARWU/GRAS 2026 (<a href="https://www.uzh.ch" target="_blank" rel="noopener noreferrer">uzh.ch</a>)</td><td><strong>Tedesco</strong></td><td><strong>1ª in Svizzera</strong> per Medicina (QS). Partner <strong>ETH</strong> (#72 QS Med., #19 ARWU 2026) e <em>Neuroscience Center Zurich (ZNZ)</em> / MD-PhD. <strong>EMS obbligatorio + Bachelor in tedesco.</strong></td></tr>
+<tr><td><strong>Universität Bern (UNIBE)</strong></td><td>Svizzera / Berna</td><td><code>[Contesto DE]</code> <code>[MD 6 anni]</code> BMed + MMed <em>Humanmedizin</em></td><td><strong>117</strong> (score 67,5) — QS <em>Medicine</em>; GRAS/THE: <code>N/D</code></td><td><strong>184</strong> (QS World 2026); <strong>151–200</strong> (ARWU 2026)</td><td>QS 2026; ARWU 2026 (<a href="https://www.unibe.ch" target="_blank" rel="noopener noreferrer">unibe.ch</a>)</td><td><strong>Tedesco</strong></td><td>Sede dell'<strong>Inselspital</strong> e del <em>CAS in Brain Health</em> (EN, EAN). <strong>EMS obbligatorio + Bachelor in tedesco.</strong> Partner USI (15 posti BMed).</td></tr>
+<tr><td><strong>Universität Basel (UNIBAS)</strong></td><td>Svizzera / Basilea</td><td><code>[Contesto DE]</code> <code>[MD 6 anni]</code> BMed + MMed <em>Humanmedizin</em></td><td><strong>123</strong> — QS <em>Medicine</em>; GRAS/THE: <code>N/D</code></td><td><strong>158</strong> (QS World 2026); <strong>91</strong> (ARWU 2026)</td><td>QS 2026; ARWU 2026 (<a href="https://www.unibas.ch" target="_blank" rel="noopener noreferrer">unibas.ch</a>)</td><td><strong>Tedesco</strong></td><td>Hub biomedico e farmaceutico. <strong>EMS obbligatorio + Bachelor in tedesco.</strong> Partner USI (15 posti BMed).</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="2-1-atenei-europei-esclusi-dalla-shortlist-md-per-vincolo-linguistico">2.1 Atenei europei esclusi dalla shortlist MD per vincolo linguistico</h3>
+
+<ul>
+<li><strong>Karolinska Institutet (Svezia):</strong> il corso di laurea in Medicina (<em>Läkarprogrammet</em>) è erogato <strong>interamente in svedese</strong> (<a href="https://ki.se" target="_blank" rel="noopener noreferrer">ki.se</a>) → <strong>non adatto</strong> per il ciclo MD in IT/EN/FR. Resta un'opzione d'eccellenza solo per un eventuale Master/PhD post-laurea in Neuroscienze in inglese.
+</li>
+<li><strong>KU Leuven (Belgio):</strong> il percorso di Medicina (<em>Geneeskunde</em>) è erogato <strong>prevalentemente in olandese</strong> (<a href="https://www.kuleuven.be" target="_blank" rel="noopener noreferrer">kuleuven.be</a>) → <strong>non adatto</strong> per il ciclo MD in IT/EN/FR. Valutabile eventualmente solo per formazione/ricerca post-laurea in inglese.
+</li>
+</ul>
+
+<h3 id="2-2-top-5-opzioni-consigliate-allineate-a-it-en-fr">2.2 Top 5 opzioni consigliate (allineate a IT / EN / FR)</h3>
+
+<ol>
+<li><strong>Università degli Studi di Milano (Statale)</strong> — <em>IT (Semestre Aperto) / EN (IMS via IMAT)</em>: <strong>1ª in Italia</strong> per Medicina (QS #65), ottima prossimità al Canton Ticino, riconoscimento diretto MEBEKO.
+</li>
+<li><strong>Alma Mater Studiorum – Università di Bologna</strong> — <em>IT / EN</em>: <strong>QS #76 Medicina</strong>, ottima reputazione generale (QS #138, THE #130) e GRAS Clinical Medicine #101–150.
+</li>
+<li><strong>Università degli Studi di Padova</strong> — <em>IT / EN</em>: polo italiano di riferimento per <strong>neuroscienze e neuropsicologia</strong> (Master <em>NeuroCARE</em> e <em>Carlo Umiltà</em> in sede), QS #104 Medicina (#100 area <em>Life Sciences &amp; Medicine</em>).
+</li>
+<li><strong>Université de Genève (UNIGE)</strong> — <em>FR</em>: scelta svizzera francofona d'eccellenza (<strong>no EMS</strong>, selezione al 1° anno), fortissima integrazione ospedaliero-scientifica con <strong>HUG</strong> e percorso <strong>MD-PhD in Neuroscienze</strong> (accesso soggetto a cittadinanza CH o permesso idoneo).
+</li>
+<li><strong>Sorbonne Université</strong> <em>(FR)</em> oppure <strong>Trinity College Dublin</strong> <em>(EN)</em>: alternative UE di vertice (<strong>#41</strong> e <strong>#95</strong> QS Medicine) con riconoscimento diretto MEBEKO in Svizzera. Attenzione alle scadenze imminenti (HPAT <strong>15 gen 2027</strong>, Parcoursup <strong>18 gen – 11 mar 2027</strong>).
+</li>
+</ol>
+
+<blockquote>
+<p><strong>Opzione tattica per rientrare in Ticino:</strong> frequentare la laurea di 6 anni in <strong>Italia (IT o EN)</strong>, ottenere il riconoscimento diretto <strong>MEBEKO</strong>, e rientrare in <strong>Ticino (EOC)</strong> o a <strong>Berna (Insel Gruppe)</strong> per la specializzazione <strong>FMH in Neurologia/Psichiatria</strong>. In alternativa, per chi padroneggia il tedesco e rispetta i requisiti svizzeri di residenza/passaporto, <strong>BMed a Basilea/Berna → MMed all'USI di Lugano</strong> (o <strong>UZH/UNIBE</strong>).</p>
+</blockquote>
+
+<hr>
+
+<h2 id="3-riepilogo-dei-ranking-utilizzati">3. Riepilogo dei ranking utilizzati</h2>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Sistema di ranking</th><th>Edizione / Anno</th><th>Categoria esatta valutata</th><th>Nota metodologica sintetica</th><th>URL ufficiale</th></tr></thead>
+<tbody>
+<tr><td><strong>QS World University Rankings by Subject</strong></td><td><strong>2026</strong></td><td><em>Medicine</em> (area <em>Life Sciences &amp; Medicine</em>)</td><td>5 indicatori: <strong>Academic Reputation 40%</strong>, <strong>Citations per Paper 20%</strong>, <strong>H-Index 20%</strong>, <strong>Employer Reputation 10%</strong>, <strong>International Research Network (IRN) 10%</strong> (dati bibliometrici Scopus).</td><td><a href="https://www.topuniversities.com/university-rankings/world-university-rankings/medicine" target="_blank" rel="noopener noreferrer">topuniversities.com</a> · <a href="https://www.topuniversities.com/world-university-rankings/by-subject-methodology" target="_blank" rel="noopener noreferrer">Metodologia</a></td></tr>
+<tr><td><strong>QS World University Rankings (generale)</strong></td><td><strong>2026</strong></td><td>Generale di ateneo <em>(contesto)</em></td><td>Ranking complessivo usato come contesto trasversale (reputazione accademica/datori, internazionalizzazione, ricerca, sostenibilità).</td><td><a href="https://www.topuniversities.com/world-university-rankings" target="_blank" rel="noopener noreferrer">topuniversities.com</a></td></tr>
+<tr><td><strong>Times Higher Education (THE) World University Rankings by Subject</strong></td><td><strong>2026</strong></td><td><em>Medical and Health</em> <em>(ex "Clinical and Health")</em></td><td>18 indicatori su 5 pilastri ricalibrati: <strong>Research Quality 35,2%</strong>, <strong>Teaching 26,8%</strong>, <strong>Research Environment 26,5%</strong>, <strong>International Outlook 7,5%</strong>, <strong>Industry 4,0%</strong> (min. 500 pubblicazioni Scopus 2020–2024; &gt;1.230 atenei).</td><td><a href="https://www.timeshighereducation.com/world-university-rankings/by-subject/2026/medical-and-health" target="_blank" rel="noopener noreferrer">timeshighereducation.com</a></td></tr>
+<tr><td><strong>Times Higher Education (THE) World University Rankings (generale)</strong></td><td><strong>2026</strong></td><td>Generale di ateneo <em>(contesto)</em></td><td>Valutazione complessiva sui 5 pilastri THE (dati incrociati tramite <code>universityrankings.ch</code>).</td><td><a href="https://www.universityrankings.ch" target="_blank" rel="noopener noreferrer">universityrankings.ch</a></td></tr>
+<tr><td><strong>ShanghaiRanking GRAS</strong></td><td><strong>2026</strong></td><td><em>Clinical Medicine</em> (<em>Medical Sciences</em>)</td><td>9 indicatori oggettivi su 5 aree (Web of Science/InCites): <em>World-Class Faculty</em>, <em>World-Class Research Output</em>, <em>High-Quality Research</em> (riviste top come <em>NEJM, Lancet, JAMA</em>), <em>Research Impact</em>, <em>International Collaboration</em>. Pubblicato a settembre 2026.</td><td><a href="https://www.shanghairanking.com/rankings/gras/" target="_blank" rel="noopener noreferrer">shanghairanking.com/rankings/gras</a></td></tr>
+<tr><td><strong>ShanghaiRanking ARWU (generale)</strong></td><td><strong>2026</strong></td><td>Generale di ateneo <em>(contesto)</em></td><td>Ranking orientato alla ricerca pura (premi Nobel/Fields, ricercatori altamente citati, pubblicazioni <em>Nature/Science</em>, citazioni).</td><td><a href="https://www.shanghairanking.com" target="_blank" rel="noopener noreferrer">shanghairanking.com</a></td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="3-1-limiti-e-divergenze-tra-ranking">3.1 Limiti e divergenze tra ranking</h3>
+
+<ul>
+<li><strong>Categoria più ampia rispetto al percorso:</strong> Nessun ranking valuta "Medicina + Neuropsicologia" come combinazione unica. I sistemi sopra misurano la <strong>Medicina clinica / sanitaria generale</strong> (inclusa ricerca biomedica), non la qualità specifica dei corsi di neuropsicologia.
+</li>
+<li><strong>Ridenominazione THE:</strong> THE ha rinominato <em>Clinical and Health</em> in <strong>Medical and Health</strong> (copre medicina, odontoiatria, infermieristica e altre professioni sanitarie); inoltre le posizioni per singolo ateneo nella tabella 2026 sono in parte dietro consultazione interattiva e quindi riportate come <code>N/D</code> ove non verificate direttamente.
+</li>
+<li><strong>Divergenze QS vs ARWU/GRAS:</strong> QS premia molto la reputazione accademica (40%), favorendo grandi atenei storici o internazionali come <strong>Milano (#65 QS)</strong> e <strong>Sorbonne (#41 QS)</strong>; <strong>ARWU/GRAS</strong> premia invece il volume/impatto bibliometrico puro e i ricercatori altamente citati, spostando in alto atenei come <strong>UNIGE (#55 ARWU)</strong> e <strong>UZH (#65 ARWU)</strong>.
+</li>
+<li><strong>Nota puntuale su Sapienza:</strong> Per Sapienza Università di Roma nel QS <em>Medicine</em> 2026 è emersa una discrepanza tra fonti secondarie e schede QS (<code>=113</code> con score <code>73,3</code> vs altre citazioni più alte); verificare direttamente nella tabella ufficiale QS 2026.
+</li>
+</ul>
+
+<hr>
+
+<h2 id="4-proiezione-salariale-assistenza-fmh-anni-16-e-primi-3-anni-post-fmh">4. Proiezione salariale (assistenza FMH Anni 1–6 e primi 3 anni post-FMH)</h2>
+
+<p>Dopo i 6 anni di laurea (e l'Esame federale svizzero o il riconoscimento <strong>MEBEKO</strong>), il percorso retribuito in ospedale si articola in due fasi distinte:</p>
+
+<ol>
+<li><strong>Fase 1 — Assistenza / Specializzazione FMH (Anni 1–6):</strong> impiego a stipendio pieno come <strong>Medico assistente</strong> (<em>Assistenzarzt / Médecin-assistant</em>) per conseguire il titolo FMH in <strong>Neurologia</strong> o <strong>Psichiatria e psicoterapia</strong> (6 anni).
+</li>
+<li><strong>Fase 2 — Primi 3 anni successivi al titolo FMH (Anno 1, Anno 2 e Anno 3 post-FMH):</strong> piena attività specialistica ospedaliera come <strong>Capoclinica</strong> (Ticino EOC) o <strong>Oberarzt / Oberärztin</strong> e <strong>Spitalfacharzt</strong> (Berna GAV).
+</li>
+</ol>
+
+<p>Tutti i valori tabellari riportati sono <strong>lordi in CHF (100%, 13 mensilità incluse, esclusi indennità per turni, guardie, picchetti, notti e festivi)</strong>. Lo <strong>stipendio netto</strong> non è pubblicato nelle fonti contrattuali ufficiali ed è indicato come <code>N/D</code> (dipende da imposte cantonali/alla fonte, stato civile, Cassa pensioni e deduzioni sociali).</p>
+
+<h3 id="4-1-fase-1-medico-assistente-assistenzarzt-anni-16-di-specializzazione-fmh">4.1 Fase 1 — Medico assistente / <em>Assistenzarzt</em> (Anni 1–6 di specializzazione FMH)</h3>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Anno FMH (ruolo)</th><th><strong>Canton Ticino</strong> — EOC / CCL / ROC (tabelle 2025–2026)</th><th><strong>Canton Berna</strong> — Insel Gruppe AG (GAV, 13 mensilità)</th><th><strong>Canton Berna</strong> — Ospedali regionali / Psichiatria (GAV dal 1° apr 2026)</th><th>Differenziale Berna (Insel) vs Ticino</th></tr></thead>
+<tbody>
+<tr><td><strong>Anno 1</strong> <em>(scatto <code>01.01</code>)</em></td><td><strong>CHF 86'697 / anno</strong> <em>(CHF 6'669.00 × 13)</em></td><td><strong>CHF 94'557 / anno</strong> <em>(CHF 7'273.60 × 13)</em></td><td><strong>CHF 95'174 / anno</strong> <em>(CHF 7'321.10 × 13)</em></td><td><strong>+CHF 7'860 (+9,1%)</strong> a favore di Berna</td></tr>
+<tr><td><strong>Anno 2</strong> <em>(scatto <code>01.02</code>)</em></td><td><strong>CHF 94'952 / anno</strong> <em>(CHF 7'304.00 × 13)</em></td><td><strong>CHF 97'374 / anno</strong> <em>(CHF 7'490.30 × 13)</em></td><td><strong>CHF 98'019 / anno</strong> <em>(CHF 7'539.95 × 13)</em></td><td><strong>+CHF 2'422 (+2,6%)</strong> a favore di Berna</td></tr>
+<tr><td><strong>Anno 3</strong> <em>(scatto <code>01.03</code>)</em></td><td><strong>CHF 103'259 / anno</strong> <em>(CHF 7'943.00 × 13)</em></td><td><strong>CHF 100'191 / anno</strong> <em>(CHF 7'707.00 × 13)</em></td><td><strong>CHF 100'864 / anno</strong> <em>(CHF 7'758.80 × 13)</em></td><td><strong>−CHF 3'068 (−3,0%)</strong> <strong>sorpasso Ticino</strong></td></tr>
+<tr><td><strong>Anno 4</strong> <em>(scatto <code>01.04</code>)</em></td><td><strong>CHF 111'514 / anno</strong> <em>(CHF 8'578.00 × 13)</em></td><td><strong>CHF 103'008 / anno</strong> <em>(CHF 7'923.70 × 13)</em></td><td><strong>CHF 103'710 / anno</strong> <em>(CHF 7'977.70 × 13)</em></td><td><strong>−CHF 8'506 (−7,6%)</strong> a favore del Ticino</td></tr>
+<tr><td><strong>Anno 5</strong> <em>(scatto <code>01.05</code>)</em></td><td><strong>CHF 119'795 / anno</strong> <em>(CHF 9'215.00 × 13)</em></td><td><strong>CHF 105'825 / anno</strong> <em>(CHF 8'140.40 × 13)</em></td><td><strong>CHF 106'555 / anno</strong> <em>(CHF 8'196.55 × 13)</em></td><td><strong>−CHF 13'970 (−11,7%)</strong> a favore del Ticino</td></tr>
+<tr><td><strong>Anno 6</strong> <em>(scatto <code>01.06</code>, e oltre)</em></td><td><strong>CHF 128'050 / anno</strong> <em>(CHF 9'850.00 × 13)</em></td><td><strong>CHF 108'643 / anno</strong> <em>(CHF 8'357.15 × 13)</em></td><td><strong>CHF 109'401 / anno</strong> <em>(CHF 8'415.45 × 13)</em></td><td><strong>−CHF 19'407 (−15,2%)</strong> a favore del Ticino</td></tr>
+<tr><td><strong>Totale cumulato 6 anni</strong></td><td><strong>CHF 644'267</strong></td><td><strong>ca. CHF 609'598</strong></td><td><strong>ca. CHF 613'724</strong></td><td><strong>−CHF 34'669 (−5,4%)</strong></td></tr>
+<tr><td><strong>Stipendio netto</strong></td><td><code>N/D</code></td><td><code>N/D</code></td><td><code>N/D</code></td><td>—</td></tr>
+</tbody>
+</table>
+</div>
+
+<p><em>(Nota storica per Berna Ospedali regionali/Psichiatria: prima dell'aggiornamento del 1° aprile 2026 — tabella GAV ab 1. April 2024 — gli scatti mensili erano CHF 7'248.60 → 7'465.30 → 7'682.00 → 7'898.70 → 8'115.40 → 8'332.15; dal 1° aprile 2026 sono stati rivalutati di <strong>+1,0%</strong>. Per l'<strong>Insel Gruppe</strong>, la tabella pubblicata su <code>vsao-bern.ch</code> riporta la scala specifica <code>7'273.60 → 8'357.15</code>, con adeguamento generale 2027 di <strong>+0,7%</strong> già negoziato nel dicembre 2026.)</em></p>
+
+<p><em>(Ruolo ponte previsto nell'<strong>EOC Ticino</strong> prima della nomina a Capoclinica: <strong>Medico sostituto capoclinica</strong> — scatto <code>01.01</code>: <strong>CHF 132'015 / anno</strong> [CHF 10'155.00 × 13]; scatto <code>01.02</code>: <strong>CHF 135'980 / anno</strong> [CHF 10'460.00 × 13].)</em></p>
+
+<h3 id="4-2-fase-2-primi-3-anni-post-fmh-capoclinica-oberarzt-spitalfacharzt">4.2 Fase 2 — Primi 3 anni post-FMH: Capoclinica / <em>Oberarzt</em> / <em>Spitalfacharzt</em></h3>
+
+<blockquote>
+<p><strong>Nota metodologica chiave sulla comparabilità:</strong> In <strong>Canton Ticino (EOC)</strong> i <strong>Medici Capoclinica</strong> seguono una <strong>scala tabellare pubblica a scatti fissi</strong> (<code>01.01</code>–<code>01.06</code>). Nel <strong>Canton Berna (GAV Berner Spitäler und Kliniken)</strong> non esistono invece scatti annuali automatici per gli <em>Oberärzt:innen</em>: lo stipendio è fissato tramite <strong>fasce salariali (<em>Lohnbänder 24 e 25</em>)</strong> con ampio margine di negoziazione individuale. Per evitare estrapolazioni arbitrarie, i valori per singolo anno 1–3 in Berna sono indicati come <code>N/D</code> ove non tabellati, affiancati dalle fasce ufficiali e dal salario tipico d'ingresso indicato da VSAO Bern.</p>
+</blockquote>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Fase post-FMH</th><th><strong>Canton Ticino</strong> — EOC Capoclinica (tabelle 2025–2026)</th><th><strong>Canton Berna</strong> — Insel Gruppe AG (<em>Oberarzt / Spitalfacharzt</em>)</th><th><strong>Canton Berna</strong> — Ospedali regionali / Psichiatria (GAV dal 1° apr 2026)</th><th>Differenziale / note comparative</th></tr></thead>
+<tbody>
+<tr><td><strong>Anno 1 post-FMH</strong></td><td><strong>CHF 139'932 / anno</strong> <em>(CHF 10'764.00 × 13, scatto <code>01.01</code>)</em></td><td><strong>Ingresso tipico <em>Oberarzt</em> (VSAO):</strong> ca. <strong>CHF 124'595 / anno</strong> <em>(CHF 9'584.25 × 13)</em> · Banda 24: ca. CHF 105'000–173'000 <em>(scatto esatto: <code>N/D</code>)</em></td><td><strong>Banda 24 (<em>Oberarzt</em> II / ingresso):</strong> CHF 111'068.85 – 177'710.75 <em>(CHF 8'543.75 – 13'670.05 × 13)</em> · <strong>Ingresso tipico VSAO:</strong> ca. CHF 124'595 <em>(scatto esatto: <code>N/D</code>)</em></td><td>Ingresso tipico Berna <strong>−CHF 15'337 (−11,0%)</strong> vs 1° scatto Capoclinica EOC, ma la banda 24 sale molto più in alto</td></tr>
+<tr><td><strong>Anno 2 post-FMH</strong></td><td><strong>CHF 145'509 / anno</strong> <em>(CHF 11'193.00 × 13, scatto <code>01.02</code>)</em></td><td><strong><code>N/D</code></strong> <em>(nessuno scatto automatico; negoziazione individuale in <strong>Lohnband 24–25</strong>, ca. CHF 105'000–183'000 + *Fachkomponente</em>)*</td><td><strong><code>N/D</code></strong> <em>(progressione individuale in <strong>Banda 24</strong>: CHF 111'069–177'711 o <strong>Banda 25</strong> [</em>Oberarzt I / Spitalfacharzt<em>]: CHF 117'311–187'697)</em></td><td>Dipende da esperienza, sottospecialità e negoziazione individuale</td></tr>
+<tr><td><strong>Anno 3 post-FMH</strong></td><td><strong>CHF 151'060 / anno</strong> <em>(CHF 11'620.00 × 13, scatto <code>01.03</code>)</em></td><td><strong><code>N/D</code></strong> <em>(inquadramento in <strong>Lohnband 24–25</strong> [o <strong>26</strong> per profili senior, fino a ca. CHF 193'400] + *Fachkomponente</em>)*</td><td><strong><code>N/D</code></strong> <em>(<strong>Banda 25</strong> — CHF 117'311.00 – 187'696.80 [CHF 9'023.90 – 14'438.20 × 13])</em></td><td>A Berna il soffitto di banda supera nettamente gli scatti tabellari EOC</td></tr>
+<tr><td><strong>Stipendio netto</strong></td><td><code>N/D</code></td><td><code>N/D</code></td><td><code>N/D</code></td><td>—</td></tr>
+</tbody>
+</table>
+</div>
+
+<p><em>(Proseguimento della scala <strong>Capoclinica EOC Ticino</strong> oltre il 3° scatto, per contesto: <strong><code>01.04</code></strong> = <strong>CHF 156'611</strong> [CHF 12'047.00 × 13]; <strong><code>01.05</code></strong> = <strong>CHF 162'175</strong> [CHF 12'475.00 × 13]; <strong><code>01.06</code></strong> = <strong>CHF 167'752</strong> [CHF 12'904.00 × 13].)</em></p>
+
+<ul>
+<li><strong>Progressione oltre Capoclinica / <em>Oberarzt</em> (ruoli quadro e ambulatoriale):</strong>
+
+<ul>
+<li><strong>Canton Ticino (EOC — Caposervizio / Viceprimario):</strong> non esistono tabelle pubbliche fisse come per assistenti e capoclinica (<code>N/D</code> ufficiale per singolo scatto). Stime non ufficiali di mercato indicano ordini di grandezza lordi annui di <strong>~CHF 160'000–220'000</strong> per Caposervizio e <strong>~CHF 210'000–270'000</strong> per Viceprimario (a seconda di specialità, anzianità e % di impiego).
+</li>
+<li><strong>Canton Berna (Insel Gruppe / GAV — <em>Oberarzt</em> senior / <em>Spitalfacharzt</em>):</strong> il modello retributivo dei quadri dell'<strong>Insel Gruppe</strong> sostituisce i bonus variabili legati ai volumi con uno stipendio fisso da fascia (<em>Lohnband</em>) integrato da una <strong>componente specialistica fissa (<em>Fachkomponente</em>)</strong> legata alla disciplina medica. Rilevazioni di mercato svizzere per <em>Oberärzt:innen</em> con titolo FMH ed esperienza in Berna (incluse eventuali indennità di servizio) oscillano mediamente tra <strong>CHF 160'000 e &gt;210'000 / anno</strong> (valori superiori in discipline chirurgiche o ruoli <em>Senior Physician</em>).
+</li>
+<li><strong>Attività ambulatoriale privata:</strong> i medici specialisti FMH in studio privato (Neurologia / Psichiatria) non rientrano nei CCL/GAV ospedalieri; il reddito dipende da fatturato TARMED/TARDOC, costi di struttura e volume di pazienti (non riportato in questa scheda ospedaliera; <code>N/D</code>).
+</li>
+</ul></li>
+</ul>
+
+<h3 id="4-3-note-contrattuali-indennita-orari-e-aggiornamenti-20262027">4.3 Note contrattuali, indennità, orari e aggiornamenti 2026–2027</h3>
+
+<ul>
+<li><strong>Dinamica salariale durante l'assistenza (Fase 1):</strong> il <strong>Ticino (EOC)</strong> parte più basso al 1° anno (−CHF 7'860 vs Berna Insel), ma applica scatti tabellari molto ripidi (<strong>+CHF 8'255 / +CHF 8'307 l'anno</strong>, ca. +6,5–9,5%/anno), superando Berna già al <strong>3° anno</strong> e accumulando <strong>+CHF 34'669 lordi</strong> in più nei 6 anni di specializzazione rispetto all'Insel Gruppe (+CHF 30'543 rispetto agli ospedali regionali bernesi). Il <strong>GAV Berna</strong> applica invece un incremento fisso meccanico del <strong>3% annuo sullo stipendio d'ingresso</strong> (circa +CHF 2'817/anno all'Insel Gruppe; circa +CHF 2'845/anno negli ospedali regionali).
+</li>
+<li><strong>Dinamica salariale post-FMH (Fase 2):</strong> l'EOC offre trasparenza e un <strong>punto d'ingresso Capoclinica tabellare più alto</strong> (<strong>CHF 139'932</strong> vs ingresso tipico VSAO Berna <strong>CHF 124'595</strong>), mentre il <strong>GAV Berna</strong> offre un <strong>soffitto di fascia molto più elevato</strong> (Banda 24 fino a CHF 177'711; Banda 25 fino a CHF 187'697, oltre la scala Capoclinica EOC che chiude a CHF 167'752). Nel GAV Berna (Art. 5.2 cpv. 3), se non tutti i requisiti di funzione sono ancora soddisfatti, lo stipendio iniziale può essere fissato temporaneamente fino a <strong>−3%</strong> sotto il minimo di banda.
+</li>
+<li><strong>Indennità extra (ESCLUSE dai valori base):</strong> guardie, picchetti, straordinari, lavoro notturno e festivo alzano sensibilmente il lordo effettivo in entrambi i cantoni. <strong>Canton Berna:</strong> dal <strong>1° aprile 2026</strong>, nei presidi soggetti al GAV (inclusa l'Insel Gruppe), l'indennità per lavoro notturno e weekend è salita a <strong>CHF 10.–/ora</strong> (<a href="https://www.vpod.ch" target="_blank" rel="noopener noreferrer">vpod.ch</a>).
+</li>
+<li><strong>Aggiornamento salariale 2027 (Berna — Insel Gruppe):</strong> nel <strong>dicembre 2026</strong> il VSAO Bern ha concluso il negoziato salariale 2027 per l'<strong>Insel Gruppe AG</strong> ottenendo un aumento della massa salariale dell'<strong>1,5%</strong> (<strong>+0,7% aumento generale</strong> delle fasce salariali, +0,3% misure strutturali per le fasce basse, +0,5% adeguamenti individuali). I valori Insel 2026 in tabella vanno quindi letti come soglia pre-adeguamento 2027.
+</li>
+<li><strong>Orario di lavoro settimanale:</strong>
+
+<ul>
+<li><strong>Ticino (EOC):</strong> i nuovi assetti contrattuali negoziati da ASMAC Ticino / sindacati (ROC EOC 2026–2029) regolano orari settimanali pianificati e indennità di picchetto/guardia (modello orientato alle 42–46 ore, es. 42+4 ore).
+</li>
+<li><strong>Berna (GAV):</strong> <strong>50 ore/settimana</strong> (incl. formazione) per <em>Assistenzärzt:innen</em> e <strong>46 ore/settimana</strong> per <em>Oberärzt:innen</em> (100%), compensate con <strong>7 giorni di vacanza aggiuntivi all'anno</strong> rispetto al modello standard.
+</li>
+</ul></li>
+</ul>
+
+<h3 id="4-4-fonti-ufficiali-e-autorevoli-salariali">4.4 Fonti ufficiali e autorevoli salariali</h3>
+
+<ul>
+<li><strong>Canton Ticino (EOC / CCL / ROC 2026–2029):</strong>
+
+<ul>
+<li>Tabelle stipendi ufficiali EOC — Medici Assistenti (<code>01.01</code>–<code>01.06</code>), Medici Sostituti Capoclinica (<code>01.01</code>–<code>01.02</code>) e Medici Capoclinica (<code>01.01</code>–<code>01.06</code>), 13 mensilità, riferimento 2025–2026 su <a href="https://www.vpod-ticino.ch" target="_blank" rel="noopener noreferrer">vpod-ticino.ch</a> (sezione <em>Scale salariali e CCL in vigore</em>).
+</li>
+<li>Condizioni contrattuali, rinnovi ROC EOC 2026–2029 e orario di lavoro: <a href="https://www.eoc.ch" target="_blank" rel="noopener noreferrer">eoc.ch</a> e <a href="https://www.asmact.ch" target="_blank" rel="noopener noreferrer">asmact.ch</a>.
+</li>
+</ul></li>
+<li><strong>Canton Berna (GAV Berner Spitäler und Kliniken / Insel Gruppe AG / VSAO Bern):</strong>
+
+<ul>
+<li>Tabelle <strong>Anhang 5</strong> ab <strong>1. April 2026</strong> (Lohnband 21–25 e scatti <em>Assistenzärzt:innen</em> Ospedali regionali / UPD / PZM): <a href="https://www.gav-service.ch" target="_blank" rel="noopener noreferrer">gav-service.ch</a> <em>(confronto storico ab 1. April 2024 su <a href="https://www.service-cct.ch" target="_blank" rel="noopener noreferrer">service-cct.ch</a>)</em>.
+</li>
+<li>Scala <em>Assistenzärzt:innen</em> <strong>Insel Gruppe AG</strong>, inquadramento <em>Oberärzt:innen</em> (Lohnband 24–25, ingresso tipico), <strong>Lohnrunde 2027 (+1,5% / +0,7% generale)</strong> e consulenza salariale: <a href="https://www.vsao-bern.ch" target="_blank" rel="noopener noreferrer">vsao-bern.ch</a>.
+</li>
+<li>Orario <em>Oberärzt:innen</em> (46 h) e modello retributivo quadri (<em>Fachkomponente</em>): <a href="https://www.inselgruppe.ch" target="_blank" rel="noopener noreferrer">inselgruppe.ch</a> · Indennità notturno/weekend dal 1° aprile 2026 (CHF 10.–/ora): <a href="https://www.vpod.ch" target="_blank" rel="noopener noreferrer">vpod.ch</a>.
+</li>
+</ul></li>
+</ul>
+
+<hr>
+
+<h2 id="5-fonti-e-scadenze-critiche-per-l-a-a-2027-2028">5. Fonti e scadenze critiche per l'a.a. 2027/2028</h2>
+
+<h3 id="5-1-cronologia-operativa-delle-scadenze-2027">5.1 Cronologia operativa delle scadenze 2027</h3>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Data / Periodo</th><th>Paese / Ateneo</th><th>Adempimento</th><th>Note operative</th></tr></thead>
+<tbody>
+<tr><td><strong>15 gennaio 2027</strong> <em>(17:15 GMT)</em></td><td>Irlanda (TCD, UCD)</td><td><strong>Chiusura standard test HPAT-Ireland</strong> (via ACER)</td><td>Richiede un numero <strong>CAO</strong> ottenuto preventivamente. Finestra test: febbraio 2027.</td></tr>
+<tr><td><strong>20 gennaio 2027</strong> <em>(17:00 IE)</em></td><td>Irlanda (TCD, UCD)</td><td><strong>Scadenza ridotta CAO</strong> (€35)</td><td>Scadenza ordinaria: <strong>1° febbraio 2027</strong> (€50).</td></tr>
+<tr><td><strong>12 febbraio 2027</strong> <em>(12:00 CET)</em></td><td>Italia — <strong>Vita-Salute San Raffaele</strong></td><td><strong>Chiusura iscrizioni test ammissione</strong></td><td>Prove UE/IT: 20 feb e 6 mar 2027 (non-UE IMD: 17 feb e 3 mar 2027). Titoli esteri: registrazione anticipata.</td></tr>
+<tr><td><strong>15 febbraio 2027</strong></td><td><strong>Svizzera</strong> (UNIGE, UNIL, UNIFR, UZH, UNIBE, UNIBAS, USI/ETH)</td><td><strong>Preiscrizione obbligatoria MEDON (swissuniversities)</strong></td><td><strong>Scadenza perentoria.</strong> Chi la salta non può sostenere l'EMS né iscriversi a Medicina per il 2027/2028.</td></tr>
+<tr><td><strong>18 gen – 11 mar 2027</strong></td><td>Francia (<strong>Sorbonne, Paris Cité</strong>)</td><td><strong>Iscrizione e voti su Parcoursup</strong> (nuova <strong>LPS</strong>)</td><td>Conferma e completamento dossier: <strong>1° aprile 2027</strong>. Risposte fase principale: dal 1° giugno 2027.</td></tr>
+<tr><td><strong>11 marzo 2027</strong> <em>(12:00 CET)</em></td><td>Italia — <strong>Humanitas University</strong></td><td><strong>Scadenza HUMAT (entrambe le tornate)</strong></td><td>Tornate: 18–19 mar e 8–9 apr 2027. Solo 2ª tornata: <strong>1° aprile 2027</strong>. Graduatoria: 20 apr 2027.</td></tr>
+<tr><td><strong>25 maggio 2027</strong></td><td>Svizzera (atenei con EMS, es. <strong>UNIFR, UZH, UNIBE, UNIBAS</strong>)</td><td><strong>Iscrizione definitiva EMS</strong> + tassa CHF 300.–</td><td>Solo per chi si è preiscritto entro il 15 feb 2027.</td></tr>
+<tr><td><strong>9 luglio 2027</strong></td><td>Svizzera</td><td><strong>Giorno del test EMS 2027</strong></td><td>Data unica nazionale, nessun appello di recupero.</td></tr>
+<tr><td><strong>Estate / Settembre 2027</strong> <em>(atteso)</em></td><td>Italia — Atenei statali <strong>EN</strong> (Statale, Bologna, Padova, Sapienza, Pavia)</td><td><strong>Iscrizione Universitaly e test IMAT 2027</strong></td><td>Decreto Ministeriale 2027 <strong>non ancora pubblicato</strong> (nel 2026 la prova si è tenuta il 29 settembre).</td></tr>
+<tr><td><strong>Estate / Autunno 2027</strong> <em>(atteso)</em></td><td>Italia — Atenei statali <strong>IT</strong> (Statale, Bologna, Padova, Sapienza, Pavia)</td><td><strong>Iscrizione "Semestre Aperto"</strong> (Biologia, Chimica, Fisica)</td><td>Nessun test d'ingresso; graduatoria nazionale dopo gli esami di fine 1° semestre (dic–gen).</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="5-2-fonti-ufficiali-principali">5.2 Fonti ufficiali principali</h3>
+
+<ul>
+<li><strong>Svizzera (ammissioni &amp; riconoscimenti):</strong> <a href="https://www.swissuniversities.ch" target="_blank" rel="noopener noreferrer">swissuniversities.ch</a> · <a href="https://www.bag.admin.ch" target="_blank" rel="noopener noreferrer">bag.admin.ch (MEBEKO)</a> · <a href="https://www.siwf.ch" target="_blank" rel="noopener noreferrer">siwf.ch</a> · <a href="https://www.swissneuro.ch" target="_blank" rel="noopener noreferrer">swissneuro.ch</a> · <a href="https://www.psychologie.ch" target="_blank" rel="noopener noreferrer">psychologie.ch (FSP)</a> · <a href="https://www.samw.ch" target="_blank" rel="noopener noreferrer">samw.ch (MD-PhD)</a> · <a href="https://www.usi.ch" target="_blank" rel="noopener noreferrer">usi.ch</a> · <a href="https://www.unige.ch" target="_blank" rel="noopener noreferrer">unige.ch</a> · <a href="https://www.unil.ch" target="_blank" rel="noopener noreferrer">unil.ch</a> · <a href="https://www.unifr.ch" target="_blank" rel="noopener noreferrer">unifr.ch</a> · <a href="https://www.uzh.ch" target="_blank" rel="noopener noreferrer">uzh.ch</a> · <a href="https://www.unibe.ch" target="_blank" rel="noopener noreferrer">unibe.ch</a> · <a href="https://www.unibas.ch" target="_blank" rel="noopener noreferrer">unibas.ch</a>
+</li>
+<li><strong>Italia (riforma, atenei, test):</strong> <a href="https://www.mur.gov.it" target="_blank" rel="noopener noreferrer">mur.gov.it</a> · <a href="https://www.universitaly.it" target="_blank" rel="noopener noreferrer">universitaly.it</a> · <a href="https://www.semestreaperto-medodovet.it" target="_blank" rel="noopener noreferrer">semestreaperto-medodovet.it</a> · <a href="https://www.unimi.it" target="_blank" rel="noopener noreferrer">unimi.it</a> / <a href="https://ims.cdl.unimi.it/" target="_blank" rel="noopener noreferrer">ims.cdl.unimi.it</a> · <a href="https://www.unibo.it" target="_blank" rel="noopener noreferrer">unibo.it</a> · <a href="https://www.unipd.it" target="_blank" rel="noopener noreferrer">unipd.it</a> · <a href="https://www.uniroma1.it" target="_blank" rel="noopener noreferrer">uniroma1.it</a> · <a href="https://www.unipv.it" target="_blank" rel="noopener noreferrer">unipv.it</a> · <a href="https://www.unisr.it" target="_blank" rel="noopener noreferrer">unisr.it</a> · <a href="https://www.hunimed.eu" target="_blank" rel="noopener noreferrer">hunimed.eu</a>
+</li>
+<li><strong>Francia e Irlanda:</strong> <a href="https://www.parcoursup.gouv.fr" target="_blank" rel="noopener noreferrer">parcoursup.gouv.fr</a> · <a href="https://sante.sorbonne-universite.fr" target="_blank" rel="noopener noreferrer">sante.sorbonne-universite.fr</a> · <a href="https://u-paris.fr" target="_blank" rel="noopener noreferrer">u-paris.fr</a> · <a href="https://www.cao.ie" target="_blank" rel="noopener noreferrer">cao.ie</a> · <a href="https://www.tcd.ie" target="_blank" rel="noopener noreferrer">tcd.ie</a> · <a href="https://www.ucd.ie" target="_blank" rel="noopener noreferrer">ucd.ie</a>
+</li>
+<li><strong>Ranking:</strong> <a href="https://www.topuniversities.com/university-rankings/world-university-rankings/medicine" target="_blank" rel="noopener noreferrer">QS Medicine</a> · <a href="https://www.topuniversities.com/world-university-rankings/by-subject-methodology" target="_blank" rel="noopener noreferrer">QS Methodology</a> · <a href="https://www.timeshighereducation.com/world-university-rankings/by-subject/2026/medical-and-health" target="_blank" rel="noopener noreferrer">THE Medical and Health 2026</a> · <a href="https://www.shanghairanking.com/rankings/gras/" target="_blank" rel="noopener noreferrer">ShanghaiRanking GRAS</a> · <a href="https://www.universityrankings.ch" target="_blank" rel="noopener noreferrer">universityrankings.ch</a>
+</li>
+<li><strong>Stipendi:</strong> <a href="https://www.vpod-ticino.ch" target="_blank" rel="noopener noreferrer">vpod-ticino.ch</a> · <a href="https://www.eoc.ch" target="_blank" rel="noopener noreferrer">eoc.ch</a> · <a href="https://www.asmact.ch" target="_blank" rel="noopener noreferrer">asmact.ch</a> · <a href="https://www.vsao-bern.ch" target="_blank" rel="noopener noreferrer">vsao-bern.ch</a> · <a href="https://www.gav-service.ch" target="_blank" rel="noopener noreferrer">gav-service.ch</a>
+</li>
+</ul>
+
+<h3 id="5-3-dati-indicati-come-n-d-o-da-verificare-nei-prossimi-mesi">5.3 Dati indicati come <code>N/D</code> o da verificare nei prossimi mesi</h3>
+
+<ul>
+<li><strong>Decreto Ministeriale Italia 2027/2028:</strong> date ufficiali esatte <strong>IMAT 2027</strong> e calendario dettagliato del <strong>Semestre Aperto 2027/2028</strong> (non ancora pubblicati al 29 dicembre 2026).
+</li>
+<li><strong>Tabelle THE Subject 2026 (<em>Medical and Health</em>) per singolo ateneo:</strong> posizioni puntuali non accessibili pubblicamente nelle fonti consultate per la maggior parte degli atenei (solo USI confermato <code>401–500</code>).
+</li>
+<li><strong>GRAS 2026 (<em>Clinical Medicine</em>):</strong> fasce puntuali da verificare direttamente sul portale per Padova, Pavia, San Raffaele, Humanitas, Berna, Basilea, Losanna, Sorbonne, Paris Cité, TCD, UCD.
+</li>
+<li><strong>Sapienza QS <em>Medicine</em> 2026:</strong> confermare la posizione puntuale (<code>=113</code> vs fonti secondarie divergenti) direttamente su <code>topuniversities.com</code>.
+</li>
+<li><strong>Stipendi netti:</strong> indicati come <code>N/D</code> (le fonti ufficiali EOC e GAV Berna pubblicano esclusivamente salari <strong>lordi</strong>; il netto varia individualmente per imposte cantonali/alla fonte e stato civile).
+</li>
+<li><strong>Tabelle numeriche definitive 2027 Insel Gruppe (post-accordo dicembre 2026):</strong> da verificare al rilascio del PDF GAV 2027 (aumento generale concordato: <strong>+0,7%</strong> sui valori base 2026).
+</li>
+<li><strong>Tasse universitarie / borse di studio:</strong> rinviate a fase successiva come da <code>AGENTS.md</code>.
+</li>
+</ul>
+    </article>
+  </main>
+  <footer class="doc-footer">
+    <span>Convertito da <a href="../../paths/medicina-neuropsicologia.md">paths/medicina-neuropsicologia.md</a></span>
+    <span>Ultimo aggiornamento: 29 dicembre 2026</span>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Percorso Accademico: Farmacia (Farmacista) — Ricerca Universitaria 2027</title>
+  <style>
+:root {
+  --bg: #f6f8fb;
+  --surface: #ffffff;
+  --surface-alt: #f0f4f9;
+  --text: #1b2430;
+  --muted: #526071;
+  --border: #d8e0ea;
+  --accent: #1d4f91;
+  --accent-soft: #e8f0fb;
+  --code-bg: #eef2f7;
+  --quote-bg: #f2f6fc;
+  --shadow: 0 2px 10px rgba(20, 35, 60, 0.06);
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(29, 79, 145, 0.28);
+}
+
+a:hover {
+  border-bottom-color: var(--accent);
+  background: rgba(29, 79, 145, 0.05);
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 1px 4px rgba(15, 25, 45, 0.04);
+}
+
+.topbar-inner {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 0.65rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.6rem;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--text);
+  margin-right: 0.85rem;
+  border: none;
+  letter-spacing: -0.01em;
+}
+
+.brand:hover { background: none; color: var(--accent); }
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.nav-links a {
+  border: none;
+  padding: 0.32rem 0.7rem;
+  border-radius: 6px;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--muted);
+  transition: background 0.15s, color 0.15s;
+}
+
+.nav-links a:hover {
+  background: var(--surface-alt);
+  color: var(--text);
+}
+
+.nav-links a.active {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.container {
+  max-width: 1220px;
+  margin: 1.75rem auto 3.5rem;
+  padding: 0 1.25rem;
+}
+
+article.doc {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 2.25rem 2.5rem;
+  box-shadow: var(--shadow);
+}
+
+h1 {
+  font-size: 1.95rem;
+  line-height: 1.25;
+  margin: 0 0 1rem;
+  color: #0f2138;
+  letter-spacing: -0.02em;
+  border-bottom: 2px solid var(--accent-soft);
+  padding-bottom: 0.65rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+  line-height: 1.3;
+  margin: 2.25rem 0 0.85rem;
+  color: #14335c;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: 4.5rem;
+}
+
+h3 {
+  font-size: 1.12rem;
+  line-height: 1.35;
+  margin: 1.65rem 0 0.6rem;
+  color: #1b2f4a;
+  scroll-margin-top: 4.5rem;
+}
+
+h4 {
+  font-size: 1rem;
+  margin: 1.25rem 0 0.45rem;
+  color: var(--muted);
+  scroll-margin-top: 4.5rem;
+}
+
+p {
+  margin: 0.65rem 0;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 1.85rem 0;
+}
+
+ul, ol {
+  margin: 0.55rem 0 0.85rem;
+  padding-left: 1.5rem;
+}
+
+li {
+  margin: 0.3rem 0;
+}
+
+li > ul, li > ol {
+  margin: 0.25rem 0 0.35rem;
+}
+
+blockquote {
+  margin: 1rem 0 1.2rem;
+  padding: 0.85rem 1.15rem;
+  background: var(--quote-bg);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 8px 8px 0;
+  color: #243447;
+  font-size: 0.95rem;
+}
+
+blockquote p {
+  margin: 0.3rem 0;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.87em;
+  background: var(--code-bg);
+  color: #1a3250;
+  padding: 0.12em 0.38em;
+  border-radius: 4px;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1rem 0 1.4rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  background: var(--surface);
+}
+
+thead th {
+  background: var(--surface-alt);
+  color: #132d50;
+  font-weight: 600;
+  text-align: left;
+  padding: 0.7rem 0.85rem;
+  border-bottom: 2px solid var(--border);
+  vertical-align: bottom;
+}
+
+tbody td {
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid #e6ecf3;
+  vertical-align: top;
+}
+
+tbody tr:nth-child(even) {
+  background: #fafbfd;
+}
+
+tbody tr:hover {
+  background: #f1f5fb;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+details.toc {
+  margin: 1.1rem 0 1.75rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.65rem 1rem;
+}
+
+details.toc summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: #14335c;
+  user-select: none;
+}
+
+details.toc ul {
+  margin: 0.6rem 0 0.2rem;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+}
+
+details.toc li {
+  margin: 0.2rem 0;
+}
+
+details.toc li.toc-h3 {
+  margin-left: 1.1rem;
+  font-size: 0.86rem;
+}
+
+details.toc a {
+  border: none;
+  color: var(--muted);
+}
+
+details.toc a:hover {
+  color: var(--accent);
+  background: none;
+  text-decoration: underline;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.25rem 1.35rem;
+  box-shadow: var(--shadow);
+  transition: transform 0.12s, border-color 0.15s;
+  color: var(--text);
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  background: var(--surface);
+}
+
+.card h3 {
+  margin: 0 0 0.45rem;
+  color: var(--accent);
+  font-size: 1.12rem;
+}
+
+.card p {
+  margin: 0 0 0.85rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+  flex: 1;
+}
+
+.card .badge {
+  align-self: flex-start;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+}
+
+.meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.75rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  margin: 1.25rem 0;
+  font-size: 0.9rem;
+}
+
+.meta-item strong {
+  display: block;
+  color: #14335c;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.15rem;
+}
+
+footer.doc-footer {
+  max-width: 1220px;
+  margin: 1.5rem auto 2.5rem;
+  padding: 0 1.25rem;
+  font-size: 0.83rem;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  article.doc { padding: 1.35rem 1.15rem; }
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.22rem; }
+  table { font-size: 0.82rem; }
+  thead th, tbody td { padding: 0.5rem 0.6rem; }
+}
+
+@media print {
+  body { background: #ffffff; font-size: 10pt; }
+  .topbar, details.toc { display: none !important; }
+  .container { max-width: none; margin: 0; padding: 0; }
+  article.doc { border: none; box-shadow: none; padding: 0; }
+  .table-wrap { overflow: visible; border: none; }
+  table { font-size: 8.5pt; }
+  a { color: #000000; border: none; }
+  h2, h3 { page-break-after: avoid; }
+  tr { page-break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+  <nav class="topbar"><div class="topbar-inner"><a class="brand" href="../index.html">Ricerca Universitaria 2027</a><div class="nav-links"><a href="../index.html" class="">Indice</a><a href="../shortlist.html">Shortlist</a><a href="../ritorno-economico.html">Ritorno economico</a><a href="psicologia-neuropsicologia.html">Psicologia</a><a href="diritto.html">Diritto</a><a href="medicina-neuropsicologia.html">Medicina</a><a href="insegnante-scuola-elementare-ticino.html">DFA Locarno</a><a href="farmacia.html" class="active">Farmacia</a><a href="../rankings.html">Ranking</a></div></div></nav>
+  <main class="container">
+    <article class="doc">
+      <h1 id="percorso-accademico-farmacia-farmacista">Percorso Accademico: Farmacia (Farmacista)</h1>
+
+<details class="toc">
+<summary>Indice della pagina</summary>
+<ul>
+<li><a href="#1-panoramica-del-percorso-e-abilitazione-in-svizzera">1. Panoramica del percorso e abilitazione in Svizzera</a></li>
+<li class="toc-h3"><a href="#iter-accademico-e-professionale-svizzero-3-2-esame-federale-fph">Iter accademico e professionale svizzero (3+2 + Esame federale + FPH)</a></li>
+<li class="toc-h3"><a href="#laurea-ue-italia-e-riconoscimento-mebeko-farmacia-vs-ctf">Laurea UE / Italia e riconoscimento MEBEKO (Farmacia vs CTF)</a></li>
+<li class="toc-h3"><a href="#verifica-esplicita-su-usi-universita-della-svizzera-italiana-lugano">Verifica esplicita su USI (Università della Svizzera italiana, Lugano)</a></li>
+<li class="toc-h3"><a href="#nota-strategica-su-lingue-e-modalita-di-accesso-a-a-2027-2028">Nota strategica su lingue e modalità di accesso (a.a. 2027/2028)</a></li>
+<li><a href="#2-tabella-comparativa-universita">2. Tabella comparativa università</a></li>
+<li class="toc-h3"><a href="#a-svizzera-via-diretta-senza-tedesco-fr">A. Svizzera — Via diretta senza tedesco (FR)</a></li>
+<li class="toc-h3"><a href="#b-italia-ciclo-unico-5-anni-it-en-riconoscimento-diretto-mebeko-con-farmacia-lm-13">B. Italia — Ciclo unico 5 anni (IT / EN) — Riconoscimento diretto MEBEKO con Farmacia (LM-13)</a></li>
+<li class="toc-h3"><a href="#c-altra-unione-europea-opzioni-accessibili-in-fr-en">C. Altra Unione Europea — Opzioni accessibili in FR / EN</a></li>
+<li class="toc-h3"><a href="#d-contesto-eccellenze-svizzero-tedesche-bachelor-in-tedesco">D. Contesto — Eccellenze svizzero-tedesche (Bachelor in tedesco)</a></li>
+<li class="toc-h3"><a href="#e-atenei-esclusi-al-bachelor-per-lingua-olandese-solo-contesto-ricerca-master-en">E. Atenei esclusi al Bachelor per lingua olandese (solo contesto ricerca / Master EN)</a></li>
+<li><a href="#3-riepilogo-dei-ranking-utilizzati">3. Riepilogo dei ranking utilizzati</a></li>
+<li><a href="#4-proiezione-salariale-tirocinio-perfezionamento-fph-e-primi-3-anni-post-fph">4. Proiezione salariale — Tirocinio, perfezionamento FPH e primi 3 anni post-FPH</a></li>
+<li class="toc-h3"><a href="#a-tabella-comparativa-parallela-canton-ticino-vs-canton-berna-chf-lordo-annuo-100-fte">A. Tabella comparativa parallela: Canton Ticino vs Canton Berna (CHF lordo annuo, 100% FTE)</a></li>
+<li class="toc-h3"><a href="#b-fonti-ufficiali-e-di-mercato-utilizzate-con-anno-e-url">B. Fonti ufficiali e di mercato utilizzate (con anno e URL)</a></li>
+<li><a href="#5-fonti-e-scadenze-chiave-per-l-a-a-2027-2028">5. Fonti e scadenze chiave per l&#x27;a.a. 2027/2028</a></li>
+<li class="toc-h3"><a href="#fonti-istituzionali-svizzere-sull-abilitazione">Fonti istituzionali svizzere sull&#x27;abilitazione</a></li>
+</ul>
+</details>
+
+<blockquote>
+<p><strong>Data di verifica:</strong> 29 dicembre 2026<br><strong>Anno accademico di riferimento (inizio studi):</strong> 2027/2028<br><strong>Lingue di preferenza (ordine di padronanza):</strong> 1ª Italiano · 2ª Inglese · 3ª Francese<br><strong>Mercati lavorativi di riferimento per le proiezioni salariali:</strong> Canton Ticino e Canton Berna (Svizzera)<br><strong>Tasse/budget:</strong> Da valutare in una fase successiva (alcuni importi indicativi verificati sono riportati solo come nota informativa)</p>
+</blockquote>
+
+<hr>
+
+<h2 id="1-panoramica-del-percorso-e-abilitazione-in-svizzera">1. Panoramica del percorso e abilitazione in Svizzera</h2>
+
+<h3 id="iter-accademico-e-professionale-svizzero-3-2-esame-federale-fph">Iter accademico e professionale svizzero (3+2 + Esame federale + FPH)</h3>
+
+<p>Per esercitare la professione di farmacista in Svizzera la via diretta segue la <strong>Legge federale sulle professioni mediche (LPMed)</strong> e si articola in quattro fasi principali:</p>
+
+<ol>
+<li><strong>Bachelor of Science (BSc) in Scienze farmaceutiche — 3 anni (6 semestri, 180 ECTS):</strong>
+
+<ul>
+<li>Fornisce le basi chimiche, biologiche, fisiche, matematiche e introduttive alla farmacia, con brevi stage orientativi (<em>Famulatur</em>, ca. 2 settimane).
+</li>
+<li><strong>Nota sulla Svizzera romanda:</strong> la formazione è coordinata dall'<strong>ISPSO</strong> (<em>Institut des Sciences Pharmaceutiques de Suisse Occidentale</em>, già EPGL – <em>École de pharmacie Genève-Lausanne</em>). Il <strong>1° anno propédeutique</strong> può essere svolto presso <strong>UNIGE</strong> (Ginevra), <strong>UNIL</strong> (Losanna) o <strong>UNINE</strong> (Neuchâtel), mentre <strong>2° e 3° anno del Bachelor e il Master si svolgono presso UNIGE</strong>. Fonti: <a href="https://www.unige.ch/sciences/pharmacie/" target="_blank" rel="noopener noreferrer">unige.ch</a>, <a href="https://www.unine.ch" target="_blank" rel="noopener noreferrer">unine.ch</a>, <a href="https://www.orientamento.ch" target="_blank" rel="noopener noreferrer">orientamento.ch</a>.
+</li>
+</ul></li>
+<li><strong>Master of Science (MSc) in Farmacia — 2 anni (4 semestri, 120 ECTS) con tirocinio integrato (<em>Assistenzjahr</em> / <em>année d'assistanat</em>):</strong>
+
+<ul>
+<li>Approfondisce farmacologia, farmacoterapia, tecnologia farmaceutica e assistenza clinica, integrando un <strong>periodo obbligatorio di tirocinio pratico retribuito in farmacia</strong> (prevalentemente d'officina, con una quota opzionale in ospedale/industria/ricerca).
+</li>
+<li><strong>Durata verificata per ateneo svizzero:</strong>
+
+<ul>
+<li><strong>UNIGE (ISPSO):</strong> <strong>20 settimane</strong> obbligatorie in officina + <strong>5 settimane</strong> a scelta (totale <strong>25 settimane</strong>, più ferie pagate) nel 2° anno di Master. Fonti: <a href="https://www.unige.ch" target="_blank" rel="noopener noreferrer">unige.ch</a>, <a href="https://www.pharmasuisse.org" target="_blank" rel="noopener noreferrer">pharmasuisse.org</a>.
+</li>
+<li><strong>ETH Zürich:</strong> <strong>almeno 25 settimane</strong> (secondo piano annuale e regolamento ETH). Fonti: <a href="https://ethz.ch" target="_blank" rel="noopener noreferrer">ethz.ch</a>, <a href="https://www.pharmasuisse.org" target="_blank" rel="noopener noreferrer">pharmasuisse.org</a>.
+</li>
+<li><strong>Universität Basel (UNIBAS):</strong> <strong>30 settimane</strong> (20 settimane <em>Kern-Assistenzzeit</em> in officina + 10 settimane <em>Mantel-Assistenzzeit</em> in officina o ospedale; ca. 165 giorni lavorativi). Fonti: <a href="https://www.unibas.ch" target="_blank" rel="noopener noreferrer">unibas.ch</a>, <a href="https://www.pharmasuisse.org" target="_blank" rel="noopener noreferrer">pharmasuisse.org</a>.
+</li>
+<li><strong>Universität Bern (UNIBE):</strong> <strong>30 settimane</strong> (min. 20 settimane in officina + 10 settimane in officina o ospedale, più 3 settimane di ferie pagate). Fonte: <a href="https://www.unibe.ch" target="_blank" rel="noopener noreferrer">unibe.ch</a>.
+</li>
+</ul></li>
+<li><em>Attenzione:</em> per diventare farmacista abilitato in Svizzera occorre il <strong>Master in Farmacia</strong> (es. <em>MSc Pharmacy</em> a ETH in tedesco o <em>Master en pharmacie</em> a UNIGE in francese), non un Master puramente scientifico/ricerca come il <em>MSc Pharmaceutical Sciences</em> (che invece a ETH è in inglese ma non prepara all'esame federale).
+</li>
+</ul></li>
+<li><strong>Esame federale in Farmacia (MEBEKO / UFSP):</strong>
+
+<ul>
+<li>Conferisce il <strong>diploma federale di farmacista</strong>, indispensabile per esercitare come farmacista dipendente e accedere al perfezionamento post-laurea FPH. Fonti: <a href="https://www.admin.ch" target="_blank" rel="noopener noreferrer">admin.ch</a>, <a href="https://www.orientamento.ch" target="_blank" rel="noopener noreferrer">orientamento.ch</a>.
+</li>
+</ul></li>
+<li><strong>Perfezionamento post-laurea FPH (titoli federali di specializzazione):</strong>
+
+<ul>
+<li><strong>Farmacista specialista FPH in farmacia d'officina (<em>FPH Offizin</em>):</strong> durata di <strong>2 anni</strong> (tasso d'occupazione 80–100%; estesa proporzionalmente se part-time). <strong>Obbligatorio</strong> per esercitare sotto propria responsabilità professionale, dirigere una farmacia aperta al pubblico e fatturare a carico dell'assicurazione obbligatoria (LAMal). Fonti: <a href="https://www.galenica.com" target="_blank" rel="noopener noreferrer">galenica.com</a>, <a href="https://www.fphch.org" target="_blank" rel="noopener noreferrer">fphch.org</a>, <a href="https://www.ofct.ch" target="_blank" rel="noopener noreferrer">ofct.ch</a>.
+</li>
+<li><strong>Farmacista specialista FPH in farmacia ospedaliera (<em>FPH Spital</em> / GSASA):</strong> durata di <strong>3 anni</strong> a tempo pieno in una farmacia ospedaliera riconosciuta (combinata con formazione teorica, es. DAS <em>Spitalpharmazie</em> a Basilea). Esistono inoltre certificati complementari FPH (es. vaccinazioni/prelievi, anamnesi nelle cure primarie, farmacia clinica, assistenza nelle case anziani). Fonti: <a href="https://www.gsasa.ch" target="_blank" rel="noopener noreferrer">gsasa.ch</a>, <a href="https://www.inselgruppe.ch" target="_blank" rel="noopener noreferrer">inselgruppe.ch</a>, <a href="https://www.ofct.ch" target="_blank" rel="noopener noreferrer">ofct.ch</a>.
+</li>
+</ul></li>
+</ol>
+
+<h3 id="laurea-ue-italia-e-riconoscimento-mebeko-farmacia-vs-ctf">Laurea UE / Italia e riconoscimento MEBEKO (Farmacia vs CTF)</h3>
+
+<ul>
+<li><strong>Laurea Magistrale a ciclo unico in Farmacia (5 anni, classe LM-13, Italia) e lauree UE conformi alla Direttiva 2005/36/CE (Allegato V, punto 5.6.2):</strong>
+
+<ul>
+<li>Beneficiano del <strong>riconoscimento diretto MEBEKO</strong> (UFSP) se il candidato possiede cittadinanza svizzera o UE/AELS (o coniuge avente diritto), <strong>certificato di conformità alla Direttiva 2005/36/CE</strong> rilasciato dal Ministero della Salute del Paese d'origine e <strong>abilitazione professionale nazionale</strong> (in Italia: Esame di Stato e iscrizione all'Albo).
+</li>
+<li>Dopo il riconoscimento MEBEKO e l'iscrizione al registro federale <strong>MedReg</strong>, per esercitare nel Cantone occorrono un <strong>livello linguistico adeguato (di norma almeno B2)</strong> nella lingua cantonale (italiano in Ticino, tedesco a Berna) e l'<strong>autorizzazione cantonale d'esercizio</strong>. Fonti: <a href="https://www.admin.ch" target="_blank" rel="noopener noreferrer">admin.ch</a>, <a href="https://www.ti.ch" target="_blank" rel="noopener noreferrer">ti.ch</a>.
+</li>
+</ul></li>
+<li><strong>Confronto critico con CTF (Chimica e Tecnologia Farmaceutiche, 5 anni in Italia):</strong>
+
+<ul>
+<li>Sebbene in Italia CTF abiliti all'Esame di Stato da farmacista, ha un taglio più <strong>chimico-industriale</strong> e <strong>non sempre rientra automaticamente</strong> nella conformità clinico-pratica della Direttiva 2005/36/CE agli occhi della MEBEKO.
+</li>
+<li>La valutazione di CTF avviene quindi con maggiore severità / <strong>caso per caso</strong>: in presenza di carenze formative, il riconoscimento diretto può essere <strong>negato o subordinato a misure compensative</strong> (tirocinio di adattamento o prova attitudinale, oppure percorsi di integrazione come il <em>Modello di Basilea</em> presso UNIBAS per accedere all'esame federale). Per chi punta alla <strong>farmacia d'officina o ospedaliera in Svizzera</strong>, è nettamente preferibile scegliere <strong>Farmacia</strong> e non CTF. Fonti: <a href="https://www.admin.ch" target="_blank" rel="noopener noreferrer">admin.ch</a>, <a href="https://www.unibas.ch" target="_blank" rel="noopener noreferrer">unibas.ch</a>.
+</li>
+</ul></li>
+</ul>
+
+<h3 id="verifica-esplicita-su-usi-universita-della-svizzera-italiana-lugano">Verifica esplicita su USI (Università della Svizzera italiana, Lugano)</h3>
+
+<ul>
+<li><strong>L'USI non offre un corso di laurea (Bachelor o Master) in Farmacia</strong> finalizzato alla professione di farmacista.
+</li>
+<li>Nell'ambito della <strong>Facoltà di scienze biomediche</strong> e in collaborazione con l'<strong>EOC</strong> / <strong>ISFSI</strong> (<em>Istituto di Scienze Farmacologiche della Svizzera Italiana</em>) l'USI integra moduli di farmacologia, tossicologia clinica e farmacovigilanza all'interno del Master in Medicina umana e della formazione continua (MAS/CAS), ma non sostituisce un percorso in Scienze farmaceutiche/Farmacia. Fonti: <a href="https://www.usi.ch" target="_blank" rel="noopener noreferrer">usi.ch</a>, <a href="https://www.eoc.ch" target="_blank" rel="noopener noreferrer">eoc.ch</a>.
+</li>
+</ul>
+
+<h3 id="nota-strategica-su-lingue-e-modalita-di-accesso-a-a-2027-2028">Nota strategica su lingue e modalità di accesso (a.a. 2027/2028)</h3>
+
+<ul>
+<li><strong>Italiano (1ª preferenza):</strong> nessuna università svizzera offre Farmacia in italiano. La via più forte, lineare e pienamente riconosciuta dalla MEBEKO è la <strong>Laurea Magistrale a ciclo unico in Farmacia (5 anni, LM-13) in Italia</strong>, tipicamente a <strong>numero programmato locale con test TOLC-F</strong> (CISIA).
+</li>
+<li><strong>Inglese (2ª preferenza):</strong> eccellenti opzioni abilitanti integrate esistono sia in <strong>Italia</strong> (<strong>Università di Bologna – Campus di Rimini</strong>, <em>Pharmacy</em> 5 anni EN; <strong>Roma Tor Vergata</strong>, <em>Pharmacy</em> 5 anni EN) sia in <strong>Irlanda</strong> (<strong>Trinity College Dublin</strong>, <em>MPharm</em> 5 anni integrato). Attenzione: il track in inglese <em>College of Pharmaceutical Sciences (CPS)</em> di <strong>Utrecht University</strong> è orientato <strong>solo alla ricerca/industria</strong> e <strong>non abilita</strong> come farmacista.
+</li>
+<li><strong>Francese (3ª preferenza):</strong> unica via svizzera senza tedesco è l'<strong>UNIGE / ISPSO</strong> (1° anno possibile anche a UNIL o UNINE), mentre in Francia (<strong>Paris-Saclay</strong>, <strong>Paris Cité</strong>) il percorso richiede <strong>PASS/LAS</strong> via <em>Parcoursup</em> e dura <strong>6 anni</strong> (officina/industria) o <strong>9 anni</strong> (internato ospedaliero/biologia medica).
+</li>
+<li><strong>Tedesco:</strong> lingua dei Bachelor di <strong>ETH Zürich</strong>, <strong>UNIBAS</strong> e <strong>UNIBE</strong> (riportati come contesto qualitativo).
+</li>
+</ul>
+
+<hr>
+
+<h2 id="2-tabella-comparativa-universita">2. Tabella comparativa università</h2>
+
+<blockquote>
+<p><strong>Nota di lettura:</strong> i dati sono suddivisi in <strong>5 sezioni omogenee</strong> per distinguere chiaramente le opzioni <strong>IT/EN/FR</strong> da quelle in <strong>tedesco</strong> e da quelle <strong>escluse al Bachelor per barriera linguistica (olandese)</strong>.<br>Ranking di riferimento verificati al 29 dicembre 2026: <strong>QS Subject 2026 (<em>Pharmacy &amp; Pharmacology</em>)</strong>, <strong>Shanghai GRAS 2026 (<em>Pharmacy &amp; Pharmaceutical Sciences</em>)</strong>, <strong>THE Subject 2026 (<em>Medical and Health</em> / <em>Life Sciences</em> — solo contesto)</strong>, <strong>CENSIS 2026/2027 (<em>Farmacia e Farmacia industriale</em>, Italia)</strong>, <strong>QS WUR 2027</strong> e <strong>THE WUR 2026</strong> (generali).<br>Dove un dato puntuale non è stato confermato da fonte primaria aperta è riportato <code>N/D</code>. I risultati GRAS 2026 provenienti solo da aggregatori secondari sono segnalati con <code>*</code>.</p>
+</blockquote>
+
+<h3 id="a-svizzera-via-diretta-senza-tedesco-fr">A. Svizzera — Via diretta senza tedesco (FR)</h3>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Università</th><th>Paese/Città</th><th>Programma</th><th>Ranking materia</th><th>Ranking generale</th><th>Fonte e anno</th><th>Lingua</th><th>Note chiave</th></tr></thead>
+<tbody>
+<tr><td><strong>Université de Genève (UNIGE – ISPSO)</strong> <em>(1° anno anche a UNIL / UNINE)</em></td><td>Svizzera / Ginevra <em>(1° anno opp. Losanna / Neuchâtel)</em></td><td>BSc in <em>Sciences pharmaceutiques</em> (3 anni) + MSc en <em>Pharmacie</em> (2 anni, incl. 25 sett. tirocinio) → Esame federale</td><td>QS Pharm: <strong>#71</strong> · GRAS Pharm: <strong>151–200*</strong></td><td>QS: <strong>168</strong> · THE: <strong>=163</strong></td><td>QS Subject 2026; GRAS 2026*; QS WUR 2027; THE WUR 2026</td><td><strong>Francese</strong></td><td><strong>Unico percorso svizzero completo in FR</strong> per diventare farmacista. <em>ISPSO</em> coordina il 1° anno comune con UNIL e UNINE; poi 2°–3° anno BSc e MSc a Ginevra. Scadenza autunno 2027: <strong>30 apr. 2027</strong> (no visto) / <strong>28 feb. 2027</strong> (con visto).</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="b-italia-ciclo-unico-5-anni-it-en-riconoscimento-diretto-mebeko-con-farmacia-lm-13">B. Italia — Ciclo unico 5 anni (IT / EN) — Riconoscimento diretto MEBEKO con Farmacia (LM-13)</h3>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Università</th><th>Paese/Città</th><th>Programma</th><th>Ranking materia</th><th>Ranking generale</th><th>Fonte e anno</th><th>Lingua</th><th>Note chiave</th></tr></thead>
+<tbody>
+<tr><td><strong>Università degli Studi di Milano (Statale)</strong></td><td>Italia / Milano</td><td>Farmacia (LM-13, ciclo unico 5 anni)</td><td>QS Pharm: <strong>#52</strong> · GRAS Pharm: <strong>#23</strong> · THE Med&amp;Health: <strong>126–150</strong> · CENSIS: <strong>5° (95 pt)</strong></td><td>QS: <strong>=270</strong></td><td>QS Subject 2026; GRAS 2026; THE Subject 2026; CENSIS 2026/27; QS WUR 2027</td><td><strong>Italiano</strong></td><td><strong>Top scelta italofona</strong> e molto vicina al Ticino. Eccellente in Shanghai GRAS (#23 globale). Numero programmato locale via <strong>TOLC-F</strong> (~300 posti indicativi).</td></tr>
+<tr><td><strong>Sapienza Università di Roma</strong></td><td>Italia / Roma</td><td>Farmacia (LM-13, ciclo unico 5 anni)</td><td>QS Pharm: <strong>=48</strong> · GRAS Pharm: <strong>#49</strong> · THE Med&amp;Health: <strong>176–200</strong></td><td>QS: <strong>=111</strong> · THE: <strong>=170</strong></td><td>QS Subject 2026; GRAS 2026; THE Subject 2026; QS WUR 2027; THE WUR 2026</td><td><strong>Italiano</strong></td><td>Miglior ateneo italiano in <strong>QS Pharmacy &amp; Pharmacology 2026</strong> (=48) e Top 50 in GRAS 2026. Accesso locale tramite <strong>TOLC-F</strong> (~300 posti indicativi).</td></tr>
+<tr><td><strong>Università di Bologna (UniBo)</strong></td><td>Italia / Bologna <strong>e Rimini</strong></td><td><em>Farmacia</em> (LM-13, 5 anni, <strong>IT</strong>, Bologna) · <strong><em>Pharmacy</em></strong> (LM-13, 5 anni, <strong>EN</strong>, <strong>Campus di Rimini</strong>)</td><td>QS Pharm: <strong>101–150</strong> · GRAS Pharm: <strong>101–150</strong> · CENSIS: <strong>4° (96,5 pt)</strong></td><td>QS: <strong>=123</strong></td><td>QS Subject 2026; GRAS 2026; CENSIS 2026/27; QS WUR 2027</td><td><strong>Italiano</strong> (Bologna) / <strong>Inglese</strong> (Rimini, B2)</td><td>Rara doppia opzione <strong>IT o EN</strong> in un grande ateneo pubblico con riconoscimento MEBEKO. Bologna: <strong>TOLC-F</strong> (~183 posti). <strong>Rimini (EN):</strong> ~100 posti, ammissione tramite <strong>CEnT-S</strong> (CISIA English Test, Sciences) e inglese B2.</td></tr>
+<tr><td><strong>Università di Padova (UniPD)</strong></td><td>Italia / Padova</td><td>Farmacia (LM-13, ciclo unico 5 anni)</td><td>QS Pharm: <strong>101–150</strong> · GRAS Pharm: <strong>76–100</strong> · CENSIS: <strong>94 pt</strong></td><td>QS: <strong>204</strong> · THE: <strong>201–250</strong></td><td>QS Subject 2026; GRAS 2026; CENSIS 2026/27; QS WUR 2027; THE WUR 2026</td><td><strong>Italiano</strong></td><td>Solidissimo polo scientifico-farmaceutico del Nord Italia (Top 100 GRAS). Accesso locale via <strong>TOLC-F</strong> (~160 posti indicativi).</td></tr>
+<tr><td><strong>Università degli Studi di Pavia (UniPV)</strong></td><td>Italia / Pavia</td><td>Farmacia (LM-13, ciclo unico 5 anni)</td><td>QS Pharm: <strong>101–150</strong> · GRAS Pharm: <strong>201–300*</strong> · CENSIS: <strong>92 pt</strong></td><td>QS: <strong>=395</strong></td><td>QS Subject 2026; GRAS 2026*; CENSIS 2026/27; QS WUR 2027</td><td><strong>Italiano</strong></td><td>Ottima tradizione farmaceutica lombarda, vicinissima al Ticino e città universitaria a misura di studente. Accesso locale via <strong>TOLC-F</strong>. <em>(Master EN solo su corsi biennali biotech/research, non ciclo unico Farmacia.)</em></td></tr>
+<tr><td><strong>Università degli Studi di Torino (UniTO)</strong></td><td>Italia / Torino</td><td>Farmacia (LM-13, ciclo unico 5 anni)</td><td>QS Pharm: <strong>201–250</strong> · GRAS Pharm: <strong>N/D</strong> · CENSIS: <strong>2° (100 pt)</strong></td><td>QS: <strong>=397</strong></td><td>QS Subject 2026; CENSIS 2026/27; QS WUR 2027</td><td><strong>Italiano</strong></td><td>2° posto assoluto in Italia nella classifica CENSIS 2026/2027 (progressione carriera e internazionalizzazione). Verificare ogni anno nel bando se il TOLC-F è sbarratorio o solo verifica OFA.</td></tr>
+<tr><td><strong>Università di Roma "Tor Vergata"</strong> <em>(integrazione EN)</em></td><td>Italia / Roma</td><td><strong><em>Pharmacy</em></strong> (LM-13, ciclo unico 5 anni, <strong>EN</strong>)</td><td>QS Pharm: <strong>N/D</strong> · GRAS Pharm: <strong>N/D</strong> · CENSIS: <strong>1° (102 pt)</strong></td><td>QS: <strong>N/D</strong></td><td>CENSIS 2026/27 (dato ufficiale <code>uniroma2.it</code>)</td><td><strong>Inglese</strong></td><td>Insieme a Bologna-Rimini è la principale opzione italiana di <strong>Farmacia a ciclo unico interamente in inglese</strong>. <strong>1° in Italia per CENSIS 2026/2027</strong> (110 pt nei rapporti internazionali).</td></tr>
+<tr><td><strong>Università di Napoli Federico II</strong> <em>(nota di eccellenza GRAS)</em></td><td>Italia / Napoli</td><td>Farmacia (LM-13, ciclo unico 5 anni)</td><td>QS Pharm: <strong>N/D</strong> · GRAS Pharm: <strong>#6 globale</strong></td><td>QS: <strong>N/D</strong></td><td>Shanghai GRAS 2026 (<code>shanghairanking.com</code>)</td><td><strong>Italiano</strong></td><td><strong>1ª università italiana e 6ª al mondo</strong> in <em>ShanghaiRanking GRAS 2026 – Pharmacy &amp; Pharmaceutical Sciences</em>. Inserita come riferimento bibliometrico di eccellenza.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="c-altra-unione-europea-opzioni-accessibili-in-fr-en">C. Altra Unione Europea — Opzioni accessibili in FR / EN</h3>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Università</th><th>Paese/Città</th><th>Programma</th><th>Ranking materia</th><th>Ranking generale</th><th>Fonte e anno</th><th>Lingua</th><th>Note chiave</th></tr></thead>
+<tbody>
+<tr><td><strong>Trinity College Dublin (TCD)</strong></td><td>Irlanda / Dublino</td><td><strong>MPharm</strong> — percorso <strong>5 anni integrato</strong> (BSc Pharm + MPharm, cod. CAO <code>TR072</code>)</td><td>QS Pharm: <strong>=28</strong> · GRAS Pharm: <strong>201–300</strong> · THE Med&amp;Health: <strong>101–125</strong> · THE Life Sci: <strong>126–150</strong></td><td>QS: <strong>75</strong></td><td>QS Subject 2026; GRAS 2026; THE Subject 2026; QS WUR 2027</td><td><strong>Inglese</strong></td><td><strong>Miglior opzione anglofona UE</strong> in QS Pharmacy &amp; Pharmacology (=28 globale). Percorso diretto 5 anni che abilita alla registrazione PSI (Irlanda) / Direttiva UE 2005/36/CE. <strong>Scadenza CAO 2027:</strong> <strong>1° feb. 2027</strong> (17:00 GMT; <em>early bird</em> <strong>20 gen. 2027</strong>).</td></tr>
+<tr><td><strong>Université Paris-Saclay</strong></td><td>Francia / Orsay – Île-de-France</td><td><em>Études de pharmacie</em> (<strong>PASS/LAS</strong> → <em>Diplôme d'État de Docteur en Pharmacie</em>, <strong>6 anni</strong> officina/industria; 9 anni internato)</td><td>QS Pharm: <strong>#51</strong> · GRAS Pharm: <strong>201–300*</strong></td><td>QS: <strong>76</strong></td><td>QS Subject 2026; GRAS 2026*; QS WUR 2027</td><td><strong>Francese</strong></td><td>Polo scientifico leader in Francia. Percorso più lungo rispetto a Svizzera/Italia (6 anni minimo per il ciclo corto). Accesso tramite <strong>Parcoursup 2027:</strong> formulazione desideri <strong>18 gen. – 11 mar. 2027</strong>, conferma dossier <strong>1° apr. 2027</strong>.</td></tr>
+<tr><td><strong>Université Paris Cité</strong></td><td>Francia / Parigi</td><td><em>Études de pharmacie</em> (<strong>PASS/LAS</strong> → <em>Diplôme d'État de Docteur en Pharmacie</em>, <strong>6 anni</strong> ciclo corto; 9 anni internato)</td><td>QS Pharm: <strong>101–150</strong> <em>(~#125)</em> · GRAS Pharm: <strong>#36*</strong></td><td>QS: <strong>=303</strong></td><td>QS Subject 2026; GRAS 2026*; QS WUR 2027</td><td><strong>Francese</strong></td><td>Grande polo medico-farmaceutico parigino (molto forte in ricerca biomedica). Accesso altamente selettivo via <strong>PASS/LAS</strong> su <strong>Parcoursup 2027</strong> (<strong>18 gen. – 11 mar. 2027</strong>, conferma <strong>1° apr. 2027</strong>).</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="d-contesto-eccellenze-svizzero-tedesche-bachelor-in-tedesco">D. Contesto — Eccellenze svizzero-tedesche (Bachelor in tedesco)</h3>
+
+<blockquote>
+<p><strong>Non prioritarie</strong> per il Bachelor rispetto al vincolo linguistico IT/EN/FR, ma fondamentali come benchmark svizzero e per la mobilità post-laurea (ricerca / <em>MSc Pharmaceutical Sciences</em> in inglese a ETH).</p>
+</blockquote>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Università</th><th>Paese/Città</th><th>Programma</th><th>Ranking materia</th><th>Ranking generale</th><th>Fonte e anno</th><th>Lingua</th><th>Note chiave</th></tr></thead>
+<tbody>
+<tr><td><strong>ETH Zürich</strong></td><td>Svizzera / Zurigo</td><td>BSc <em>Pharmazeutische Wissenschaften</em> (3 anni, DE) + <strong>MSc <em>Pharmacy</em></strong> (2 anni, <strong>DE</strong>, abilitante) <em>oppure</em> <strong>MSc <em>Pharmaceutical Sciences</em></strong> (2 anni, <strong>EN</strong>, ricerca)</td><td>QS Pharm: <strong>#34</strong> · GRAS Pharm: <strong>101–150*</strong> · THE Life Sci: <strong>#14</strong></td><td>QS: <strong>=8</strong> · THE: <strong>#11</strong></td><td>QS Subject 2026; GRAS 2026*; THE Subject 2026; QS WUR 2027; THE WUR 2026</td><td><strong>Tedesco</strong> (BSc + MSc Pharmacy); <strong>Inglese</strong> (solo MSc Pharm. Sci., ricerca)</td><td><strong>1ª università svizzera</strong> in QS Pharmacy &amp; Pharmacology. Il <strong>MSc Pharmacy</strong> abilitante richiede tedesco C1. <strong>Scadenze 2027:</strong> BSc <strong>31 mar. 2027</strong>; MSc (BSc estero) <strong>1–30 nov. 2026</strong> <em>(chiusa)</em> / (BSc CH) <strong>1–30 apr. 2027</strong>.</td></tr>
+<tr><td><strong>Universität Basel (UNIBAS)</strong></td><td>Svizzera / Basilea</td><td>BSc <em>Pharmazeutische Wissenschaften</em> (3 anni) + MSc <em>Pharmacy</em> (2 anni, incl. 30 sett. tirocinio)</td><td>QS Pharm: <strong>#85</strong> · GRAS Pharm: <strong>101–150*</strong></td><td>QS: <strong>150</strong></td><td>QS Subject 2026; GRAS 2026*; QS WUR 2027</td><td><strong>Tedesco</strong></td><td>Nel cuore del polo pharma globale (<em>Roche, Novartis</em>). Sede anche del <em>Modello di Basilea</em> (integrazione diplomi esteri non riconosciuti) e del DAS <em>Spitalpharmazie</em>. Scadenza autunno 2027: <strong>30 apr. 2027</strong>.</td></tr>
+<tr><td><strong>Universität Bern (UNIBE)</strong></td><td>Svizzera / Berna</td><td>BSc <em>Pharmaceutical Sciences</em> (3 anni completo, 180 ECTS) + MSc <em>Pharmacy</em> (2 anni, incl. 30 sett. tirocinio)</td><td>QS Pharm: <strong>301–350</strong> · GRAS Pharm: <strong>76–100</strong></td><td>QS: <strong>=191</strong></td><td>QS Subject 2026; GRAS 2026; QS WUR 2027</td><td><strong>Tedesco</strong> (letteratura/moduli opz. EN)</td><td>Offre il <strong>Bachelor completo</strong> (3 anni) a Berna; posizionamento strategico per il <strong>mercato del Canton Berna</strong> (<em>Inselspital</em>, rete farmacie bernesi). Scadenza autunno 2027: <strong>30 apr. 2027</strong>.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="e-atenei-esclusi-al-bachelor-per-lingua-olandese-solo-contesto-ricerca-master-en">E. Atenei esclusi al Bachelor per lingua olandese (solo contesto ricerca / Master EN)</h3>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Università</th><th>Paese/Città</th><th>Programma</th><th>Ranking materia</th><th>Ranking generale</th><th>Fonte e anno</th><th>Lingua</th><th>Note chiave</th></tr></thead>
+<tbody>
+<tr><td><strong>Leiden University</strong></td><td>Paesi Bassi / Leiden</td><td>BSc <em>Bio-Farmaceutische Wetenschappen</em> (BFW)</td><td>QS Pharm: <strong>#23</strong> · GRAS Pharm: <strong>#15</strong></td><td>QS: <strong>=119</strong></td><td>QS Subject 2026; GRAS 2026; QS WUR 2027</td><td><strong>Olandese</strong> (BSc)</td><td><strong>Esclusa al Bachelor</strong> per barriera linguistica olandese e taglio bio-farmaceutico/ricerca (non diretto a farmacista d'officina). Ottima invece per dottorato/ricerca o Master EN in scienze farmaceutiche.</td></tr>
+<tr><td><strong>Utrecht University</strong></td><td>Paesi Bassi / Utrecht</td><td>BSc <em>Farmacie</em> (<strong>NL</strong>, abilitante) · <em>College of Pharmaceutical Sciences (CPS)</em> (<strong>EN</strong>, ricerca)</td><td>QS Pharm: <strong>=37</strong> · GRAS Pharm: <strong>#12</strong> <em>(nota discrepanza: #25 in altro estratto)</em></td><td>QS: <strong>=113</strong></td><td>QS Subject 2026; GRAS 2026; QS WUR 2027</td><td><strong>Olandese</strong> (<em>Farmacie</em>); <strong>Inglese</strong> (<em>CPS</em>)</td><td><strong>Esclusa al Bachelor abilitante:</strong> il percorso per diventare farmacista (<em>Farmacie</em> + <em>Master Apotheek</em> + registro <strong>BIG</strong>) richiede <strong>olandese fluente</strong>. Il track <strong>CPS in inglese</strong> riguarda <strong>solo ricerca/sviluppo farmaci</strong> e <strong>non abilita</strong> a farmacista clinico/d'officina.</td></tr>
+<tr><td><strong>KU Leuven</strong></td><td>Belgio / Lovanio</td><td>BSc <em>Farmaceutische Wetenschappen</em> (180 ECTS)</td><td>QS Pharm: <strong>#30</strong> · GRAS Pharm: <strong>51–75</strong></td><td>QS: <strong>59</strong></td><td>QS Subject 2026; GRAS 2026; QS WUR 2027</td><td><strong>Olandese</strong> (BSc)</td><td><strong>Esclusa al Bachelor</strong> per lingua olandese obbligatoria. Eccellenza europea per ricerca farmaceutica e possibili scambi/Master post-laurea in inglese.</td></tr>
+</tbody>
+</table>
+</div>
+
+<hr>
+
+<h2 id="3-riepilogo-dei-ranking-utilizzati">3. Riepilogo dei ranking utilizzati</h2>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Sistema di ranking</th><th>Edizione / Anno</th><th>Categoria esatta valutata</th><th>Nota metodologica sintetica</th><th>Avvertenze, limiti e divergenze</th><th>URL fonte ufficiale</th></tr></thead>
+<tbody>
+<tr><td><strong>QS World University Rankings by Subject</strong></td><td><strong>2026</strong></td><td><em>Pharmacy &amp; Pharmacology</em></td><td>5 indicatori (dati Scopus): <strong>Academic Reputation (40%)</strong>, <strong>Employer Reputation (10%)</strong>, e restante <strong>50%</strong> distribuito tra <em>Citations per Paper</em>, <em>H-index</em> e <em>International Research Network (IRN)</em> (pesi puntuali esatti delle 3 metriche bibliometriche <code>N/D</code> nelle fonti aperte consultate).</td><td>Combina farmacia clinica/professionale e farmacologia sperimentale. Premia la reputazione internazionale anglofona (es. <strong>Trinity #28</strong>, <strong>ETH #34</strong>) rispetto a poli clinici forti a livello nazionale.</td><td><a href="https://www.topuniversities.com/university-subject-rankings/pharmacy-pharmacology" target="_blank" rel="noopener noreferrer">topuniversities.com/pharmacy-pharmacology</a> · <a href="https://www.topuniversities.com/world-university-rankings/by-subject-methodology" target="_blank" rel="noopener noreferrer">Metodologia</a></td></tr>
+<tr><td><strong>ShanghaiRanking GRAS</strong></td><td><strong>2026</strong> <em>(pubblicato set. 2026)</em></td><td><em>Pharmacy &amp; Pharmaceutical Sciences</em></td><td>9 indicatori bibliometrici oggettivi (Web of Science/InCites): <em>World-Class Faculty</em>, <em>World-Class Research Output</em>, <em>High-Quality Research</em> (riviste Q1/top), <em>Research Impact</em> (CNCI), <em>International Collaboration</em>.</td><td>Puramente orientato alla <strong>ricerca scientifica</strong> (non misura tirocini in officina né esami abilitanti). Premia fortemente gli atenei italiani ad alto output farmacologico (<strong>Napoli #6, Milano #23, Sapienza #49</strong>) e olandesi (<strong>Utrecht #12/#25, Leiden #15</strong>). <em>Nota trasparenza:</em> per Utrecht è stata rilevata una discrepanza tra due estratti <code>shanghairanking.com</code> (<code>#12</code> vs <code>#25</code>); per ETH, UNIGE, UNIBAS, Pavia, Paris-Saclay e Paris Cité le fasce provengono da aggregatori secondari (<code>ordinal.institute</code>) e sono marcate con <code>*</code>.</td><td><a href="https://www.shanghairanking.com/rankings/gras/2026" target="_blank" rel="noopener noreferrer">shanghairanking.com/rankings/gras/2026</a></td></tr>
+<tr><td><strong>THE World University Rankings by Subject</strong> <em>(solo contesto)</em></td><td><strong>2026</strong></td><td><em>Medical and Health</em> e <em>Life Sciences</em></td><td>18 indicatori su 5 pilastri (<em>Research Quality</em>, <em>Teaching</em>, <em>Research Environment</em>, <em>International Outlook</em>, <em>Industry</em>) ricalibrati per macro-area.</td><td><strong>Limitazione esplicita:</strong> <strong>THE non pubblica una classifica dedicata esclusivamente a Farmacia.</strong> È usata solo come contesto di macro-area biomedica e delle scienze della vita.</td><td><a href="https://www.timeshighereducation.com/world-university-rankings/by-subject/2026/medical-and-health" target="_blank" rel="noopener noreferrer">THE Medical &amp; Health</a> · <a href="https://www.timeshighereducation.com/world-university-rankings/by-subject/2026/life-sciences" target="_blank" rel="noopener noreferrer">THE Life Sciences</a></td></tr>
+<tr><td><strong>Classifica CENSIS Università Italiane</strong> <em>(contesto nazionale)</em></td><td><strong>2026/2027</strong></td><td><em>Farmacia e Farmacia industriale</em> (LM-13, ciclo unico)</td><td>Due macro-indicatori: <strong>progressione di carriera</strong> degli studenti e <strong>rapporti internazionali</strong> (non bibliometrico).</td><td>Riguarda <strong>solo l'Italia</strong> e aggrega Farmacia e CTF; molto utile per valutare didattica/mobilità studentesca (<strong>Roma Tor Vergata 1°</strong>, <strong>Torino 2°</strong>, <strong>Bologna 4°</strong>, <strong>Milano 5°</strong>).</td><td><a href="https://www.uniroma2.it" target="_blank" rel="noopener noreferrer">uniroma2.it (comunicato CENSIS)</a> · <a href="https://www.farmacista33.it" target="_blank" rel="noopener noreferrer">farmacista33.it</a></td></tr>
+<tr><td><strong>Ranking generali di contesto</strong></td><td><strong>QS 2027</strong> / <strong>THE 2026</strong></td><td>Classifica generale d'ateneo</td><td>QS WUR 2027 (pubblicato giu. 2026) e THE WUR 2026 come contesto istituzionale complessivo.</td><td>Non sostituiscono i ranking per materia né indicano il riconoscimento professionale estero.</td><td><a href="https://www.topuniversities.com/world-university-rankings" target="_blank" rel="noopener noreferrer">QS WUR</a> · <a href="https://www.timeshighereducation.com" target="_blank" rel="noopener noreferrer">THE WUR</a> · <a href="https://www.universityrankings.ch" target="_blank" rel="noopener noreferrer">universityrankings.ch</a></td></tr>
+</tbody>
+</table>
+</div>
+
+<hr>
+
+<h2 id="4-proiezione-salariale-tirocinio-perfezionamento-fph-e-primi-3-anni-post-fph">4. Proiezione salariale — Tirocinio, perfezionamento FPH e primi 3 anni post-FPH</h2>
+
+<blockquote>
+<p><strong>Valuta e base:</strong> importi <strong>lordi annui in CHF</strong> a <strong>100% FTE</strong> (di norma su 12 o 13 mensilità, come indicato).<br><strong>Avvertenza metodologica fondamentale:</strong> né <strong>pharmaSuisse</strong>, né <strong>GSASA</strong>, né gli uffici statistici cantonali pubblicano <strong>scale salariali ufficiali vincolanti anno-per-anno</strong> (Anno 1, Anno 2, Anno 3 post-FPH) per i farmacisti in officina (settore privato). Di conseguenza, le cifre sottostanti distinguono rigorosamente tra:</p>
+
+<ul>
+<li><strong>Scale ufficiali del settore pubblico</strong> (Canton Ticino <code>ti.ch</code> / ROC EOC e <code>GAV Berner Spitäler und Kliniken</code> per il Canton Berna, ove disponibili)
+</li>
+<li><strong>Dati statistici e di mercato verificati</strong> (<code>jobs.ch</code>, <code>lohnanalyse.ch</code>, <code>Lohnbuch</code> ZH, <code>UST/Salarium</code>, <code>asep</code>/usi di branca)
+</li>
+<li><strong><code>N/D</code></strong> laddove il dato specifico cantonale o anno-per-anno non è pubblicato da fonti aperte (senza inventare importi puntuali).
+</li>
+</ul>
+</blockquote>
+
+<h3 id="a-tabella-comparativa-parallela-canton-ticino-vs-canton-berna-chf-lordo-annuo-100-fte">A. Tabella comparativa parallela: Canton Ticino vs Canton Berna (CHF lordo annuo, 100% FTE)</h3>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Fase di carriera / Ruolo</th><th>Durata</th><th>Canton Ticino (CHF lordo/anno)</th><th>Canton Berna (CHF lordo/anno)</th><th>Note e fonti principali</th></tr></thead>
+<tbody>
+<tr><td><strong>Fase 1 — Tirocinio / <em>Assistenzjahr</em> nel Master</strong> <em>(pre-diploma federale)</em></td><td><strong>25 sett.</strong> (UNIGE/ETH) o <strong>30 sett.</strong> (UNIBAS/UNIBE)</td><td><strong>~48'000–54'000</strong> <em>(pro-rata annualizzato; stima prudenziale su fascia bassa CH)</em> · dato ufficiale TI separato: <strong><code>N/D</code></strong></td><td><strong>~50'000–60'000</strong> <em>(pro-rata annualizzato; fascia media CH)</em> · dato ufficiale BE separato: <strong><code>N/D</code></strong></td><td>Contratto di lavoro obbligatorio (modello <em>pharmaSuisse</em>/<em>asep</em>). <strong>Uso di branca svizzero:</strong> <strong>CHF 4'000–5'200/mese</strong> (≈ <strong>CHF 50'000–65'000/anno</strong> se 12–13 mensilità; nelle grandi città/regione lemanica/CH tedesca tipicamente CHF 4'500–5'200/mese, altrove CHF 4'000–4'500/mese). L'importo effettivamente percepito nel semestre dipende dalle <strong>25–30 settimane</strong> contrattuali.</td></tr>
+<tr><td><strong>Fase 2a — Perfezionamento FPH <em>Officina</em></strong> <em>(farmacista neo-diplomato senza BAB / in formazione)</em></td><td><strong>2 anni</strong> <em>(80–100%)</em></td><td><strong>~70'000–85'000</strong> <em>(stima di mercato TI: ingresso ca. 70'000–80'000, in crescita verso 85'000; campione TI ristretto)</em></td><td><strong>~88'400–97'750</strong> <em>(media <code>jobs.ch</code> 0–2 anni: CH <strong>88'400</strong> · BE <strong>97'750</strong>)</em></td><td><em>pharmaSuisse</em> non fissa minimi salariali vincolanti. Riferimenti nazionali di ingresso: <code>lohncomputer.ch</code> <strong>CHF 85'000–92'000/anno</strong> (CHF 6'500–7'100/mese ×13); <em>Lohnbuch</em> ZH per farmacista senza BAB: <strong>CHF 6'500/mese</strong> (≈ CHF 78'000–84'500 su 12–13×).</td></tr>
+<tr><td><strong>Fase 2b — Perfezionamento FPH <em>Ospedale</em></strong> <em>(farmacista assistente / in formazione GSASA)</em></td><td><strong>3 anni</strong> <em>(100%)</em></td><td><strong>N/D</strong> <em>(classe EOC dedicata non pubblicata apertamente)</em> · fascia complessiva farmacisti ospedalieri TI: <strong>90'000–130'000+</strong></td><td><strong>N/D</strong> <em>(banda GAV dedicata non pubblicata apertamente)</em> · fascia CH formazione ospedaliera: <strong>90'000–115'000</strong></td><td>In Ticino l'EOC/ISFSI segue il ROC 2026–2029; a Berna l'Inselspital segue il <strong>GAV Berner Spitäler</strong> (dal 1° apr. 2026, 13 mensilità; <code>Lohnband 18</code>: 81'264–130'022; <code>Lohnband 20</code>: 89'834–143'733).</td></tr>
+<tr><td><strong>Fase 3 — Anno 1 post-FPH</strong> <em>(Officina: farmacista specialista FPH / BAB)</em></td><td>Anno 1</td><td><strong>~85'000–95'000</strong> <em>(fascia di mercato TI)</em> · dato anno-per-anno ufficiale: <strong><code>N/D</code></strong></td><td><strong>~104'000–110'477</strong> <em>(riferimento *Lohnbuch</em> con BAB CHF 8'000/mese ×13 = 104'000; mediana <code>lohnanalyse.ch</code> BE <strong>110'477</strong>)*</td><td>Con titolo FPH Offizin / BAB e piena responsabilità la retribuzione cresce nettamente. Su <code>jobs.ch</code> media complessiva BE = <strong>CHF 105'175</strong> (3–8 anni CH = <strong>95'000–103'000</strong>).</td></tr>
+<tr><td><strong>Fase 3 — Anno 2 post-FPH</strong> <em>(Officina: specialista FPH / vice-responsabile)</em></td><td>Anno 2</td><td><strong>~88'000–100'000</strong> <em>(stima nella fascia medio-alta TI)</em> · dato anno-per-anno ufficiale: <strong><code>N/D</code></strong></td><td><strong>~105'175–115'000</strong> <em>(media <code>jobs.ch</code> BE <strong>105'175</strong>; +bonus/responsabilità)</em></td><td>Riferimento <em>Lohnbuch</em> per <strong>farmacista responsabile</strong>: <strong>CHF 8'500/mese</strong> (≈ <strong>CHF 102'000–110'500</strong> su 12–13×, spesso più bonus legati al fatturato).</td></tr>
+<tr><td><strong>Fase 3 — Anno 3 post-FPH</strong> <em>(Officina: responsabile / direttrice di filiale)</em></td><td>Anno 3</td><td><strong>~90'000–105'000+</strong> <em>(fascia superiore UST/mercato TI; di più per gerenza/titolarità)</em></td><td><strong>~110'477–125'000+</strong> <em>(fascia 6–8 anni / direzione <code>jobs.ch</code> BE fino a <strong>125'000–130'000+</strong>)</em></td><td>Secondo <em>UST/Salarium</em> (stima indicativa): mediana farmacista TI <strong>~CHF 85'000–105'000</strong> (7'500–8'800/mese), BE <strong>~CHF 110'000–125'000</strong> (8'800–10'200/mese).</td></tr>
+<tr><td><strong>Fase 3 — Anni 1–3 post-FPH (<em>Ospedale</em>)</strong> <em>(Farmacista specialista FPH ospedaliero/clinico)</em></td><td>Anni 1–3</td><td><strong>~98'600–130'000+</strong> <em>(riferimento scale cantonali TI 2025/2026: Classe 12 min. <strong>98'621</strong>; Classe 13 min. <strong>103'632</strong>; Classe 14 min. <strong>108'673</strong>)</em></td><td><strong>~120'000–159'570</strong> <em>(fascia esperti ospedalieri BE; es. <code>Lohnband 22</code> GAV 2026: <strong>99'732–159'571</strong>)</em></td><td>In Ticino il titolo FPH ospedaliero/clinico è tipicamente premiato con un riconoscimento/inquadramento superiore (~+10–20% rispetto a farmacista senza FPH). Progressione basata su scatti annuali d'anzianità.</td></tr>
+</tbody>
+</table>
+</div>
+
+<blockquote>
+<p><strong>Nota su stipendio netto (solo indicativa):</strong><br>Non è disponibile una fonte ufficiale unica per il netto di ogni singolo comune/stato civile. In <strong>Canton Ticino</strong>, rispetto al lordo occorre considerare i contributi sociali obbligatori (<strong>AVS/AI/IPG 5,3%</strong>, <strong>AD 1,1%</strong>, <strong>LPP 7–18%</strong> in base all'età) oltre all'imposta ordinaria (residenti) o alla fonte (<strong>~2–15%</strong> per frontalieri secondo reddito/stato civile). La trattenuta complessiva per un frontaliere si colloca indicativamente tra il <strong>18% e il 28%</strong> del lordo. Fonte: <a href="https://www.frontaliereticino.ch" target="_blank" rel="noopener noreferrer">frontaliereticino.ch</a>.<br><strong>Nota sul differenziale Ticino vs Berna:</strong> il divario nominale tra Berna e Ticino è molto marcato (circa <strong>+15% / +25%</strong> in favore di Berna in officina), ma in parte compensato dai costi locativi più moderati fuori dai centri urbani ticinesi. Inoltre, lavorare nell'<strong>industria farmaceutica</strong> (es. asse Basilea–Zurigo o nicchie ticinesi) offre normalmente stipendi d'ingresso significativamente più alti rispetto all'officina pubblica.</p>
+</blockquote>
+
+<h3 id="b-fonti-ufficiali-e-di-mercato-utilizzate-con-anno-e-url">B. Fonti ufficiali e di mercato utilizzate (con anno e URL)</h3>
+
+<ul>
+<li><strong>Ufficio federale di statistica (UST / BFS) — <em>Salarium</em> &amp; RSS:</strong> <a href="https://www.bfs.admin.ch/bfs/it/home/statistiche/lavoro-reddito/salari-reddito-lavoro-costo-lavoro/calcolatore-salari-salarium.html" target="_blank" rel="noopener noreferrer">admin.ch/bfs/salarium</a> (dati regionali 2024–2026)
+</li>
+<li><strong>pharmaSuisse</strong> <em>(raccomandazioni contrattuali, Assistenzjahr, assenza di minimi nazionali per farmacisti)</em>: <a href="https://www.pharmasuisse.org" target="_blank" rel="noopener noreferrer">pharmasuisse.org</a> (2025/2026)
+</li>
+<li><strong>GSASA</strong> <em>(formazione FPH farmacia ospedaliera, durata 3 anni)</em>: <a href="https://www.gsasa.ch" target="_blank" rel="noopener noreferrer">gsasa.ch</a> (2025/2026)
+</li>
+<li><strong>OFCT — Ordine dei Farmacisti del Cantone Ticino:</strong> <a href="https://www.ofct.ch" target="_blank" rel="noopener noreferrer">ofct.ch</a> (2025/2026)
+</li>
+<li><strong>Cantone Ticino — Scala stipendi Amministrazione cantonale (Classi 12–14, invariata 2025/2026):</strong> <a href="https://www.ti.ch" target="_blank" rel="noopener noreferrer">ti.ch/stipendi</a> (2025/2026; Classe 12: CHF 98'621–158'999; Classe 13: CHF 103'632–167'309; Classe 14: CHF 108'673–175'688)
+</li>
+<li><strong>EOC Ticino — ROC 2026–2029 (accordi OCST/VPOD):</strong> <a href="https://www.eoc.ch" target="_blank" rel="noopener noreferrer">eoc.ch</a> · <a href="https://www.ocst.ch" target="_blank" rel="noopener noreferrer">ocst.ch</a> (2026)
+</li>
+<li><strong>GAV Berner Spitäler und Kliniken (Anhang 5, valido dal 1° apr. 2026 — Inselspital / +2% massa salariale 2026):</strong> <a href="https://www.gav-service.ch" target="_blank" rel="noopener noreferrer">gav-service.ch</a> · <a href="https://www.vsao-bern.ch" target="_blank" rel="noopener noreferrer">vsao-bern.ch</a> (2026)
+</li>
+<li><strong>Portali salariali di mercato (Svizzera / Berna / Ticino):</strong> <a href="https://www.jobs.ch/en/salary/" target="_blank" rel="noopener noreferrer">jobs.ch</a> (2025/2026: media CH CHF 97'000–97'500; 0–2 anni CH CHF 88'400; media BE CHF 105'175; 0–2 anni BE CHF 97'750) · <a href="https://www.lohnanalyse.ch" target="_blank" rel="noopener noreferrer">lohnanalyse.ch</a> (2025/2026: BE CHF 110'477) · <a href="https://www.lohncomputer.ch" target="_blank" rel="noopener noreferrer">lohncomputer.ch</a> (2025/2026) · <a href="https://dispensio.ch" target="_blank" rel="noopener noreferrer">dispensio.ch</a> · <a href="https://www.kununu.com" target="_blank" rel="noopener noreferrer">kununu.com</a> · <a href="https://www.praktischarzt.ch" target="_blank" rel="noopener noreferrer">praktischarzt.ch (sintesi Lohnbuch)</a> (2025/2026).
+</li>
+</ul>
+
+<hr>
+
+<h2 id="5-fonti-e-scadenze-chiave-per-l-a-a-2027-2028">5. Fonti e scadenze chiave per l'a.a. 2027/2028</h2>
+
+<blockquote>
+<p><strong>Data odierna di riferimento:</strong> 29 dicembre 2026 — diverse scadenze per l'autunno 2027 sono <strong>imminenti nei primi mesi del 2027</strong>.</p>
+</blockquote>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Area / Ateneo</th><th>Scadenza / Finestra chiave 2027</th><th>Modalità d'accesso / Note</th><th>URL di riferimento</th></tr></thead>
+<tbody>
+<tr><td><strong>ETH Zürich (MSc, con BSc estero)</strong></td><td><strong>1° – 30 nov. 2026</strong> <em>(scaduta per il 2027)</em></td><td>Per <em>MSc Pharmaceutical Sciences</em> (EN) e <em>ESOP</em>. (Per BSc svizzero: <strong>1° – 30 apr. 2027</strong>).</td><td><a href="https://ethz.ch/en/studies/master/application.html" target="_blank" rel="noopener noreferrer">ethz.ch</a></td></tr>
+<tr><td><strong>Trinity College Dublin (MPharm, cod. <code>TR072</code>)</strong></td><td><strong>20 gen. 2027</strong> <em>(early bird)</em> · <strong>1° feb. 2027</strong> <em>(17:00 GMT, chiusura normale)</em></td><td>Portale <strong>CAO</strong> (candidati UE/CH). Tardiva fino al 1° mag. 2027 (sconsigliata per corsi a posti limitati).</td><td><a href="https://www.cao.ie" target="_blank" rel="noopener noreferrer">cao.ie</a> · <a href="https://www.tcd.ie/courses/undergraduate/" target="_blank" rel="noopener noreferrer">tcd.ie</a></td></tr>
+<tr><td><strong>UNIGE / UNIL / UNINE (con obbligo visto)</strong></td><td><strong>28 feb. 2027</strong></td><td>Solo per nazionalità soggette a visto studio.</td><td><a href="https://www.unige.ch" target="_blank" rel="noopener noreferrer">unige.ch</a> · <a href="https://www.unil.ch" target="_blank" rel="noopener noreferrer">unil.ch</a> · <a href="https://www.unine.ch" target="_blank" rel="noopener noreferrer">unine.ch</a></td></tr>
+<tr><td><strong>Francia — Paris-Saclay &amp; Paris Cité (<em>Parcoursup</em>)</strong></td><td><strong>18 gen. – 11 mar. 2027</strong> <em>(scelta vœux)</em> · <strong>1° apr. 2027</strong> <em>(conferma dossier)</em></td><td><strong>PASS</strong> o <strong>LAS</strong> tramite <strong>Parcoursup</strong> (apertura catalogo 17 dic. 2026; risposte dal <strong>1° giu. 2027</strong>).</td><td><a href="https://www.parcoursup.gouv.fr" target="_blank" rel="noopener noreferrer">parcoursup.gouv.fr</a></td></tr>
+<tr><td><strong>ETH Zürich (Bachelor, DE)</strong></td><td><strong>31 mar. 2027</strong></td><td>Inclusi certificati linguistici tedeschi richiesti.</td><td><a href="https://ethz.ch/en/studies/bachelor/application.html" target="_blank" rel="noopener noreferrer">ethz.ch</a></td></tr>
+<tr><td><strong>Svizzera — UNIGE / UNIL / UNINE / UNIBAS / UNIBE</strong></td><td><strong>30 apr. 2027</strong></td><td>Candidati con maturità svizzera o titoli esteri senza obbligo di visto.</td><td><a href="https://www.unige.ch" target="_blank" rel="noopener noreferrer">unige.ch</a> · <a href="https://www.unibas.ch" target="_blank" rel="noopener noreferrer">unibas.ch</a> · <a href="https://www.unibe.ch" target="_blank" rel="noopener noreferrer">unibe.ch</a></td></tr>
+<tr><td><strong>Italia — Milano, Sapienza, Bologna, Padova, Pavia, Torino, Tor Vergata</strong></td><td><strong>Febbraio – settembre 2027</strong> <em>(bandi pubblicati in primavera 2027)</em></td><td>Numero programmato locale via <strong>TOLC-F</strong> (CISIA) per i corsi IT; <strong>CEnT-S</strong> (CISIA English Test, Sciences) + inglese B2 per <strong>Bologna–Rimini (<em>Pharmacy</em> EN)</strong>. Verificare i singoli bandi 2027/2028 su <code>cisiaonline.it</code> e sui portali d'ateneo.</td><td><a href="https://www.cisiaonline.it" target="_blank" rel="noopener noreferrer">cisiaonline.it</a> · <a href="https://corsi.unibo.it/singlecycle/Pharmacy-Rimini" target="_blank" rel="noopener noreferrer">unibo.it</a> · <a href="https://www.uniroma2.it" target="_blank" rel="noopener noreferrer">uniroma2.it</a></td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="fonti-istituzionali-svizzere-sull-abilitazione">Fonti istituzionali svizzere sull'abilitazione</h3>
+
+<ul>
+<li><strong>UFSP / MEBEKO (riconoscimento diplomi esteri e MedReg):</strong> <a href="https://www.bag.admin.ch/bag/it/home/berufe-im-gesundheitswesen/auslaendische-abschluesse-gesundheitsberufe.html" target="_blank" rel="noopener noreferrer">admin.ch</a>
+</li>
+<li><strong>Cantone Ticino — Autorizzazione all'esercizio di farmacista:</strong> <a href="https://www.ti.ch" target="_blank" rel="noopener noreferrer">ti.ch</a>
+</li>
+<li><strong>Orientamento.ch — Farmacista e Scienze farmaceutiche:</strong> <a href="https://www.orientamento.ch" target="_blank" rel="noopener noreferrer">orientamento.ch</a>
+</li>
+<li><strong>pharmaSuisse — Formazione &amp; <em>Assistenzjahr</em>:</strong> <a href="https://www.pharmasuisse.org" target="_blank" rel="noopener noreferrer">pharmasuisse.org</a>
+</li>
+<li><strong>GSASA — Farmacia ospedaliera FPH:</strong> <a href="https://www.gsasa.ch" target="_blank" rel="noopener noreferrer">gsasa.ch</a>
+</li>
+</ul>
+    </article>
+  </main>
+  <footer class="doc-footer">
+    <span>Convertito da <a href="../../paths/farmacia.md">paths/farmacia.md</a></span>
+    <span>Ultimo aggiornamento: 29 dicembre 2026</span>
+  </footer>
+</body>
+</html>

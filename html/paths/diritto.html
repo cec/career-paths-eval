@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Percorso Accademico: Diritto — Ricerca Universitaria 2027</title>
+  <style>
+:root {
+  --bg: #f6f8fb;
+  --surface: #ffffff;
+  --surface-alt: #f0f4f9;
+  --text: #1b2430;
+  --muted: #526071;
+  --border: #d8e0ea;
+  --accent: #1d4f91;
+  --accent-soft: #e8f0fb;
+  --code-bg: #eef2f7;
+  --quote-bg: #f2f6fc;
+  --shadow: 0 2px 10px rgba(20, 35, 60, 0.06);
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(29, 79, 145, 0.28);
+}
+
+a:hover {
+  border-bottom-color: var(--accent);
+  background: rgba(29, 79, 145, 0.05);
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 1px 4px rgba(15, 25, 45, 0.04);
+}
+
+.topbar-inner {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 0.65rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.6rem;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--text);
+  margin-right: 0.85rem;
+  border: none;
+  letter-spacing: -0.01em;
+}
+
+.brand:hover { background: none; color: var(--accent); }
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.nav-links a {
+  border: none;
+  padding: 0.32rem 0.7rem;
+  border-radius: 6px;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--muted);
+  transition: background 0.15s, color 0.15s;
+}
+
+.nav-links a:hover {
+  background: var(--surface-alt);
+  color: var(--text);
+}
+
+.nav-links a.active {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.container {
+  max-width: 1220px;
+  margin: 1.75rem auto 3.5rem;
+  padding: 0 1.25rem;
+}
+
+article.doc {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 2.25rem 2.5rem;
+  box-shadow: var(--shadow);
+}
+
+h1 {
+  font-size: 1.95rem;
+  line-height: 1.25;
+  margin: 0 0 1rem;
+  color: #0f2138;
+  letter-spacing: -0.02em;
+  border-bottom: 2px solid var(--accent-soft);
+  padding-bottom: 0.65rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+  line-height: 1.3;
+  margin: 2.25rem 0 0.85rem;
+  color: #14335c;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: 4.5rem;
+}
+
+h3 {
+  font-size: 1.12rem;
+  line-height: 1.35;
+  margin: 1.65rem 0 0.6rem;
+  color: #1b2f4a;
+  scroll-margin-top: 4.5rem;
+}
+
+h4 {
+  font-size: 1rem;
+  margin: 1.25rem 0 0.45rem;
+  color: var(--muted);
+  scroll-margin-top: 4.5rem;
+}
+
+p {
+  margin: 0.65rem 0;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 1.85rem 0;
+}
+
+ul, ol {
+  margin: 0.55rem 0 0.85rem;
+  padding-left: 1.5rem;
+}
+
+li {
+  margin: 0.3rem 0;
+}
+
+li > ul, li > ol {
+  margin: 0.25rem 0 0.35rem;
+}
+
+blockquote {
+  margin: 1rem 0 1.2rem;
+  padding: 0.85rem 1.15rem;
+  background: var(--quote-bg);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 8px 8px 0;
+  color: #243447;
+  font-size: 0.95rem;
+}
+
+blockquote p {
+  margin: 0.3rem 0;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.87em;
+  background: var(--code-bg);
+  color: #1a3250;
+  padding: 0.12em 0.38em;
+  border-radius: 4px;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1rem 0 1.4rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  background: var(--surface);
+}
+
+thead th {
+  background: var(--surface-alt);
+  color: #132d50;
+  font-weight: 600;
+  text-align: left;
+  padding: 0.7rem 0.85rem;
+  border-bottom: 2px solid var(--border);
+  vertical-align: bottom;
+}
+
+tbody td {
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid #e6ecf3;
+  vertical-align: top;
+}
+
+tbody tr:nth-child(even) {
+  background: #fafbfd;
+}
+
+tbody tr:hover {
+  background: #f1f5fb;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+details.toc {
+  margin: 1.1rem 0 1.75rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.65rem 1rem;
+}
+
+details.toc summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: #14335c;
+  user-select: none;
+}
+
+details.toc ul {
+  margin: 0.6rem 0 0.2rem;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+}
+
+details.toc li {
+  margin: 0.2rem 0;
+}
+
+details.toc li.toc-h3 {
+  margin-left: 1.1rem;
+  font-size: 0.86rem;
+}
+
+details.toc a {
+  border: none;
+  color: var(--muted);
+}
+
+details.toc a:hover {
+  color: var(--accent);
+  background: none;
+  text-decoration: underline;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.25rem 1.35rem;
+  box-shadow: var(--shadow);
+  transition: transform 0.12s, border-color 0.15s;
+  color: var(--text);
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  background: var(--surface);
+}
+
+.card h3 {
+  margin: 0 0 0.45rem;
+  color: var(--accent);
+  font-size: 1.12rem;
+}
+
+.card p {
+  margin: 0 0 0.85rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+  flex: 1;
+}
+
+.card .badge {
+  align-self: flex-start;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+}
+
+.meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.75rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  margin: 1.25rem 0;
+  font-size: 0.9rem;
+}
+
+.meta-item strong {
+  display: block;
+  color: #14335c;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.15rem;
+}
+
+footer.doc-footer {
+  max-width: 1220px;
+  margin: 1.5rem auto 2.5rem;
+  padding: 0 1.25rem;
+  font-size: 0.83rem;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  article.doc { padding: 1.35rem 1.15rem; }
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.22rem; }
+  table { font-size: 0.82rem; }
+  thead th, tbody td { padding: 0.5rem 0.6rem; }
+}
+
+@media print {
+  body { background: #ffffff; font-size: 10pt; }
+  .topbar, details.toc { display: none !important; }
+  .container { max-width: none; margin: 0; padding: 0; }
+  article.doc { border: none; box-shadow: none; padding: 0; }
+  .table-wrap { overflow: visible; border: none; }
+  table { font-size: 8.5pt; }
+  a { color: #000000; border: none; }
+  h2, h3 { page-break-after: avoid; }
+  tr { page-break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+  <nav class="topbar"><div class="topbar-inner"><a class="brand" href="../index.html">Ricerca Universitaria 2027</a><div class="nav-links"><a href="../index.html" class="">Indice</a><a href="../shortlist.html">Shortlist</a><a href="../ritorno-economico.html">Ritorno economico</a><a href="psicologia-neuropsicologia.html">Psicologia</a><a href="diritto.html" class="active">Diritto</a><a href="medicina-neuropsicologia.html">Medicina</a><a href="insegnante-scuola-elementare-ticino.html">DFA Locarno</a><a href="farmacia.html">Farmacia</a><a href="../rankings.html">Ranking</a></div></div></nav>
+  <main class="container">
+    <article class="doc">
+      <h1 id="percorso-accademico-diritto">Percorso Accademico: Diritto</h1>
+
+<details class="toc">
+<summary>Indice della pagina</summary>
+<ul>
+<li><a href="#1-panoramica-del-percorso-e-note-di-ambito">1. Panoramica del percorso e note di ambito</a></li>
+<li class="toc-h3"><a href="#nota-critica-territorialita-del-diritto">Nota critica: territorialità del diritto</a></li>
+<li class="toc-h3"><a href="#laurea-estera-italia-ue-e-riconoscimento-in-svizzera-llca">Laurea estera (Italia / UE) e riconoscimento in Svizzera (LLCA)</a></li>
+<li class="toc-h3"><a href="#lingue-di-insegnamento-nota-strategica">Lingue di insegnamento (nota strategica)</a></li>
+<li class="toc-h3"><a href="#verifica-esplicita-su-usi-universita-della-svizzera-italiana-lugano">Verifica esplicita su USI (Università della Svizzera italiana, Lugano)</a></li>
+<li><a href="#2-tabella-comparativa-universita">2. Tabella comparativa università</a></li>
+<li class="toc-h3"><a href="#a-svizzera-diritto-svizzero-fr-bilingue-moduli-en-via-diretta-per-ti-e-be">A. Svizzera — Diritto svizzero (FR / bilingue / moduli EN) — Via diretta per TI e BE</a></li>
+<li class="toc-h3"><a href="#b-italia-diritto-italiano-o-global-law-it-en">B. Italia — Diritto italiano o Global Law (IT / EN)</a></li>
+<li class="toc-h3"><a href="#c-altra-unione-europea-diritto-europeo-internazionale-comparato-en-fr">C. Altra Unione Europea — Diritto europeo / internazionale / comparato (EN / FR)</a></li>
+<li><a href="#3-riepilogo-dei-ranking-utilizzati">3. Riepilogo dei ranking utilizzati</a></li>
+<li class="toc-h3"><a href="#avvertenze-metodologiche-e-divergenze-tra-ranking">Avvertenze metodologiche e divergenze tra ranking</a></li>
+<li><a href="#4-proiezione-salariale-fase-di-praticantato-e-primi-3-anni-successivi">4. Proiezione salariale (fase di praticantato e primi 3 anni successivi)</a></li>
+<li class="toc-h3"><a href="#scenario-a-percorso-avvocatura-fase-di-praticantato-anni-13-post-brevetto">Scenario A — Percorso avvocatura (Fase di praticantato + Anni 1–3 post-brevetto)</a></li>
+<li class="toc-h3"><a href="#scenario-b-giurista-senza-brevetto-alternativa-senza-praticantato-obbligatorio-anni-13">Scenario B — Giurista senza brevetto (alternativa senza praticantato obbligatorio, Anni 1–3)</a></li>
+<li class="toc-h3"><a href="#osservazioni-comparative-ticino-vs-berna">Osservazioni comparative Ticino vs Berna</a></li>
+<li><a href="#5-scadenze-critiche-e-fonti-chiave-per-l-a-a-2027-2028">5. Scadenze critiche e fonti chiave per l&#x27;a.a. 2027/2028</a></li>
+<li class="toc-h3"><a href="#dati-n-d-non-verificato-residui">Dati N/D / Non verificato residui</a></li>
+</ul>
+</details>
+
+<blockquote>
+<p><strong>Data di verifica:</strong> 29 dicembre 2026<br><strong>Anno accademico di riferimento (inizio studi):</strong> 2027/2028<br><strong>Lingue di preferenza (ordine di padronanza):</strong> 1ª Italiano · 2ª Inglese · 3ª Francese<br><strong>Mercati lavorativi di riferimento per le proiezioni salariali:</strong> Canton Ticino e Canton Berna (Svizzera)<br><strong>Tasse/budget:</strong> Da valutare in una fase successiva (alcuni importi indicativi verificati sono riportati solo come nota informativa)</p>
+</blockquote>
+
+<hr>
+
+<h2 id="1-panoramica-del-percorso-e-note-di-ambito">1. Panoramica del percorso e note di ambito</h2>
+
+<h3 id="nota-critica-territorialita-del-diritto">Nota critica: territorialità del diritto</h3>
+
+<p>A differenza delle discipline STEM o economico-aziendali, <strong>il diritto è fortemente nazionale e legato a una specifica giurisdizione</strong>:</p>
+
+<ul>
+<li><strong>Via diretta per esercitare in Svizzera (Ticino o Berna):</strong> conseguire un <strong>Bachelor of Law (BLaw, 3 anni / 180 ECTS)</strong> seguito da un <strong>Master of Law (MLaw, 1,5–2 anni / 90–120 ECTS)</strong> in <strong>diritto svizzero</strong> presso un'università svizzera. Il solo <em>BLaw</em> non consente di accedere al praticantato né all'esame d'avvocatura: serve necessariamente il <strong>MLaw</strong> (o titoli equivalenti riconosciuti).
+</li>
+<li><strong>Accesso al brevetto d'avvocato:</strong>
+
+<ul>
+<li><strong>Canton Ticino (LAvv / RAvv / LLCA):</strong> <strong>24 mesi (2 anni)</strong> di praticantato legale a tempo pieno post-MLaw, di cui almeno <strong>1 anno obbligatorio in uno studio legale in Ticino</strong> sotto un <em>maître de stage</em> abilitato e la restante parte presso un'autorità giudiziaria (Preture, Ministero pubblico, Tribunale d'appello), un'amministrazione pubblica (contenzioso) o un altro studio in Svizzera. L'iscrizione nell'elenco dei praticanti ha durata massima di 2 anni (prorogabile eccezionalmente fino a 4). Esame di capacità (scritto + orale nella stessa sessione; 2 sessioni/anno). Fonti: <a href="https://www.ti.ch" target="_blank" rel="noopener noreferrer">ti.ch</a>, <a href="https://www.oati.ch" target="_blank" rel="noopener noreferrer">oati.ch</a>, <a href="https://www.lexfind.ch" target="_blank" rel="noopener noreferrer">lexfind.ch</a>.
+</li>
+<li><strong>Canton Berna (KAG / APV / BGFA):</strong> <strong>18 mesi</strong> di <em>Rechtspraktikum</em> post-MLaw (in linea di principio nel Canton Berna), di cui almeno <strong>9 mesi in uno studio legale</strong> (<em>Anwaltsbüro</em>) e almeno <strong>3 mesi presso un'autorità giudiziaria, Ministero pubblico, servizio giuridico cantonale/direzione, Cancelleria di Stato o Prefettura</strong> (<em>Regierungsstatthalteramt</em>). Eventuali periodi fuori cantone (max. 6 mesi) richiedono autorizzazione preventiva della Commissione d'esame. Richiesti inoltre corsi universitari specifici (medicina legale, psichiatria forense, criminologia, diritto forense) e un corso di contabilità prima della <em>Anwaltsprüfung</em>. Fonti: <a href="https://www.anp-bern.ch" target="_blank" rel="noopener noreferrer">anp-bern.ch</a>, <a href="https://www.bav-aab.ch" target="_blank" rel="noopener noreferrer">bav-aab.ch</a>, <a href="https://www.unibe.ch" target="_blank" rel="noopener noreferrer">unibe.ch</a>, <a href="https://www.lexfind.ch" target="_blank" rel="noopener noreferrer">lexfind.ch</a>.
+</li>
+</ul></li>
+</ul>
+
+<h3 id="laurea-estera-italia-ue-e-riconoscimento-in-svizzera-llca">Laurea estera (Italia / UE) e riconoscimento in Svizzera (LLCA)</h3>
+
+<p>Una laurea in giurisprudenza italiana o europea <strong>non abilita direttamente</strong> all'avvocatura in Svizzera:</p>
+
+<ol>
+<li><strong>Riconoscimento accademico vs abilitazione professionale:</strong> il riconoscimento accademico (es. via <code>swissuniversities</code> / SEFRI) è distinto dall'iscrizione al registro degli avvocati. Per esercitare come avvocato in Svizzera sulla base della <strong>Legge federale sulla libera circolazione degli avvocati (LLCA / BGFA)</strong> occorre essere già <strong>abilitati come avvocati in uno Stato UE/AELS</strong>. Fonti: <a href="https://www.admin.ch" target="_blank" rel="noopener noreferrer">admin.ch</a>, <a href="https://www.justiz-gr.ch" target="_blank" rel="noopener noreferrer">justiz-gr.ch</a>, <a href="https://www.sav-fsa.ch" target="_blank" rel="noopener noreferrer">sav-fsa.ch</a>.
+</li>
+<li><strong>Tre vie previste dalla LLCA per avvocati UE/AELS:</strong>
+
+<ul>
+<li><strong>Prestazione temporanea (artt. 21–26 LLCA):</strong> fino a 90 giorni/anno civile col titolo d'origine (previa notifica).
+</li>
+<li><strong>Stabilimento con titolo d'origine (artt. 27–29 LLCA):</strong> iscrizione in un apposito <strong>albo pubblico cantonale</strong> degli avvocati UE/AELS con uso del titolo straniero (es. <em>Avvocato</em>).
+</li>
+<li><strong>Integrazione a pieno titolo nel registro ordinario (artt. 30–33 LLCA):</strong> superamento di una <strong>prova attitudinale (<em>Eignungsprüfung</em>, art. 31 LLCA)</strong> sulle materie svizzere sostanzialmente diverse da quelle già coperte dal percorso estero (diritto civile, penale, amministrativo federale/cantonale, procedura e deontologia) <em>oppure</em> dimostrazione di almeno <strong>3 anni di attività effettiva e regolare sul diritto svizzero</strong> con colloquio di verifica (<strong>art. 32 LLCA</strong>). In Ticino l'autorità competente è la Commissione per l'avvocatura presso il Tribunale d'appello, con obbligo di padronanza dell'italiano, indipendenza economica, domicilio professionale e assicurazione RC (min. CHF 1 milione). Fonti: <a href="https://www.ti.ch" target="_blank" rel="noopener noreferrer">ti.ch</a>, <a href="https://www.openlegalcommentary.ch" target="_blank" rel="noopener noreferrer">openlegalcommentary.ch</a>, <a href="https://www.justiz-gr.ch" target="_blank" rel="noopener noreferrer">justiz-gr.ch</a>.
+</li>
+</ul></li>
+<li><strong>Alternativa senza brevetto svizzero:</strong> un titolo italiano/UE (in particolare <em>Global Law</em>, diritto europeo o internazionale) resta spendibile per <strong>compliance, banche, multinazionali, consulenza regolatoria, organizzazioni internazionali o studi legali cross-border</strong>, ma <strong>non</strong> sostituisce il MLaw svizzero per magistratura, notariato e rappresentanza giudiziaria ordinaria in TI/BE.
+</li>
+</ol>
+
+<h3 id="lingue-di-insegnamento-nota-strategica">Lingue di insegnamento (nota strategica)</h3>
+
+<ul>
+<li><strong>Italiano (1ª preferenza):</strong> nessuna università svizzera offre un <em>Bachelor of Law</em> completo in italiano per il diritto svizzero (<strong>l'USI di Lugano non ha una facoltà autonoma di Giurisprudenza</strong>, vedi sotto). Il diritto in italiano è offerto in <strong>Italia</strong>, ma forma primariamente sul <strong>diritto italiano</strong>.
+</li>
+<li><strong>Francese (3ª preferenza):</strong> è la via <strong>più diretta e accessibile senza tedesco</strong> per studiare <strong>diritto svizzero</strong> (UNIGE, UNIL, UNIFR, UNINE).
+</li>
+<li><strong>Inglese (2ª preferenza):</strong> ottimo per <strong>Bachelor internazionali/europei</strong> (Bocconi <em>Global Law</em>, LUISS <em>Global Law</em>, Maastricht <em>European Law School</em>, percorsi a Sciences Po) e per <strong>Master/LL.M. specialistici</strong>, ma non esiste un BLaw di diritto svizzero interamente in inglese.
+</li>
+<li><strong>Tedesco:</strong> lingua principale degli atenei svizzeri più forti nel diritto interno/economico (<strong>UZH, UNIBE, HSG</strong>), oltre che requisito pratico importante per il mercato lavorativo del <strong>Canton Berna</strong>.
+</li>
+</ul>
+
+<h3 id="verifica-esplicita-su-usi-universita-della-svizzera-italiana-lugano">Verifica esplicita su USI (Università della Svizzera italiana, Lugano)</h3>
+
+<ul>
+<li><strong>L'USI non offre un corso di laurea autonomo (BLaw o MLaw) in Diritto svizzero</strong> finalizzato al brevetto d'avvocato.
+</li>
+<li>Dispone però dell'<strong>IDUSI (Istituto di Diritto)</strong>, unità interfacoltale che coordina gli insegnamenti giuridici svizzeri (diritto pubblico, privato, delle obbligazioni, commerciale) nei corsi delle Facoltà di <strong>Scienze economiche</strong> e di <strong>Comunicazione</strong>, oltre a corsi di formazione continua come il <strong>MAS in Business Law</strong> (in collaborazione con SUPSI / OATi). Per gli studi di diritto svizzero veri e propri, gli studenti ticinesi si spostano tradizionalmente a <strong>UNIFR, UNIGE, UNIL, UNINE</strong> (area francofona) o <strong>UZH, UNIBE, HSG</strong> (area germanofona). Fonte: <a href="https://www.usi.ch" target="_blank" rel="noopener noreferrer">usi.ch</a>.
+</li>
+</ul>
+
+<hr>
+
+<h2 id="2-tabella-comparativa-universita">2. Tabella comparativa università</h2>
+
+<blockquote>
+<p><strong>Nota di lettura:</strong> le tabelle sono suddivise in tre gruppi omogenei per non confondere percorsi abilitanti in <strong>diritto svizzero</strong> con lauree in <strong>diritto italiano / europeo / internazionale</strong> e con le <strong>eccellenze svizzero-tedesche</strong> (riportate come contesto). Le posizioni indicate riflettono le edizioni più recenti verificate al 29 dicembre 2026: <strong>QS Subject 2026 (<em>Law &amp; Legal Studies</em>)</strong>, <strong>THE Subject 2026 (<em>Law</em>)</strong>, <strong>Shanghai GRAS 2025/2026 (<em>Law</em>, dove disponibile)</strong> e <strong>QS World University Rankings 2027</strong> / <strong>THE World University Rankings</strong> (generale). Dove il dato esatto non è stato confermato nella ricerca, è indicato <code>N/D</code>.</p>
+</blockquote>
+
+<h3 id="a-svizzera-diritto-svizzero-fr-bilingue-moduli-en-via-diretta-per-ti-e-be">A. Svizzera — Diritto svizzero (FR / bilingue / moduli EN) — Via diretta per TI e BE</h3>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Università</th><th>Paese/Città</th><th>Programma</th><th>Ranking materia</th><th>Ranking generale</th><th>Fonte e anno</th><th>Lingua</th><th>Note chiave</th></tr></thead>
+<tbody>
+<tr><td><strong>Université de Genève (UNIGE)</strong></td><td>Svizzera / Ginevra</td><td>BLaw (180 ECTS) + MLaw (90 ECTS) in diritto svizzero; Master bilingue (FR/DE) con Basilea e corsi EN in <em>Transnational Law</em></td><td>QS Law: <strong>=81</strong></td><td>QS: <strong>168</strong> · THE: <strong>=163</strong></td><td>QS Subject 2026; QS WUR 2027; THE WUR (dati verificati 2026)</td><td>Francese (moduli/Master con DE e EN)</td><td>Miglior università romanda nei ranking QS Law. Hub mondiale di diritto internazionale e diplomazia. Scadenza autunno 2027: <strong>30 apr. 2027</strong> (titoli CH / no visto) o <strong>28 feb. 2027</strong> (obbligo visto). Tasse: ca. CHF 500/sem.</td></tr>
+<tr><td><strong>Université de Lausanne (UNIL)</strong></td><td>Svizzera / Losanna</td><td>BLaw (180 ECTS) + MLaw (90 ECTS) in diritto svizzero</td><td>QS Law: <strong>151–200</strong></td><td>QS: <strong>=233</strong> · THE: <strong>=129</strong></td><td>QS Subject 2026; QS WUR 2027; THE WUR (dati verificati 2026)</td><td>Francese</td><td>Facoltà solida e prestigiosa in Svizzera romanda; vicina al Tribunale federale di Losanna. Tasse indicative: CHF 500–580/sem. (più CHF 200 tassa amministrativa titoli esteri).</td></tr>
+<tr><td><strong>Université de Fribourg (UNIFR)</strong></td><td>Svizzera / Friburgo</td><td>BLaw + MLaw in diritto svizzero (possibile menzione <strong>bilingue FR/DE</strong> o <em>bilingue plus</em>; attestazione <em>Legal English &amp; Common Law</em>)</td><td>QS Law: <strong>N/D</strong> (fuori fasce top pubblicate)</td><td>QS: <strong>=670</strong> · THE: <strong>401–450</strong></td><td>QS WUR 2027; THE WUR; QS Subject 2026 (n/d fascia)</td><td>Francese (o bilingue FR/DE; corsi opz. EN)</td><td>Storicamente tra le mete preferite dai <strong>ticinesi</strong> per il diritto svizzero: ottimo ponte linguistico FR/DE (utile per il mercato bernese) e accordi BeNeFri. Scadenza autunno 2027: <strong>30 apr. 2027</strong>. Tasse base: CHF 720/sem. (CH) / CHF 870/sem. (esteri).</td></tr>
+<tr><td><strong>Université de Neuchâtel (UNINE)</strong></td><td>Svizzera / Neuchâtel</td><td>BLaw + MLaw in diritto svizzero; MLaw bilingue FR/DE con Univ. Lucerna</td><td>QS Law: <strong>N/D</strong></td><td>QS: <strong>N/D</strong> · THE: <strong>601–650</strong></td><td>THE WUR; QS WUR 2027 (n/d fascia)</td><td>Francese (Master bilingue FR/DE)</td><td>Facoltà compatta con buona cura didattica e nicchie forti (diritto della salute, dello sport, dell'innovazione). Scadenza autunno 2027: <strong>30 apr. 2027</strong>. Tasse base: CHF 500/sem. (CH) / CHF 775/sem. (esteri) + ca. CHF 100 tasse accessorie.</td></tr>
+</tbody>
+</table>
+</div>
+
+<blockquote>
+<p><strong>Contesto — Eccellenze svizzero-tedesche (Bachelor in tedesco):</strong> Non prioritarie rispetto al vincolo linguistico IT/EN/FR per il Bachelor, ma fondamentali come riferimento qualitativo per il <strong>diritto svizzero</strong> e per eventuali <strong>Master/LL.M. in inglese</strong> dopo un BLaw romando o estero:</p>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Università</th><th>Paese/Città</th><th>Programma</th><th>Ranking materia</th><th>Ranking generale</th><th>Fonte e anno</th><th>Lingua</th><th>Note chiave</th></tr></thead>
+<tbody>
+<tr><td><strong>Universität Zürich (UZH)</strong></td><td>Svizzera / Zurigo</td><td>BLaw / MLaw in <em>Rechtswissenschaft</em>; <strong>Master in International &amp; Comparative Law</strong> e <strong>LL.M.</strong> in inglese</td><td>QS Law: <strong>95</strong></td><td>QS: <strong>=98</strong></td><td>QS Subject 2026; QS WUR 2027</td><td><strong>Tedesco</strong> (Bachelor); <strong>Inglese</strong> (Master int./comp. &amp; LL.M.)</td><td>Più grande facoltà di diritto della Svizzera. Eccellente opzione post-BLaw per Master/LL.M. in inglese o se si acquisisce il tedesco.</td></tr>
+<tr><td><strong>Universität Bern (UNIBE)</strong></td><td>Svizzera / Berna</td><td>BLaw / MLaw in <em>Rechtswissenschaft</em>; LL.M. specialistici (es. diritto economico/fiscale)</td><td>QS Law: <strong>301–350</strong></td><td>QS: <strong>=191</strong> · THE: <strong>=121</strong></td><td>QS Subject 2026; QS WUR 2027; THE WUR</td><td><strong>Tedesco</strong> (alcuni LL.M. con EN)</td><td>Posizionamento diretto sul <strong>mercato bernese</strong>, rete diretta con tribunali, BAV e amministrazione federale.</td></tr>
+<tr><td><strong>Universität St. Gallen (HSG)</strong></td><td>Svizzera / San Gallo</td><td>Bachelor in <em>Rechtswissenschaften</em> (con opzioni EN nell'<em>Assessment</em>); MLaw / MLE</td><td>QS Law: <strong>251–300</strong></td><td>QS: <strong>N/D</strong> (ateneo specialistico)</td><td>QS Subject 2026</td><td><strong>Tedesco</strong> (major BLaw; tracce EN anno base)</td><td>Profilo leader in Svizzera per <strong>diritto economico</strong> e connessioni con studi d'affari, banche e consulenza.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p><em>(Nota di contesto: nel QS Law 2026 figura anche l'<strong>ETH Zürich</strong> all'89° posto e il <strong>Graduate Institute IHEID di Ginevra</strong> nella fascia 101–150, ma nessuno dei due offre il classico BLaw abilitante al brevetto d'avvocato svizzero.)</em></p>
+</blockquote>
+
+<h3 id="b-italia-diritto-italiano-o-global-law-it-en">B. Italia — Diritto italiano o Global Law (IT / EN)</h3>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Università</th><th>Paese/Città</th><th>Programma</th><th>Ranking materia</th><th>Ranking generale</th><th>Fonte e anno</th><th>Lingua</th><th>Note chiave</th></tr></thead>
+<tbody>
+<tr><td><strong>Università di Bologna (UniBo)</strong></td><td>Italia / Bologna</td><td>Giurisprudenza (ciclo unico 5 anni)</td><td>QS Law: <strong>=41</strong> · THE Law: <strong>32</strong> · GRAS Law: <strong>51–75</strong></td><td>QS: <strong>123</strong></td><td>QS Subject 2026; THE Subject 2026; GRAS; QS WUR 2027</td><td>Italiano</td><td><strong>1ª università italiana</strong> nei principali ranking globali di diritto (QS, THE, Shanghai). Accesso libero (verifica conoscenze non sbarratoria). Non abilita direttamente in Svizzera.</td></tr>
+<tr><td><strong>Università Bocconi</strong></td><td>Italia / Milano</td><td><strong>Global Law</strong> (BSc 3 anni, EN) + MSc in <em>Global Law</em> (EN); <strong>Giurisprudenza</strong> (ciclo unico 5 anni, IT)</td><td>QS Law: <strong>=54</strong> · GRAS Law: <strong>151–200</strong></td><td>QS: <strong>N/D</strong> (ateneo specialistico)</td><td>QS Subject 2026; GRAS</td><td><strong>Inglese</strong> (<em>Global Law</em>) / <strong>Italiano</strong> (<em>Giurisprudenza</em>)</td><td>Ottima reputazione presso datori di lavoro internazionali, taglio diritto-economia-business. <strong>Scadenze 2027:</strong> <em>Winter</em> <strong>26 gen. 2027</strong> (test entro 21 gen.), <em>Spring</em> <strong>27 apr. 2027</strong> (principalmente sistema italiano).</td></tr>
+<tr><td><strong>Sapienza Università di Roma</strong></td><td>Italia / Roma</td><td>Giurisprudenza (ciclo unico 5 anni)</td><td>QS Law: <strong>51–100</strong></td><td>QS: <strong>=111</strong></td><td>QS Subject 2026; QS WUR 2027</td><td>Italiano</td><td>Grandissima tradizione giuridica pubblica e ottimo ranking generale. Accesso libero con test di verifica non sbarratorio (possibili OFA).</td></tr>
+<tr><td><strong>LUISS Guido Carli</strong></td><td>Italia / Roma</td><td><strong>Global Law</strong> (EN) e <strong>Giurisprudenza</strong> (ciclo unico 5 anni, IT)</td><td>QS Law: <strong>51–100</strong> (Top 100 globale)</td><td>QS: <strong>N/D</strong> (ateneo specialistico)</td><td>QS Subject 2026 (dato ufficiale LUISS)</td><td><strong>Inglese</strong> (<em>Global Law</em>) / <strong>Italiano</strong> (<em>Giurisprudenza</em>)</td><td>Forte orientamento istituzionale/aziendale e reti internazionali. <strong>Scadenze 2027:</strong> I sessione <strong>10 feb. 2027</strong> (test 22–26 feb.), certificazioni SAT/ACT/IB/LSAT fino al <strong>24 mar. 2027</strong>, II sessione <strong>10 mag. 2027</strong> (se posti residui).</td></tr>
+<tr><td><strong>Università degli Studi di Milano (Statale)</strong></td><td>Italia / Milano</td><td>Giurisprudenza (ciclo unico 5 anni)</td><td>QS Law: <strong>101–150</strong></td><td>QS: <strong>270</strong></td><td>QS Subject 2026; QS WUR 2027</td><td>Italiano</td><td>Ottima facoltà pubblica molto vicina al Ticino. Accesso libero con <strong>TOLC-SU</strong> obbligatorio (non sbarratorio, eventuali OFA).</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="c-altra-unione-europea-diritto-europeo-internazionale-comparato-en-fr">C. Altra Unione Europea — Diritto europeo / internazionale / comparato (EN / FR)</h3>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Università</th><th>Paese/Città</th><th>Programma</th><th>Ranking materia</th><th>Ranking generale</th><th>Fonte e anno</th><th>Lingua</th><th>Note chiave</th></tr></thead>
+<tbody>
+<tr><td><strong>Université Paris 1 Panthéon-Sorbonne</strong></td><td>Francia / Parigi</td><td><em>Licence en Droit</em> (e doppie lauree franco-inglesi / comparate)</td><td>QS Law: <strong>19</strong></td><td>QS: <strong>=246</strong></td><td>QS Subject 2026; QS WUR 2027</td><td>Francese (alcuni doppi percorsi FR/EN)</td><td><strong>1ª università non anglofona al mondo</strong> in QS Law 2026. Eccellenza assoluta in diritto continentale (<em>civil law</em>). Scadenze via <em>Parcoursup</em> / portali internazionali (tipicamente gen.–mar.).</td></tr>
+<tr><td><strong>Leiden University</strong></td><td>Paesi Bassi / Leiden</td><td>LL.B. <em>Rechtsgeleerdheid</em> (<strong>solo olandese</strong>); <strong>LL.M.</strong> in inglese (diritto int./EU)</td><td>QS Law: <strong>23</strong> · THE Law: <strong>18</strong> · GRAS Law: <strong>~22</strong> <em>(edizione precedente verificata; dato GRAS 2026 puntuale N/D)</em></td><td>QS: <strong>=119</strong></td><td>QS Subject 2026; THE Subject 2026; GRAS; QS WUR 2027</td><td><strong>Olandese</strong> (Bachelor) / <strong>Inglese</strong> (LL.M.)</td><td>Riferimento mondiale per il diritto internazionale pubblico (vicina a L'Aia), ma <strong>non idonea per il Bachelor</strong> senza olandese; ottima invece per un <strong>Master/LL.M. in inglese</strong>.</td></tr>
+<tr><td><strong>KU Leuven</strong></td><td>Belgio / Lovanio e Bruxelles</td><td>Bachelor of Laws (<strong>olandese</strong> a Lovanio; <strong>trilingue NL/FR/EN</strong> a Bruxelles con UCLouvain Saint-Louis); <strong>LL.M.</strong> in inglese</td><td>QS Law: <strong>46</strong> · THE Law: <strong>14</strong> · GRAS Law: <strong>51–75</strong></td><td>QS: <strong>59</strong></td><td>QS Subject 2026; THE Subject 2026; GRAS; QS WUR 2027</td><td><strong>Olandese</strong> / <strong>Trilingue NL-FR-EN</strong> (Bachelor); <strong>Inglese</strong> (LL.M.)</td><td><strong>1ª università dell'Europa continentale</strong> nel THE Law 2026. Barriera linguistica dell'olandese al Bachelor; eccellente per LL.M. in diritto europeo/internazionale.</td></tr>
+<tr><td><strong>Sciences Po Paris</strong></td><td>Francia / Parigi</td><td><em>Bachelor of Arts</em> (scienze sociali/politiche con forte base giuridica, poi <em>Law School</em> Master)</td><td>QS Law: <strong>59</strong></td><td>QS: <strong>=354</strong></td><td>QS Subject 2026; QS WUR 2027</td><td><strong>Inglese o Francese</strong> (C1 richiesto)</td><td>Non rilascia un LL.B. classico ma prepara alla <em>Sciences Po Law School</em> / carriere internazionali. <strong>Scadenze 2027 (internazionali):</strong> Round 2 <strong>13 gen. 2027</strong> (ultima per borsa Émile Boutmy), Round 3 finale <strong>1 mar. 2027</strong>.</td></tr>
+<tr><td><strong>Maastricht University</strong></td><td>Paesi Bassi / Maastricht</td><td><strong>European Law School</strong> (LL.B., 3 anni)</td><td>QS Law: <strong>=67</strong> · THE Law: <strong>=24</strong></td><td>QS: <strong>254</strong></td><td>QS Subject 2026; THE Subject 2026; QS WUR 2027</td><td><strong>Inglese</strong></td><td>Rara e ottima opzione <strong>Bachelor in diritto interamente in inglese</strong> nell'UE, basata sul metodo <em>Problem-Based Learning</em> (PBL). <em>Numerus fixus</em>: <strong>scadenza inderogabile 15 gen. 2027</strong> (23:59 CET, via Studielink).</td></tr>
+</tbody>
+</table>
+</div>
+
+<hr>
+
+<h2 id="3-riepilogo-dei-ranking-utilizzati">3. Riepilogo dei ranking utilizzati</h2>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Ranking</th><th>Edizione / Anno</th><th>Categoria esatta valutata</th><th>Nota metodologica (pesi e criteri)</th><th>URL fonte ufficiale</th></tr></thead>
+<tbody>
+<tr><td><strong>QS World University Rankings by Subject</strong></td><td><strong>2026</strong></td><td><em>Law &amp; Legal Studies</em></td><td>4 indicatori: <strong>Academic Reputation (50%)</strong>, <strong>Employer Reputation (30%)</strong>, <strong>H-index (15%)</strong>, <strong>Citations per Paper (5%, Scopus)</strong>. Forte peso alla reputazione internazionale tra accademici e studi legali globali.</td><td><a href="https://www.topuniversities.com/university-subject-rankings/law-legal-studies" target="_blank" rel="noopener noreferrer">topuniversities.com</a></td></tr>
+<tr><td><strong>Times Higher Education (THE) World University Rankings by Subject</strong></td><td><strong>2026</strong></td><td><em>Law</em></td><td>18 indicatori su 5 pilastri: <em>Teaching</em>, <em>Research Environment</em>, <em>Research Quality</em>, <em>International Outlook</em>, <em>Industry</em>. Ricalibrati per il diritto: il peso delle sole citazioni è ridotto (<strong>12,4%</strong>) rispetto alle discipline STEM per riflettere l'importanza di monografie e dottrina. Soglie minime: ≥100 pubblicazioni in 5 anni e ≥1% (o ≥20 FTE) di docenti nel settore.</td><td><a href="https://www.timeshighereducation.com/world-university-rankings/2026/subject-ranking/law" target="_blank" rel="noopener noreferrer">timeshighereducation.com</a></td></tr>
+<tr><td><strong>ShanghaiRanking Global Ranking of Academic Subjects (GRAS)</strong></td><td><strong>2025 / 2026</strong> <em>(ed. 2026 pubblicata il 15 set. 2026, dati 2021–2025; ed. 2025 dati 2020–2024)</em></td><td><em>Law</em> (area <em>Social Sciences</em>)</td><td>9 indicatori oggettivi in 5 categorie: <em>World-Class Faculty</em> (premi, HCR, editor-in-chief, leadership), <em>World-Class Research Output</em> (riviste top AES e premi), <em>High-Quality Research</em> (Q1 JCR), <em>Research Impact</em> (CNCI Web of Science/InCites), <em>International Collaboration</em> (IC).</td><td><a href="https://www.shanghairanking.com/rankings/gras/2026" target="_blank" rel="noopener noreferrer">shanghairanking.com</a></td></tr>
+<tr><td><strong>QS World University Rankings (generale)</strong></td><td><strong>2027</strong> <em>(pubblicato giu. 2026)</em></td><td>Classifica istituzionale complessiva</td><td>Contesto generale d'ateneo (reputazione accademica e datori di lavoro, citazioni, internazionalità, sostenibilità). Non misura la qualità specifica della facoltà di diritto.</td><td><a href="https://www.topuniversities.com/world-university-rankings" target="_blank" rel="noopener noreferrer">topuniversities.com</a> · <a href="https://www.universityrankings.ch" target="_blank" rel="noopener noreferrer">universityrankings.ch</a></td></tr>
+<tr><td><strong>THE World University Rankings (generale)</strong></td><td><strong>Edizione più recente 2026</strong></td><td>Classifica istituzionale complessiva</td><td>Contesto generale d'ateneo svizzero/europeo.</td><td><a href="https://www.timeshighereducation.com" target="_blank" rel="noopener noreferrer">timeshighereducation.com</a> · <a href="https://www.universityrankings.ch" target="_blank" rel="noopener noreferrer">universityrankings.ch</a></td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="avvertenze-metodologiche-e-divergenze-tra-ranking">Avvertenze metodologiche e divergenze tra ranking</h3>
+
+<ul>
+<li><strong>Bias linguistico e di tradizione giuridica:</strong> i ranking bibliometrici (soprattutto Shanghai GRAS, che premia riviste anglofone di <em>common law</em> e grandi <em>law reviews</em> USA) <strong>penalizzano strutturalmente</strong> le facoltà continentali e svizzere di <em>civil law</em> (come <strong>UNIFR, UNINE, UNIL, UNIBE</strong>), le cui pubblicazioni più rilevanti per il mercato locale escono in italiano, francese o tedesco su monografie e riviste nazionali.
+</li>
+<li><strong>Divergenze evidenti:</strong> <strong>Université Paris 1 Panthéon-Sorbonne</strong> (QS Law #19 vs QS generale #246) e <strong>Bocconi</strong> (QS Law #54 vs GRAS Law 151–200) mostrano forti scarti perché QS pesa all'80% la reputazione (accademica + <em>employer</em>), mentre GRAS pesa quasi esclusivamente la bibliometria. <strong>KU Leuven</strong> (#14 THE vs #46 QS) e <strong>Maastricht</strong> (#24 THE vs #67 QS) emergono più in alto in THE grazie al peso di ricerca, internazionalizzazione e didattica.
+</li>
+<li><strong>Limiti per la scelta in Svizzera:</strong> un ranking più alto (es. <em>Maastricht</em> o <em>Bologna</em>) <strong>non garantisce</strong> il percorso più breve né il più efficace per ottenere il brevetto d'avvocato in Canton Ticino o Canton Berna.
+</li>
+</ul>
+
+<hr>
+
+<h2 id="4-proiezione-salariale-fase-di-praticantato-e-primi-3-anni-successivi">4. Proiezione salariale (fase di praticantato e primi 3 anni successivi)</h2>
+
+<blockquote>
+<p><strong>Valuta:</strong> <strong>CHF</strong> (<strong>stipendio lordo annuo</strong> a tempo pieno 100%, salvo diversa indicazione esplicita).<br><strong>Stipendio netto:</strong> <code>N/D</code> come cifra univoca (varia sensibilmente in base a comune di domicilio, imposta ecclesiastica, stato civile, cassa pensioni 2° pilastro e premi cassa malati; non si forniscono stime arbitrarie).<br><strong>Struttura temporale:</strong> in conformità ai criteri del progetto, per lo <strong>Scenario A (Avvocatura, con praticantato obbligatorio)</strong> si riportano separatamente <strong>tutta la fase di praticantato / <em>Rechtspraktikum</em></strong> (TI: 24 mesi; BE: 18 mesi + periodo d'esame <em>Anwaltsprüfung</em>) e i <strong>3 anni successivi al conseguimento del brevetto d'avvocato (Anno 1, Anno 2 e Anno 3 post-brevetto)</strong>. Per lo <strong>Scenario B (Giurista senza brevetto)</strong>, che non richiede praticantato obbligatorio, restano riportati i <strong>primi 3 anni d'impiego (Anni 1–3)</strong>.<br><strong>Avvertenza sui dati anno-per-anno nel settore privato:</strong> negli studi legali svizzeri <strong>non esistono scale salariali ufficiali o pubbliche anno-per-anno</strong> (<em>lockstep</em> trasparenti) né in Canton Ticino né in Canton Berna; il compenso dipende da dimensione dello studio, specializzazione, ore fatturate e bonus. Dove mancano campioni statistici separati per singolo anno post-brevetto è indicato esplicitamente <code>N/D</code>, affiancando le fasce di mercato verificate (2025/2026) e le scale pubbliche cantonali come riscontro oggettivo.</p>
+</blockquote>
+
+<h3 id="scenario-a-percorso-avvocatura-fase-di-praticantato-anni-13-post-brevetto">Scenario A — Percorso avvocatura (Fase di praticantato + Anni 1–3 post-brevetto)</h3>
+
+<h4 id="a1-fase-di-praticantato-legale-rechtspraktikum-post-mlaw-pre-brevetto">A1. Fase di praticantato legale / <em>Rechtspraktikum</em> (post-MLaw, pre-brevetto)</h4>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Fase / Periodo</th><th>Ruolo</th><th>Canton Ticino (CHF lordo annuo)</th><th>Canton Berna (CHF lordo annuo)</th></tr></thead>
+<tbody>
+<tr><td><strong>Anno 1 praticantato</strong> <em>(mesi 1–12)</em></td><td><strong>Praticantato legale / <em>Rechtspraktikum</em></strong></td><td><strong>Studio legale privato (Carta OATi/AGP, dal 1° giu. 2018):</strong> <strong>CHF 27'300</strong> <em>(mesi 1–6: CHF 2'000/mese; mesi 7–12: CHF 2'200/mese, su <strong>13 mensilità</strong>; + difese d'ufficio svolte personalmente e rimborso spese)</em>.<br><strong>Alunnato giudiziario / amm.vo (Stato TI):</strong> <strong>CHF 24'000</strong> <em>(CHF 2'000/mese × <strong>12 mensilità</strong>; 13ª mensilità <code>N/D</code> / non prevista nelle condizioni verificate; anche la Città di Lugano dal 1° set. 2026 ha ridotto l'alunnato amm.vo da CHF 2'600 a CHF 2'000/mese × 12)</em>.</td><td><strong>Studio legale privato:</strong> ca. <strong>CHF 24'000 – 32'500</strong> <em>(fasce tipiche CHF 2'000–2'500/mese lordi al 100%; il BAV non pubblica minimi raccomandati)</em>.<br><strong>Tribunali / Amm.ne cantonale BE (PAV Master, GK 1 2026):</strong> ca. <strong>CHF 38'338 – 48'282</strong> <em>(80%–100% della GK 1 2026 incl. 13ª; fascia tipica riportata da <code>be.ch</code> ca. CHF 44'000–47'400)</em>.<br><strong>Contesto Amm.ne federale (Berna):</strong> <em>Hochschulpraktikum Master</em> <strong>CHF 54'000 – 58'500</strong> <em>(CHF 4'500/mese, su 12 o 13 mensilità)</em>.</td></tr>
+<tr><td><strong>Anno 2 praticantato</strong> <em>(TI: mesi 13–24 · BE: mesi 13–18 + esame)</em></td><td><strong>Praticantato legale</strong> <em>(e fase *Anwaltsprüfung</em> in BE)*</td><td><strong>Studio legale (stesso <em>maître de stage</em>, Carta OATi/AGP):</strong> <strong>CHF 32'500</strong> <em>(CHF 2'500/mese × <strong>13 mensilità</strong>; + ev. difese d'ufficio e rimborso spese)</em>. <em>(Nota: cambiando studio, la scala della Carta non riparte automaticamente da CHF 2'500 salvo accordo.)</em><br><strong>Alunnato giudiziario / amm.vo (Stato TI):</strong> <strong>CHF 24'000</strong> <em>(CHF 2'000/mese × 12)</em>.</td><td><strong>Mesi 13–18:</strong> stesse fasce di Anno 1 pro-rata (studio legale <strong>CHF 2'000–2'500/mese</strong>; tribunali/cantone ca. <strong>CHF 3'500–4'000/mese</strong> incl. quota 13ª).<br><strong>Mesi 19–24 (<em>Anwaltsprüfung</em>):</strong> <strong><code>N/D</code></strong> se non occupato durante la preparazione/sostenimento dell'esame; se assunto in attesa del brevetto, fascia <em>Jurist junior</em> pro-rata.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h4 id="a2-primi-3-anni-successivi-al-brevetto-d-avvocato-post-patente">A2. Primi 3 anni successivi al brevetto d'avvocato (post-patente)</h4>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Anno post-brevetto</th><th>Ruolo / Settore</th><th>Canton Ticino (CHF lordo annuo)</th><th>Canton Berna (CHF lordo annuo)</th></tr></thead>
+<tbody>
+<tr><td><strong>Anno 1 post-brevetto</strong></td><td><strong>Neo-avvocato / <em>Junior Associate</em></strong></td><td><strong>Studio legale privato:</strong> <strong><code>N/D</code> campione statistico cantonale separato</strong> (non disponibile su <code>jobs.ch</code>). Stima di mercato regionale 2025/2026: ca. <strong>CHF 75'000 – 100'000</strong> <em>(ca. CHF 6'000–8'000/mese su 13 mensilità; studi piccoli/individuali possono partire sotto questa fascia)</em>.<br><strong>Banche / Assicurazioni (<em>Legal Counsel</em> con brevetto):</strong> ca. <strong>CHF 90'000 – 110'000</strong> <em>(stima di mercato 2025/2026)</em>.<br><strong>Giustizia / Stato TI (LStip 2026, incl. 13ª):</strong> <strong>Classe 10</strong> (<em>Cancelliere / Segretario giudiziario II</em>, da <strong>CHF 88'633</strong> min. scatto 0; max. CHF 141'990) o <strong>Classe 11</strong> (<em>Cancelliere / Segretario giudiziario I / Segretario pretoriale</em>, da <strong>CHF 93'625</strong> min. scatto 0; max. CHF 150'736).</td><td><strong>Studio legale privato (BE):</strong> ca. <strong>CHF 90'000 – 115'000</strong> <em>(benchmark ingresso <code>jobs.ch</code> 0–2 anni BE: media ca. <strong>CHF 95'000</strong>; stime di mercato 2025/2026 per neo-patentati: CHF 7'500–8'800/mese lordi)</em>.<br><strong>Giustizia / Stato BE (GK 23 2026, incl. 13ª):</strong> <em>Gerichtsschreiber/in</em> — <strong>6. Vorstufe: CHF 96'601.05</strong> · <strong>5. Vorstufe: CHF 98'193.55</strong> <em>(intervallo complessivo GK 23: ca. <strong>CHF 96'408 – 169'509</strong>; dal 1° lug. 2026 nuova struttura degressiva su 75 stadi)</em>.</td></tr>
+<tr><td><strong>Anno 2 post-brevetto</strong></td><td><strong>Avvocato collaboratore / <em>Associate</em> 2° anno</strong></td><td><strong>Studio legale privato:</strong> <strong><code>N/D</code> dato statistico puntuale separato per il 2° anno</strong> <em>(progressione legata a negoziazione individuale, portafoglio clienti, ore fatturate e bonus; fascia orientativa di mercato 2025/2026 ancora collocata attorno a <strong>CHF 75'000 – 100'000+</strong> verso la media cantonale complessiva)</em>.<br><strong>Giustizia / Stato TI (LStip 2026):</strong> progressione di scatto in <strong>Classe 10</strong> o <strong>Classe 11</strong> <em>(importo puntuale scatto 1 <code>N/D</code> nella tabella sintetica verificata)</em>.</td><td><strong>Studio legale privato (BE):</strong> <strong><code>N/D</code> dato ufficiale/statistico separato per il 2° anno</strong>. Fascia orientativa di mercato 2025/2026 (<em>Associate</em> 2° anno BE): ca. <strong>CHF 100'000 – 122'000</strong> <em>(per contesto, media BE tutte le anzianità *Rechtsanwalt</em>: <strong>CHF 116'000</strong> su <code>jobs.ch</code>, <strong>CHF 121'680</strong> su <code>lohnanalyse.ch</code>; media mensile <code>lohncomputer.ch</code>: ca. CHF 9'035 lordi)<em>.<br><strong>Giustizia / Stato BE (GK 23):</strong> progressione nella nuova curva degressiva in vigore dal 1° lug. 2026 *(importo puntuale singolo stadio <code>N/D</code>)</em>.</td></tr>
+<tr><td><strong>Anno 3 post-brevetto</strong></td><td><strong>Avvocato collaboratore / <em>Associate</em> 3° anno</strong></td><td><strong>Studio legale privato:</strong> <strong><code>N/D</code> dato statistico puntuale separato per il 3° anno</strong>. Per riscontro, gli aggregatori di mercato su tutte le anzianità (<em>Avvocato</em>, TI) riportano una media indicativa attorno a <strong>CHF 103'015</strong> <em>(campione ridotto)</em>; in grandi studi strutturati o <em>in-house</em> finanziario si possono raggiungere/superare <strong>CHF 100'000 – 110'000</strong>.<br><strong>Giustizia / Stato TI (LStip 2026):</strong> progressione di scatto in <strong>Classe 10</strong> o <strong>Classe 11</strong> <em>(importo puntuale scatto 2 <code>N/D</code>)</em>.</td><td><strong>Studio legale privato (BE):</strong> <strong><code>N/D</code> dato ufficiale/statistico separato per il 3° anno</strong>. Fascia orientativa di mercato 2025/2026 (<em>Associate</em> 3° anno BE): ca. <strong>CHF 110'000 – 130'000+</strong> <em>(solo come contesto <strong>nazionale</strong> per studi d'affari 0–5 anni, soprattutto ZH/GE: <code>legalcompliancejobs.com</code> riporta <strong>CHF 90'000 – 170'000</strong> escl. bonus; <code>Robert Walters</code> In-House *Legal Counsel</em> 2–5 anni CH: <strong>CHF 120'000 – 150'000</strong>)<em>.<br><strong>Giustizia / Stato BE (GK 23):</strong> progressione nella nuova curva degressiva dal 1° lug. 2026 *(importo puntuale <code>N/D</code>)</em>.</td></tr>
+</tbody>
+</table>
+</div>
+
+<blockquote>
+<p><strong>Nota contestuale sul <em>benchmark</em> svizzero (fuori TI/BE):</strong> il <em>Lohnbuch Schweiz 2026</em> (17ª ed., Amt für Wirtschaft ZH) raccoglie salari da CCL e associazioni di categoria, ma gli studi legali privati non sono regolati da un CCL nazionale; i grandi studi d'affari di <strong>Zurigo/Ginevra</strong> offrono spesso ai neo-avvocati (<em>Junior Associate</em>, 1° anno) <strong>CHF 120'000 – 140'000+</strong> escl. bonus, livello <strong>sensibilmente superiore</strong> ai mercati ordinari di <strong>Ticino e Berna</strong>.</p>
+</blockquote>
+
+<p><strong>Fonti ufficiali e rilevazioni di riferimento (Scenario A):</strong></p>
+
+<ul>
+<li><strong>Ticino — Carta del praticante OATi/AGP (in vigore 01.06.2018):</strong> <a href="https://www.giuristipraticanti.ch/carta-del-praticante/" target="_blank" rel="noopener noreferrer">giuristipraticanti.ch/carta-del-praticante</a> · <a href="https://www.oati.ch" target="_blank" rel="noopener noreferrer">oati.ch</a>.
+</li>
+<li><strong>Ticino — Alunnati giudiziari/amministrativi e riforma Città di Lugano (01.09.2026):</strong> <a href="https://www.ti.ch" target="_blank" rel="noopener noreferrer">ti.ch</a> · <a href="https://www.lexfind.ch" target="_blank" rel="noopener noreferrer">lexfind.ch</a> · <a href="https://www.vpod-ticino.ch" target="_blank" rel="noopener noreferrer">vpod-ticino.ch</a> · <a href="https://www.lugano.ch" target="_blank" rel="noopener noreferrer">lugano.ch</a> · <a href="https://www.laregione.ch" target="_blank" rel="noopener noreferrer">laregione.ch</a>.
+</li>
+<li><strong>Ticino — LStip 2026 (Decreto esecutivo rincaro 17.12.2025, Classi 10–11):</strong> <a href="https://www.ti.ch" target="_blank" rel="noopener noreferrer">ti.ch</a> <em>(invarianza scala stipendi 2026, incl. 13ª mensilità)</em>.
+</li>
+<li><strong>Berna — <em>Rechtspraktikum</em> / PAV GK 1 2026 / BAV:</strong> <a href="https://www.anp-bern.ch" target="_blank" rel="noopener noreferrer">anp-bern.ch</a> · <a href="https://www.bav-aab.ch" target="_blank" rel="noopener noreferrer">bav-aab.ch</a> · <a href="https://www.hauptstadt.be" target="_blank" rel="noopener noreferrer">hauptstadt.be</a> · <a href="https://www.djs-jds.ch" target="_blank" rel="noopener noreferrer">djs-jds.ch</a> · <a href="https://www.lexfind.ch" target="_blank" rel="noopener noreferrer">lexfind.ch</a> · <a href="https://www.admin.ch" target="_blank" rel="noopener noreferrer">admin.ch</a>.
+</li>
+<li><strong>Berna — Gehaltsklassentabellen 2026 (GK 23 e riforma 01.07.2026):</strong> <a href="https://www.be.ch/de/start/themen/personal/kantonspersonal/lohn-und-lohnnebenleistungen/gehaltsklassentabellen.html" target="_blank" rel="noopener noreferrer">be.ch (Gehaltsklassentabellen)</a> · <a href="https://www.bspv.ch" target="_blank" rel="noopener noreferrer">bspv.ch</a>.
+</li>
+<li><strong>Rilevazioni salariali e guide di mercato (2025/2026):</strong> <a href="https://www.jobs.ch/de/lohn/rechtsanwalt/" target="_blank" rel="noopener noreferrer">jobs.ch/de/lohn/rechtsanwalt</a> · <a href="https://www.lohnanalyse.ch/ch/loehne/rechtsanwalt-rechtsanwaeltin.html" target="_blank" rel="noopener noreferrer">lohnanalyse.ch/ch/loehne/rechtsanwalt-rechtsanwaeltin.html</a> · <a href="https://www.lohncomputer.ch" target="_blank" rel="noopener noreferrer">lohncomputer.ch</a> · <a href="https://www.legalcompliancejobs.com" target="_blank" rel="noopener noreferrer">legalcompliancejobs.com</a> · <a href="https://www.robertwalters.ch" target="_blank" rel="noopener noreferrer">robertwalters.ch</a> · <a href="https://www.michaelpage.ch" target="_blank" rel="noopener noreferrer">michaelpage.ch</a> · <a href="https://www.bfs.admin.ch" target="_blank" rel="noopener noreferrer">bfs.admin.ch</a> · <a href="https://www.zh.ch" target="_blank" rel="noopener noreferrer">zh.ch</a> <em>(Lohnbuch 2026)</em> · <a href="https://www.lordanetto.ch" target="_blank" rel="noopener noreferrer">lordanetto.ch</a> <em>(aggregatore regionale TI, dato indicativo a campione ridotto)</em>.
+</li>
+</ul>
+
+<hr>
+
+<h3 id="scenario-b-giurista-senza-brevetto-alternativa-senza-praticantato-obbligatorio-anni-13">Scenario B — Giurista senza brevetto <em>(alternativa senza praticantato obbligatorio, Anni 1–3)</em></h3>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Anno</th><th>Settore / Inquadramento</th><th>Canton Ticino (CHF lordo annuo)</th><th>Canton Berna (CHF lordo annuo)</th></tr></thead>
+<tbody>
+<tr><td><strong>Anno 1</strong></td><td><strong>Amministrazione cantonale / Tribunali</strong> <em>(100%, incl. 13ª)</em></td><td><strong>LStip 2026 — Classe 9 (<em>Giurista II</em>):</strong> da <strong>CHF 83'633</strong> <em>(min. scatto 0; max. scatto 24: CHF 133'310)</em>.<br><strong>Classe 10 (<em>Giurista I</em>):</strong> da <strong>CHF 88'633</strong> <em>(min. scatto 0; max. scatto 24: CHF 141'990)</em>.</td><td><strong>Gehaltsklassen 2026 — GK 23 (<em>Gerichtsschreiber/in / Jurist/in</em>):</strong> intervallo riportato <strong>CHF 96'408 – 169'509</strong> <em>(6. Vorstufe: <strong>CHF 96'601.05</strong>; 5. Vorstufe: <strong>CHF 98'193.55</strong>; incl. 13ª, escl. assegni; l'inquadramento d'ingresso per neolaureati senza esperienza può partire da classi inferiori o *Vorstufen</em>)*.</td></tr>
+<tr><td><strong>Anno 2</strong></td><td><strong>Amministrazione cantonale / Tribunali</strong></td><td>Progressione nella scala cantonale (<strong>Classe 9 / 10</strong>, scatti iniziali 2026; rincaro 2026 confermato pari allo 0,0%).</td><td>Progressione nelle nuove curve degressive introdotte dal <strong>1° luglio 2026</strong> (riforma ordinamento personale BE, max. 75 stadi).</td></tr>
+<tr><td><strong>Anno 3</strong></td><td><strong>Amministrazione cantonale / Tribunali</strong></td><td>Fascia iniziale consolidata (<strong>Classe 9 / 10</strong>, scatti bassi; valori puntuali intermedi per singolo scatto non tabulati nella ricerca: <code>N/D</code>).</td><td>Fascia iniziale consolidata (<strong>GK 23</strong> o classe inferiore di ingresso; valore puntuale 3° stadio: <code>N/D</code>).</td></tr>
+<tr><td><strong>Anni 1–3</strong></td><td><strong>Settore privato / Impresa / Banche / Assicurazioni</strong> <em>(stima di mercato 0–3 anni senza brevetto)</em></td><td><strong>PMI / studi / fiduciarie:</strong> ca. <strong>CHF 65'000 – 85'000</strong><br><strong>Industria int. / settore finanziario (<em>Legal Counsel</em>):</strong> ca. <strong>CHF 90'000 – 105'000</strong> <em>(fonte: benchmark di mercato e LSE/Salarium regionale; meno elevato rispetto alla Svizzera tedesca)</em>.</td><td><strong>Aziende / amministrazione / associazioni (Espace Mittelland):</strong> ca. <strong>CHF 82'000 – 110'000</strong><br><strong>Assicurazioni / <em>Legal Counsel</em> grandi gruppi:</strong> ca. <strong>CHF 100'000 – 115'000</strong> <em>(contesto <strong>Amm.ne federale Berna</strong>: posizioni fisse giurista in genere Lohnklassen 22–27, importi esatti per scatto <code>N/D</code>)</em>.</td></tr>
+</tbody>
+</table>
+</div>
+
+<p><strong>Fonti ufficiali e rilevazioni di riferimento (Scenario B):</strong></p>
+
+<ul>
+<li><strong>Canton Ticino (LStip / Scala stipendi 2026, Classi 9–10):</strong> <a href="https://www.ti.ch" target="_blank" rel="noopener noreferrer">ti.ch</a> · <a href="https://www.lexfind.ch" target="_blank" rel="noopener noreferrer">lexfind.ch</a> <em>(Decreto esecutivo rincaro 2026 del 17.12.2025: invarianza scala stipendi)</em>.
+</li>
+<li><strong>Canton Berna (Gehaltsklassentabellen 2026, GK 1 / GK 23 e riforma 01.07.2026):</strong> <a href="https://www.be.ch/de/start/themen/personal/kantonspersonal/lohn-und-lohnnebenleistungen/gehaltsklassentabellen.html" target="_blank" rel="noopener noreferrer">be.ch (Gehaltsklassentabellen)</a> · <a href="https://www.bspv.ch" target="_blank" rel="noopener noreferrer">bspv.ch</a> · <a href="https://www.legalcompliancejobs.com" target="_blank" rel="noopener noreferrer">legalcompliancejobs.com</a>.
+</li>
+<li><strong>Amministrazione federale (Berna, Hochschulpraktikum e Lohnklassen):</strong> <a href="https://www.admin.ch" target="_blank" rel="noopener noreferrer">admin.ch</a> · <a href="https://www.praktikumsstelle.ch" target="_blank" rel="noopener noreferrer">praktikumsstelle.ch</a>.
+</li>
+<li><strong>Rilevazioni salariali svizzere (Salarium / LSE UST e benchmark):</strong> <a href="https://www.bfs.admin.ch" target="_blank" rel="noopener noreferrer">bfs.admin.ch</a> · <a href="https://www.jobs.ch/de/lohn/rechtsanwalt/" target="_blank" rel="noopener noreferrer">jobs.ch/de/lohn/rechtsanwalt</a> · <a href="https://www.lohnanalyse.ch/ch/loehne/rechtsanwalt-rechtsanwaeltin.html" target="_blank" rel="noopener noreferrer">lohnanalyse.ch/ch/loehne/rechtsanwalt-rechtsanwaeltin.html</a> · <a href="https://www.lohncomputer.ch" target="_blank" rel="noopener noreferrer">lohncomputer.ch</a> · <a href="https://www.michaelpage.ch" target="_blank" rel="noopener noreferrer">michaelpage.ch</a> · <a href="https://www.robertwalters.ch" target="_blank" rel="noopener noreferrer">robertwalters.ch</a> · <a href="https://www.upreer.ch" target="_blank" rel="noopener noreferrer">upreer.ch</a>.
+</li>
+</ul>
+
+<h3 id="osservazioni-comparative-ticino-vs-berna">Osservazioni comparative Ticino vs Berna</h3>
+
+<ol>
+<li><strong>Durante la fase di praticantato (TI: 24 mesi; BE: 18 mesi + esame):</strong> negli studi legali privati il livello è simile (e in entrambi i cantoni spesso non copre pienamente il costo della vita senza supporto familiare). Nei <strong>tribunali e nella pubblica amministrazione</strong>, invece, <strong>Berna paga nettamente di più</strong> (<strong>ca. CHF 38'338–48'282</strong> in cantone, o <strong>CHF 54'000–58'500</strong> nella Confederazione) rispetto all'alunnato giudiziario/amministrativo ticinese (<strong>CHF 24'000</strong>).
+</li>
+<li><strong>Senza brevetto (Scenario B):</strong> nel settore privato e nell'amministrazione cantonale, Berna mantiene un <strong>premio salariale moderato ma strutturale</strong> rispetto al Ticino (~+10% / +20% nei ruoli d'ingresso), oltre a un bacino più ampio di sbocchi giuridici federali e assicurativi.
+</li>
+<li><strong>Progressione post-brevetto (Scenario A, Anni 1–3):</strong> il conseguimento del brevetto determina un salto netto (oltre 2,5×–3,5× il compenso da praticante in studio). Nei 3 anni successivi, la progressione stimata in studio legale è graduale a Berna (da ca. <strong>CHF 90'000–115'000</strong> nell'Anno 1 fino a <strong>CHF 110'000–130'000+</strong> nell'Anno 3), mentre in Ticino mancano rilevazioni statistiche separate anno-per-anno (<code>N/D</code>) ma il posizionamento regionale resta inferiore al Canton Berna (~−15% / −25%), con forte competitività del settore bancario/assicurativo e delle funzioni giudiziarie cantonali (<strong>Classi 10–11 LStip</strong>).
+</li>
+</ol>
+
+<hr>
+
+<h2 id="5-scadenze-critiche-e-fonti-chiave-per-l-a-a-2027-2028">5. Scadenze critiche e fonti chiave per l'a.a. 2027/2028</h2>
+
+<blockquote>
+<p><strong>Data odierna: 29 dicembre 2026.</strong> Alcune scadenze estere sono <strong>imminenti (gennaio–marzo 2027)</strong>; quelle svizzere ordinarie (con titoli CH) scadono a fine aprile 2027.</p>
+</blockquote>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Ateneo</th><th>Scadenza principale per autunno 2027</th><th>Nota / Procedura</th></tr></thead>
+<tbody>
+<tr><td><strong>Sciences Po Paris</strong></td><td><strong>13 gennaio 2027</strong> <em>(Round 2, ultima utile per borsa Émile Boutmy)</em> · <strong>1 marzo 2027</strong> <em>(Round 3 finale)</em></td><td>Round 1 (4 nov. 2026) già chiuso. Candidatura internazionale.</td></tr>
+<tr><td><strong>Maastricht University</strong> (<em>European Law School</em>)</td><td><strong>15 gennaio 2027</strong> (23:59 CET)</td><td><em>Numerus fixus</em> — registrazione obbligatoria su Studielink + MyApplication.</td></tr>
+<tr><td><strong>Università Bocconi</strong> (<em>Global Law</em> / <em>Giurisprudenza</em>)</td><td><strong>26 gennaio 2027</strong> (ore 15:00 IT, <em>Winter Session</em>; test online entro <strong>21 gen. 2027</strong>) · <strong>27 aprile 2027</strong> (<em>Spring Session</em>, di norma candidati sistema IT)</td><td><em>Early Session</em> (29 set. 2026) già chiusa.</td></tr>
+<tr><td><strong>LUISS Guido Carli</strong></td><td><strong>10 febbraio 2027</strong> <em>(I sessione, test 22–26 feb.)</em> · <strong>24 marzo 2027</strong> <em>(SAT/ACT/IB/LSAT)</em> · <strong>10 maggio 2027</strong> <em>(II sessione, se posti residui)</em></td><td>Domanda online via portale LUISS.</td></tr>
+<tr><td><strong>UNIGE</strong> (Ginevra)</td><td><strong>28 febbraio 2027</strong> <em>(se obbligo di visto)</em> · <strong>30 aprile 2027</strong> <em>(scadenza ordinaria / titoli CH)</em></td><td>Immatricolazione semestre autunnale 2027.</td></tr>
+<tr><td><strong>UNIFR</strong> (Friburgo) / <strong>UNINE</strong> (Neuchâtel) / <strong>UNIL</strong> (Losanna)</td><td><strong>30 aprile 2027</strong> <em>(scadenza ordinaria titoli CH)</em></td><td>Verificare eventuali anticipi sui siti di ammissione per diplomi esteri o visti (di norma fine feb. 2027).</td></tr>
+<tr><td><strong>Paris 1 Panthéon-Sorbonne</strong></td><td><strong>Gennaio–marzo 2027</strong> <em>(calendario Parcoursup / portali internazionali)</em></td><td>Verificare la data esatta sul portale ufficiale in base al diploma di maturità posseduto.</td></tr>
+<tr><td><strong>UniBo / Sapienza / UniMi</strong> (Italia)</td><td><strong>Primavera–estate 2027</strong></td><td>Corsi ad accesso libero con test di verifica non sbarratorio (es. TOLC-SU per UniMi).</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="dati-n-d-non-verificato-residui">Dati <code>N/D</code> / <code>Non verificato</code> residui</h3>
+
+<ul>
+<li><strong>QS Law 2026</strong> per <strong>UNIFR</strong> e <strong>UNINE</strong>: non compaiono nelle fasce top pubblicate consultate (<code>N/D</code>).
+</li>
+<li><strong>QS WUR 2027</strong> per <strong>UNINE</strong> (<code>N/D</code> nelle fasce principali), <strong>HSG</strong>, <strong>Bocconi</strong> e <strong>LUISS</strong> (istituti specialistici non comparabili nella classifica generale completa).
+</li>
+<li><strong>THE Law 2026</strong> per singoli atenei svizzeri, francesi e italiani diversi da KU Leuven (#14), Leiden (#18), Maastricht (=24) e Bologna (#32): fascia esatta non recuperata (<code>N/D</code>).
+</li>
+<li><strong>ShanghaiRanking GRAS 2026</strong> (<em>Law</em>): dati puntuali recuperati solo per <strong>KU Leuven (51–75)</strong>, <strong>Bologna (51–75)</strong> e <strong>Bocconi (151–200)</strong> (oltre al dato storico ~22 per Leiden); altri atenei non verificati nella tabella 2026 (<code>N/D</code>).
+</li>
+<li><strong>Stipendio netto</strong> (TI e BE): <code>N/D</code> (dipende da parametri fiscali e previdenziali individuali).
+</li>
+<li><strong>Campione cantonale separato per <em>neo-avvocato</em> in Ticino</strong> su <code>jobs.ch</code> (<code>N/D</code> per numerosità insufficiente; riportata fascia regionale stimata da mercato/Salarium).
+</li>
+<li><strong>13ª mensilità</strong> sull'indennità <em>Stage alunnati giudiziari/amministrativi</em> dello Stato TI (<code>N/D</code> nella voce tabellare sintetica consultata).
+</li>
+<li><strong>Importi esatti per singolo scatto</strong> delle <em>Lohnklassen 22–27</em> dell'Amministrazione federale e degli scatti intermedi Anno 2–3 in LStip TI / GK 23 BE (<code>N/D</code>).
+</li>
+</ul>
+    </article>
+  </main>
+  <footer class="doc-footer">
+    <span>Convertito da <a href="../../paths/diritto.md">paths/diritto.md</a></span>
+    <span>Ultimo aggiornamento: 29 dicembre 2026</span>
+  </footer>
+</body>
+</html>

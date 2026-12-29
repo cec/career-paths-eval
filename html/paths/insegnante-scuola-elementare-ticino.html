@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Insegnante di scuola elementare in Ticino (DFA/ASP SUPSI di Locarno) — Ricerca Universitaria 2027</title>
+  <style>
+:root {
+  --bg: #f6f8fb;
+  --surface: #ffffff;
+  --surface-alt: #f0f4f9;
+  --text: #1b2430;
+  --muted: #526071;
+  --border: #d8e0ea;
+  --accent: #1d4f91;
+  --accent-soft: #e8f0fb;
+  --code-bg: #eef2f7;
+  --quote-bg: #f2f6fc;
+  --shadow: 0 2px 10px rgba(20, 35, 60, 0.06);
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(29, 79, 145, 0.28);
+}
+
+a:hover {
+  border-bottom-color: var(--accent);
+  background: rgba(29, 79, 145, 0.05);
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 1px 4px rgba(15, 25, 45, 0.04);
+}
+
+.topbar-inner {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 0.65rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.6rem;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--text);
+  margin-right: 0.85rem;
+  border: none;
+  letter-spacing: -0.01em;
+}
+
+.brand:hover { background: none; color: var(--accent); }
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.nav-links a {
+  border: none;
+  padding: 0.32rem 0.7rem;
+  border-radius: 6px;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--muted);
+  transition: background 0.15s, color 0.15s;
+}
+
+.nav-links a:hover {
+  background: var(--surface-alt);
+  color: var(--text);
+}
+
+.nav-links a.active {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.container {
+  max-width: 1220px;
+  margin: 1.75rem auto 3.5rem;
+  padding: 0 1.25rem;
+}
+
+article.doc {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 2.25rem 2.5rem;
+  box-shadow: var(--shadow);
+}
+
+h1 {
+  font-size: 1.95rem;
+  line-height: 1.25;
+  margin: 0 0 1rem;
+  color: #0f2138;
+  letter-spacing: -0.02em;
+  border-bottom: 2px solid var(--accent-soft);
+  padding-bottom: 0.65rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+  line-height: 1.3;
+  margin: 2.25rem 0 0.85rem;
+  color: #14335c;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: 4.5rem;
+}
+
+h3 {
+  font-size: 1.12rem;
+  line-height: 1.35;
+  margin: 1.65rem 0 0.6rem;
+  color: #1b2f4a;
+  scroll-margin-top: 4.5rem;
+}
+
+h4 {
+  font-size: 1rem;
+  margin: 1.25rem 0 0.45rem;
+  color: var(--muted);
+  scroll-margin-top: 4.5rem;
+}
+
+p {
+  margin: 0.65rem 0;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 1.85rem 0;
+}
+
+ul, ol {
+  margin: 0.55rem 0 0.85rem;
+  padding-left: 1.5rem;
+}
+
+li {
+  margin: 0.3rem 0;
+}
+
+li > ul, li > ol {
+  margin: 0.25rem 0 0.35rem;
+}
+
+blockquote {
+  margin: 1rem 0 1.2rem;
+  padding: 0.85rem 1.15rem;
+  background: var(--quote-bg);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 8px 8px 0;
+  color: #243447;
+  font-size: 0.95rem;
+}
+
+blockquote p {
+  margin: 0.3rem 0;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.87em;
+  background: var(--code-bg);
+  color: #1a3250;
+  padding: 0.12em 0.38em;
+  border-radius: 4px;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1rem 0 1.4rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  background: var(--surface);
+}
+
+thead th {
+  background: var(--surface-alt);
+  color: #132d50;
+  font-weight: 600;
+  text-align: left;
+  padding: 0.7rem 0.85rem;
+  border-bottom: 2px solid var(--border);
+  vertical-align: bottom;
+}
+
+tbody td {
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid #e6ecf3;
+  vertical-align: top;
+}
+
+tbody tr:nth-child(even) {
+  background: #fafbfd;
+}
+
+tbody tr:hover {
+  background: #f1f5fb;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+details.toc {
+  margin: 1.1rem 0 1.75rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.65rem 1rem;
+}
+
+details.toc summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: #14335c;
+  user-select: none;
+}
+
+details.toc ul {
+  margin: 0.6rem 0 0.2rem;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+}
+
+details.toc li {
+  margin: 0.2rem 0;
+}
+
+details.toc li.toc-h3 {
+  margin-left: 1.1rem;
+  font-size: 0.86rem;
+}
+
+details.toc a {
+  border: none;
+  color: var(--muted);
+}
+
+details.toc a:hover {
+  color: var(--accent);
+  background: none;
+  text-decoration: underline;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.25rem 1.35rem;
+  box-shadow: var(--shadow);
+  transition: transform 0.12s, border-color 0.15s;
+  color: var(--text);
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  background: var(--surface);
+}
+
+.card h3 {
+  margin: 0 0 0.45rem;
+  color: var(--accent);
+  font-size: 1.12rem;
+}
+
+.card p {
+  margin: 0 0 0.85rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+  flex: 1;
+}
+
+.card .badge {
+  align-self: flex-start;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+}
+
+.meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.75rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  margin: 1.25rem 0;
+  font-size: 0.9rem;
+}
+
+.meta-item strong {
+  display: block;
+  color: #14335c;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.15rem;
+}
+
+footer.doc-footer {
+  max-width: 1220px;
+  margin: 1.5rem auto 2.5rem;
+  padding: 0 1.25rem;
+  font-size: 0.83rem;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  article.doc { padding: 1.35rem 1.15rem; }
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.22rem; }
+  table { font-size: 0.82rem; }
+  thead th, tbody td { padding: 0.5rem 0.6rem; }
+}
+
+@media print {
+  body { background: #ffffff; font-size: 10pt; }
+  .topbar, details.toc { display: none !important; }
+  .container { max-width: none; margin: 0; padding: 0; }
+  article.doc { border: none; box-shadow: none; padding: 0; }
+  .table-wrap { overflow: visible; border: none; }
+  table { font-size: 8.5pt; }
+  a { color: #000000; border: none; }
+  h2, h3 { page-break-after: avoid; }
+  tr { page-break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+  <nav class="topbar"><div class="topbar-inner"><a class="brand" href="../index.html">Ricerca Universitaria 2027</a><div class="nav-links"><a href="../index.html" class="">Indice</a><a href="../shortlist.html">Shortlist</a><a href="../ritorno-economico.html">Ritorno economico</a><a href="psicologia-neuropsicologia.html">Psicologia</a><a href="diritto.html">Diritto</a><a href="medicina-neuropsicologia.html">Medicina</a><a href="insegnante-scuola-elementare-ticino.html" class="active">DFA Locarno</a><a href="farmacia.html">Farmacia</a><a href="../rankings.html">Ranking</a></div></div></nav>
+  <main class="container">
+    <article class="doc">
+      <h1 id="insegnante-di-scuola-elementare-in-ticino-dfa-asp-supsi-di-locarno">Insegnante di scuola elementare in Ticino (DFA/ASP SUPSI di Locarno)</h1>
+
+<details class="toc">
+<summary>Indice della pagina</summary>
+<ul>
+<li><a href="#1-panoramica-del-percorso-dfa-asp-supsi-di-locarno">1. Panoramica del percorso (DFA/ASP SUPSI di Locarno)</a></li>
+<li class="toc-h3"><a href="#struttura-e-sbocchi-professionali">Struttura e sbocchi professionali</a></li>
+<li><a href="#2-requisiti-di-ammissione-e-scadenze-per-l-a-a-2027-2028">2. Requisiti di ammissione e scadenze per l&#x27;a.a. 2027/2028</a></li>
+<li class="toc-h3"><a href="#scadenze-ufficiali-e-orientamento-autunno-2027">Scadenze ufficiali e orientamento (autunno 2027)</a></li>
+<li class="toc-h3"><a href="#titoli-di-studio-richiesti">Titoli di studio richiesti</a></li>
+<li class="toc-h3"><a href="#competenze-linguistiche-e-accertamenti">Competenze linguistiche e accertamenti</a></li>
+<li><a href="#3-riconoscimento-intercantonale-cdpe-edk-e-requisiti-per-il-canton-berna">3. Riconoscimento intercantonale (CDPE/EDK) e requisiti per il Canton Berna</a></li>
+<li class="toc-h3"><a href="#validita-nazionale-cdpe-edk">Validità nazionale (CDPE/EDK)</a></li>
+<li class="toc-h3"><a href="#condizioni-pratiche-per-insegnare-nel-canton-berna">Condizioni pratiche per insegnare nel Canton Berna</a></li>
+<li><a href="#4-proiezione-salariale-primi-3-anni-d-impiego">4. Proiezione salariale (primi 3 anni d&#x27;impiego)</a></li>
+<li class="toc-h3"><a href="#tabella-comparativa-parallela-anno-1-anno-3-100-fte-chf-lordo">Tabella comparativa parallela (Anno 1 – Anno 3, 100% FTE, CHF lordo)</a></li>
+<li class="toc-h3"><a href="#dettagli-metodologici-e-avvertenze-pratiche-canton-ticino">Dettagli metodologici e avvertenze pratiche — Canton Ticino</a></li>
+<li class="toc-h3"><a href="#dettagli-metodologici-e-avvertenze-pratiche-canton-berna">Dettagli metodologici e avvertenze pratiche — Canton Berna</a></li>
+<li class="toc-h3"><a href="#confronto-sintetico-ticino-vs-berna-primi-3-anni-100-fte">Confronto sintetico Ticino vs Berna (primi 3 anni, 100% FTE)</a></li>
+<li><a href="#5-fonti-ufficiali-consultate">5. Fonti ufficiali consultate</a></li>
+</ul>
+</details>
+
+<blockquote>
+<p><strong>Data di verifica:</strong> 29 dicembre 2026<br><strong>Anno di inizio previsto:</strong> Autunno 2027 (a.a. 2027/2028)<br><strong>Nota di ambito:</strong> Poiché l'istituto formativo è già definito (DFA/ASP SUPSI di Locarno), in conformità con le linee guida del progetto questa scheda <strong>non</strong> include tabelle comparative universitarie né ranking universitari.</p>
+</blockquote>
+
+<hr>
+
+<h2 id="1-panoramica-del-percorso-dfa-asp-supsi-di-locarno">1. Panoramica del percorso (DFA/ASP SUPSI di Locarno)</h2>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Voce</th><th>Dettaglio verificato</th></tr></thead>
+<tbody>
+<tr><td><strong>Istituto</strong></td><td>Dipartimento formazione e apprendimento / Alta scuola pedagogica (<strong>DFA/ASP</strong>) della <strong>SUPSI</strong></td></tr>
+<tr><td><strong>Sede</strong></td><td>Locarno (Stabile A, Piazza San Francesco)</td></tr>
+<tr><td><strong>Titolo ufficiale</strong></td><td><em>Bachelor of Arts SUPSI in insegnamento per il livello elementare</em> + Diploma d'insegnamento per il livello elementare (abilitazione riconosciuta a livello nazionale dalla CDPE/EDK)</td></tr>
+<tr><td><strong>Fascia scolastica abilitata</strong></td><td>Scuola elementare (bambini 6–10 anni; anni scolastici 3–7 secondo la numerazione HarmoS)</td></tr>
+<tr><td><strong>Crediti ECTS</strong></td><td><strong>180 ECTS</strong></td></tr>
+<tr><td><strong>Durata</strong></td><td><strong>3 anni</strong> a tempo pieno (6 semestri)</td></tr>
+<tr><td><strong>Opzioni di frequenza</strong></td><td><strong>Tempo pieno (TP)</strong> tradizionale (3 anni). Il DFA/ASP prevede anche la modalità <strong>part-time (PT)</strong> per conciliare lo studio con impegni professionali o privati <em>(durata esatta in semestri e calendario PT per l'a.a. 2027/2028: <code>Non verificato</code>)</em></td></tr>
+<tr><td><strong>Lingua di insegnamento</strong></td><td><strong>Italiano</strong> (1ª lingua di preferenza)</td></tr>
+<tr><td><strong>Numero chiuso</strong></td><td>Sì — posti di formazione a <strong>numero programmato</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="struttura-e-sbocchi-professionali">Struttura e sbocchi professionali</h3>
+
+<ul>
+<li>Il piano di studi integra formazione teorica, pedagogica, didattica e relazionale con una forte componente di <strong>pratica professionale sul campo</strong> nelle sedi scolastiche ticinesi (particolarmente intensa nel corso del terzo anno).
+</li>
+<li>Al termine del percorso si consegue l'abilitazione per l'insegnamento come docente titolare, contitolare o docente di materie speciali nella scuola elementare pubblica (scuole comunali/consortili in Ticino) e privata riconosciuta.
+</li>
+<li>Grazie al riconoscimento <strong>CDPE/EDK</strong>, il diploma consente l'accesso alla professione in tutta la Svizzera nel rispettivo grado scolastico (fermi restando i requisiti linguistici cantonali descritti alla Sezione 3).
+</li>
+</ul>
+
+<hr>
+
+<h2 id="2-requisiti-di-ammissione-e-scadenze-per-l-a-a-2027-2028">2. Requisiti di ammissione e scadenze per l'a.a. 2027/2028</h2>
+
+<h3 id="scadenze-ufficiali-e-orientamento-autunno-2027">Scadenze ufficiali e orientamento (autunno 2027)</h3>
+
+<ul>
+<li><strong>Finestra di iscrizione online (Tempo Pieno, a.a. 2027/2028):</strong> dal <strong>16 novembre 2026</strong> al <strong>5 aprile 2027</strong> (tramite il Portale studenti SUPSI).
+</li>
+<li><strong>Inizio dei corsi:</strong> settembre 2027.
+</li>
+<li><strong>Eventi informativi ufficiali:</strong>
+
+<ul>
+<li><em>Open Day 2027 Formazione docenti:</em> <strong>23 gennaio 2027</strong> presso il campus SUPSI-DFA di Locarno.
+</li>
+<li><em>Incontri informativi online / webinar:</em> previsti nel mese di febbraio 2027 (dettagli aggiornati su <code>supsi.ch</code>).
+</li>
+</ul></li>
+<li><strong>Scadenze modalità part-time (a.a. 2027/2028):</strong> <code>Non verificato</code> (verificare direttamente sul portale SUPSI se la finestra coincide con quella del tempo pieno).
+</li>
+</ul>
+
+<h3 id="titoli-di-studio-richiesti">Titoli di studio richiesti</h3>
+
+<ul>
+<li><strong>Ammissione diretta:</strong>
+
+<ul>
+<li>Maturità liceale riconosciuta dalla legislazione federale (o titolo estero equivalente riconosciuto);
+</li>
+<li>Maturità commerciale rilasciata dalla Scuola cantonale di commercio (SCC);
+</li>
+<li>Maturità specializzata federale di <strong>indirizzo pedagogico</strong>.
+</li>
+</ul></li>
+<li><strong>Ammissione con percorso complementare:</strong>
+
+<ul>
+<li>Maturità professionale o maturità specializzata di <strong>indirizzo non pedagogico</strong>, accompagnata dall'attestato dell'esame complementare <strong>«Passerella»</strong> (scuole universitarie) <strong>oppure</strong> dal superamento dell'apposito <strong>corso complementare annuale</strong> organizzato dal DFA/ASP SUPSI.
+</li>
+</ul></li>
+</ul>
+
+<h3 id="competenze-linguistiche-e-accertamenti">Competenze linguistiche e accertamenti</h3>
+
+<ul>
+<li><strong>Lingua italiana:</strong> per chi non ha conseguito il titolo di maturità in lingua italiana è richiesto un livello avanzato certificato (di norma <strong>C2</strong> QCER).
+</li>
+<li><strong>Seconda lingua (francese):</strong> per il profilo di livello elementare (3–7) è richiesto di dimostrare/certificare il livello <strong>B2</strong> di francese <strong>entro l'inizio del terzo semestre</strong>.
+</li>
+<li><strong>Esami complementari per titoli esteri:</strong> possibili verifiche aggiuntive su materie specifiche (es. storia e geografia della Svizzera).
+</li>
+<li><strong>Accertamento attitudinale e selezione:</strong> la procedura SUPSI prevede una verifica documentale/valutazione del dossier e requisiti di idoneità/accertamento attitudinale stabiliti dal regolamento del DFA/ASP. <em>(Struttura dettagliata, eventuali prove scritte/orali specifiche e criteri di graduatoria per il numero programmato nell'a.a. 2027/2028: <code>Non verificato</code> — consultare il bando ufficiale DFA/ASP prima dell'invio della candidatura).</em>
+</li>
+</ul>
+
+<blockquote>
+<p><strong>Nota sui costi (da approfondire in fase dedicata al budget):</strong><br>Per riferimento preliminare, la tassa d'iscrizione/ammissione SUPSI è generalmente di <strong>CHF 200.–</strong> (non rimborsabile) e le tasse semestrali per i corsi Bachelor partono da <strong>CHF 1'000.– a semestre</strong> (importi soggetti a conferma/aggiornamento deliberato da SUPSI e differenziazione eventuale in base al domicilio fiscale). L'analisi completa di tasse, borse di studio e costi di soggiorno è rimandata alla fase successiva del progetto.</p>
+</blockquote>
+
+<hr>
+
+<h2 id="3-riconoscimento-intercantonale-cdpe-edk-e-requisiti-per-il-canton-berna">3. Riconoscimento intercantonale (CDPE/EDK) e requisiti per il Canton Berna</h2>
+
+<h3 id="validita-nazionale-cdpe-edk">Validità nazionale (CDPE/EDK)</h3>
+
+<p>Il <em>Bachelor of Arts SUPSI in insegnamento per il livello elementare</em> è <strong>riconosciuto a livello intercantonale dalla CDPE/EDK</strong> (Conferenza svizzera dei direttori cantonali della pubblica educazione), sulla base dell'<em>Accordo intercantonale sul riconoscimento dei diplomi scolastici e professionali</em> (18 febbraio 1993) e del <em>Regolamento concernente il riconoscimento dei diplomi d'insegnamento</em> (RRDI).<br>Di conseguenza, <strong>non è necessaria una procedura di riconoscimento per titoli esteri</strong> per insegnare in un altro Cantone svizzero: il diploma abilita direttamente all'insegnamento nella scuola elementare (<em>Primarstufe</em> / <em>Cycle primaire</em>) su tutto il territorio nazionale.</p>
+
+<h3 id="condizioni-pratiche-per-insegnare-nel-canton-berna">Condizioni pratiche per insegnare nel Canton Berna</h3>
+
+<p>Nel Canton Berna l'autorità di riferimento è la <strong>BKD</strong> (<em>Bildungs- und Kulturdirektion</em> / <em>Direction de l'instruction publique et de la culture</em>), tramite l'ufficio competente <strong>AKVB</strong> (<em>Amt für Kindergarten, Volksschule und Beratung</em>). Essendo un cantone <strong>bilingue (tedesco/francese)</strong>, il requisito critico per una/un diplomata/o del DFA di Locarno è la <strong>lingua d'insegnamento</strong>:</p>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Regione del Canton Berna</th><th>Lingua d'insegnamento</th><th>Impatto rispetto al profilo linguistico del progetto</th></tr></thead>
+<tbody>
+<tr><td><strong>Parte tedescofona</strong> (Berna città, Oberland, Emmental, Seeland, ecc.)</td><td><strong>Tedesco</strong> (padronanza piena, standard EDK di riferimento: <strong>C2</strong>)</td><td><strong>Criticità elevata:</strong> il tedesco non figura tra le prime tre lingue indicate (Italiano 1ª, Inglese 2ª, Francese 3ª). Senza tedesco avanzato l'accesso alla <em>Primarstufe</em> tedescofona non è praticabile.</td></tr>
+<tr><td><strong>Parte francofona</strong> (Giura bernese e parte francofona di Bienne/Biel)</td><td><strong>Francese</strong> (padronanza piena, standard EDK di riferimento: <strong>C2</strong>)</td><td><strong>Opportunità condizionata:</strong> coerente con la 3ª lingua d'interesse (francese), ma richiede un perfezionamento sostanziale oltre il livello <strong>B2</strong> richiesto dal DFA al 3° semestre.</td></tr>
+</tbody>
+</table>
+</div>
+
+<ul>
+<li><strong>Insegnamento delle lingue straniere (es. francese nella <em>Primarstufe</em> tedescofona dal 3° anno scolastico):</strong> la BKD richiede un minimo di <strong>B2</strong> e raccomanda il livello <strong>C1</strong>.
+</li>
+<li><strong>Procedura amministrativa/autorizzazione:</strong> l'assunzione avviene tramite i Comuni/circoli scolastici bernesi che verificano il diploma riconosciuto CDPE e l'idoneità linguistica. <em>(Eventuale richiesta di certificazione linguistica formale C2 specifica per titolari di diploma svizzero rilasciato in un'altra lingua nazionale: <code>Non verificato</code> — si raccomanda verifica diretta presso l'AKVB della BKD).</em>
+</li>
+</ul>
+
+<hr>
+
+<h2 id="4-proiezione-salariale-primi-3-anni-d-impiego">4. Proiezione salariale (primi 3 anni d'impiego)</h2>
+
+<blockquote>
+<p><strong>Nessun praticantato post-laurea obbligatorio:</strong> la pratica professionale è già integrata nei 3 anni del Bachelor DFA/ASP SUPSI. I 3 anni riportati sotto corrispondono quindi già ai <strong>primi 3 anni da docente pienamente abilitato</strong> (CDPE/EDK).</p>
+</blockquote>
+
+<p>Gli importi sottostanti sono espressi in <strong>CHF lordi annui</strong> normalizzati al <strong>100% FTE</strong> (tempo pieno) e comprendono la <strong>13ª mensilità</strong>.<br><strong>Anno di riferimento della scala:</strong> <strong>2026</strong> (ultima tabella completa ufficialmente pubblicata e verificata al 29 dicembre 2026 per entrambi i Cantoni). Le decisioni ufficiali di carovita già deliberate per il <strong>2027</strong> sono indicate nelle note sotto la tabella.</p>
+
+<h3 id="tabella-comparativa-parallela-anno-1-anno-3-100-fte-chf-lordo">Tabella comparativa parallela (Anno 1 – Anno 3, 100% FTE, CHF lordo)</h3>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Anno d'impiego</th><th>Canton Ticino (SE — <strong>Classe 6+5</strong>, scala 01.01.2026)</th><th>Canton Ticino <em>(variante <strong>Classe 5+2</strong> — v. nota sotto)</em></th><th>Canton Berna (<em>Primarstufe</em> / <em>Cycle primaire</em> — <strong>GK 07</strong>, scala 01.01.2026)</th></tr></thead>
+<tbody>
+<tr><td><strong>Anno 1</strong> <em>(inizio carriera, 0 anni esp.)</em></td><td><strong>CHF 80'161.–</strong> <em>(Aumento 5)</em><br>CHF 6'166.25/mese (1/13)</td><td><strong>CHF 67'783.–</strong> <em>(Aumento 2)</em><br>CHF 5'214.05/mese (1/13)</td><td><strong>CHF 79'890.85</strong> <em>(Stufe 0 — Grundgehalt 100%)</em><br>CHF 6'145.45/mese (1/13)</td></tr>
+<tr><td><strong>Anno 2</strong> <em>(1 anno esp.)</em></td><td><strong>CHF 82'112.–</strong> <em>(Aumento 6)</em><br>CHF 6'316.30/mese (1/13)</td><td><strong>CHF 70'025.–</strong> <em>(Aumento 3)</em><br>CHF 5'386.55/mese (1/13)</td><td><strong><code>N/D</code> (dipende da Gran Consiglio e MAG)</strong><br><em>Rif. indicativo scala 2026:</em> CHF 80'490.– <em>(+1 Stufe, +0.75%)</em> – CHF 81'089.– <em>(+2 Stufen, +1.50%)</em></td></tr>
+<tr><td><strong>Anno 3</strong> <em>(2 anni esp.)</em></td><td><strong>CHF 84'064.–</strong> <em>(Aumento 7)</em><br>CHF 6'466.40/mese (1/13)</td><td><strong>CHF 72'267.–</strong> <em>(Aumento 4)</em><br>CHF 5'559.00/mese (1/13)</td><td><strong><code>N/D</code> (dipende da Gran Consiglio e MAG)</strong><br><em>Rif. indicativo scala 2026:</em> CHF 81'089.– <em>(+2 Stufen cumul.)</em> – CHF 82'288.– <em>(+4 Stufen cumul.)</em></td></tr>
+<tr><td><strong>Massimo di classe</strong> <em>(riferimento fine carriera)</em></td><td><strong>CHF 107'475.–</strong> <em>(Aumento 24)</em></td><td><strong>CHF 99'178.–</strong> <em>(Aumento 24)</em></td><td><strong>CHF 126'028.– / 126'029.–</strong> <em>(Stufe 77, 157.75%)</em></td></tr>
+<tr><td><strong>Netto mensile / annuo</strong></td><td><code>N/D</code> <em>(dipende da comune, stato civile e deduzioni IPCT/fiscali)</em></td><td><code>N/D</code></td><td><code>N/D</code> <em>(dipende da comune, stato civile e deduzioni BLPK/fiscali)</em></td></tr>
+</tbody>
+</table>
+</div>
+
+<blockquote>
+<p><strong>Nota sul calcolo indicativo per gli Anni 2 e 3 nel Canton Berna:</strong><br>Le cifre tra parentesi in corsivo <strong>non</strong> rappresentano una scala automatica garantita, ma illustrano l'applicazione matematica del passo ufficiale di <strong>+0.75% per <em>Gehaltsstufe</em></strong> sul <em>Grundgehalt</em> 2026 (CHF 79'890.85), ipotizzando da 1 a 2 <em>Stufen</em> all'anno (al netto di eventuali adeguamenti al carovita).</p>
+</blockquote>
+
+<h3 id="dettagli-metodologici-e-avvertenze-pratiche-canton-ticino">Dettagli metodologici e avvertenze pratiche — Canton Ticino</h3>
+
+<ul>
+<li><strong>Inquadramento normativo:</strong> <em>Legge sugli stipendi degli impiegati dello Stato e dei docenti</em> (<strong>LStip</strong>, RL 173.300; art. 4 scala base Classe 6 non indicizzata: min. CHF 66'454.– / max. CHF 104'332.–) e <em>Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato</em> (<strong>RL 173.310</strong>), che classifica il <strong>«Docente di scuola comunale»</strong> in <strong>Classe 6 con 5 aumenti iniziali («6+5»)</strong> e la variante <strong>«senza refezione»</strong> in <strong>Classe 5 con 2 aumenti iniziali («5+2»)</strong> (scala 01.01.2026 Classe 5: min. Aumento 0 = <strong>CHF 63'297.–</strong>, max. Aumento 24 = <strong>CHF 99'178.–</strong>).
+
+<ul>
+<li><em>Nota sulla refezione (RL 406.150 art. 2 cpv. 2 e RDSt art. 48):</em> la distinzione oraria «con/senza refezione» riguarda propriamente le sezioni di scuola dell'infanzia (32 ore vs 25 ore e 10 minuti). Per i <strong>docenti di scuola elementare</strong>, l'onere a tempo pieno è uniformemente di <strong>32 unità didattiche (26 ore e 10 minuti)</strong>; l'eventuale assistenza alla refezione scolastica dà diritto al pasto gratuito e a un supplemento separato di <strong>CHF 16.–/ora</strong>.
+</li>
+<li><em>Riferimento scala 01.01.2026 (invariata rispetto al 2025):</em> minimo assoluto Classe 6 (Aumento 0) = <strong>CHF 68'456.–</strong>; massimo Classe 6 (Aumento 24) = <strong>CHF 107'475.–</strong>.
+</li>
+</ul></li>
+<li><strong>Carovita / adeguamento 2027:</strong> nel <strong>dicembre 2026</strong> il Consiglio di Stato del Canton Ticino ha deliberato un adeguamento al carovita dello <strong>+0.5%</strong> per il 2027 (raddoppiato rispetto allo 0.25% inizialmente inserito nel Preventivo 2027, a seguito della mobilitazione sindacale di VPOD, OCST e SIT). La tabella PDF ufficiale dal 01.01.2027 non è ancora pubblicata al 29.12.2026 (<code>N/D</code> come importo ufficiale 2027 al franco).
+</li>
+<li><strong>Progressione (scatti):</strong> ogni classe comprende <strong>24 aumenti</strong>; nella progressione ordinaria il passaggio allo scatto successivo avviene annualmente (fino al raggiungimento del massimo), fatte salve eventuali misure legislative cantonali. <em>(Nota storica: la vecchia penalizzazione dei primi due anni bloccati per i neoassunti riguardava il periodo 1997–2013 sotto la vLStip ed è oggetto di contenziosi chiusi dal Tribunale federale nel 2025; non riflette la regola di classificazione attuale «6+5»).</em>
+</li>
+<li><strong>Avvertenza cruciale sull'inserimento lavorativo dei neo-diplomati:</strong> gli stipendi in tabella presuppongono un incarico/nomina al <strong>100% FTE</strong>. Nella pratica ticinese i neo-diplomati della scuola elementare iniziano frequentemente con <strong>percentuali ridotte / part-time</strong> (es. 50%–75% in co-docenza o materie speciali) o tramite <strong>supplenze</strong> gestite sulla piattaforma <strong>GAGI</strong> del DECS prima di consolidare un posto a tempo pieno. <em>(Riferimento storico nel regolamento supplenze SE: ca. CHF 1'496.–/settimana lordi a tempo pieno, comprensivi di indennità vacanze — da verificare sul tariffario aggiornato al momento dell'entrata in servizio).</em>
+</li>
+<li><strong>Onere orario (RL 406.150):</strong> 26 ore e 10 minuti settimanali di lezione (compresa ricreazione), pari a <strong>32 lezioni</strong> per docenti titolari e materie speciali (escluse preparazione, colloqui con le famiglie e incombenze amministrative).
+</li>
+</ul>
+
+<h3 id="dettagli-metodologici-e-avvertenze-pratiche-canton-berna">Dettagli metodologici e avvertenze pratiche — Canton Berna</h3>
+
+<ul>
+<li><strong>Inquadramento normativo:</strong> <em>Gesetz und Verordnung über die Anstellung der Lehrkräfte</em> (<strong>LAG/LAV</strong>, Allegato 1 all'art. 27 LAV). La <em>Primarstufe</em> (così come <em>Kindergarten</em>, <em>Basisstufe</em> e <em>Cycle élémentaire</em>) è assegnata alla <strong>Gehaltsklasse 7 (GK 07)</strong> — <strong>identica per la parte tedescofona e per la parte francofona del Canton Berna</strong>.
+</li>
+<li><strong>Struttura salariale:</strong>
+
+<ul>
+<li><em>Grundgehalt</em> (100%, <em>Stufe 0</em>): <strong>CHF 79'890.85</strong> annui lordi nella tabella ufficiale 01.01.2026 (CHF 6'145.45 mensili × 13 mensilità).
+</li>
+<li>Sistema articolato in <strong>50 <em>Vorstufen</em></strong> (riduzioni sotto il 100%, -0.75% ciascuna) e <strong>77 <em>Gehaltsstufen</em></strong> (aumenti sopra il 100%, +0.75% ciascuna, fino al 157.75% del <em>Grundgehalt</em>).
+</li>
+<li><strong>Con diploma completo CDPE</strong> senza esperienza pregressa l'ingresso avviene al livello base (<em>Stufe 0</em>, 100%). Le <em>Vorstufen</em> / deduzioni iniziali (-10% / -20%) si applicano in caso di <strong>qualifica incompleta</strong>.
+</li>
+</ul></li>
+<li><strong>Progressione annuale (perché gli Anni 2 e 3 sono segnati <code>N/D</code>):</strong>
+
+<ul>
+<li>Nel Canton Berna l'avanzamento di <em>Stufe</em> avviene il <strong>1° agosto</strong> di ogni anno ed è legato a: (1) un anno di pratica maturato, (2) valutazione nel colloquio <em>MAG</em> (<em>Mitarbeitendengespräch</em>), e (3) <strong>pacchetto finanziario approvato annualmente dal Gran Consiglio</strong> nel budget cantonale (non esiste uno scatto fisso garantito indipendente dal budget).
+</li>
+<li><em>Riferimenti recenti verificati:</em>
+
+<ul>
+<li><strong>Budget 2026:</strong> +0.5% adeguamento carovita + <strong>1.5%</strong> per progressioni individuali (incluso ultimo 0.2% per recupero arretrati strutturali).
+</li>
+<li><strong>Budget 2027:</strong> +0.4% adeguamento carovita + <strong>1.3%</strong> per progressioni individuali (totale 1.7% della massa salariale). La pagina ufficiale WPGL segnala le tabelle PDF valide dal <strong>01.01.2027</strong>, ma i singoli importi esatti del PDF 2027 non sono stati estratti in chiaro tramite ricerca (<code>N/D</code> come dato tabellare esatto 2027).
+</li>
+</ul></li>
+<li><strong>Riforma esperienza pregressa dall'a.s. 2027/2028:</strong> il Consiglio esecutivo bernese ha adattato la LAV affinché anche supplenze/esperienze brevi <strong>a partire da 2 settimane</strong> (anziché 3) siano conteggiate nella determinazione della fascia iniziale.
+</li>
+<li><strong>Indennità aggiuntive (non incluse in tabella):</strong> secondo fonti sindacali (VPOD), da agosto 2024 i docenti titolari di classe (<em>Klassenlehrpersonen</em>) sulla <em>Primarstufe</em> percepiscono un'indennità di funzione aggiuntiva (ca. <strong>CHF 300/mese</strong>) e uno sgravio orario/percentuale aggiuntiva.
+</li>
+</ul></li>
+</ul>
+
+<h3 id="confronto-sintetico-ticino-vs-berna-primi-3-anni-100-fte">Confronto sintetico Ticino vs Berna (primi 3 anni, 100% FTE)</h3>
+
+<ul>
+<li><strong>Anno 1:</strong> i due salari base di ingresso a tempo pieno risultano <strong>quasi identici</strong> (Ticino SE Classe 6+5: <strong>CHF 80'161.–</strong> vs Berna GK 07 Stufe 0: <strong>CHF 79'890.85</strong>; scarto ~CHF 270/anno).
+</li>
+<li><strong>Anni 2 e 3:</strong> sulla base della progressione ordinaria, nel breve termine (primi 3 anni) la scala ticinese Classe 6 avanza più rapidamente (<strong>+~CHF 1'950/anno</strong>, circa +2.4%/anno), raggiungendo CHF 84'064.– al 3° anno, mentre nel Canton Berna l'avanzamento medio dipende dal budget del Gran Consiglio (storicamente nell'ordine di +0.75%–+1.5% annui oltre al carovita).
+</li>
+<li><strong>Lungo termine (fine carriera):</strong> la tendenza si <strong>inverte nettamente</strong> a favore del <strong>Canton Berna</strong>, dove il tetto massimo di classe (GK 07, CHF <strong>126'028.–</strong>) supera il massimo ticinese (Classe 6, CHF <strong>107'475.–</strong>) di circa <strong>+CHF 18'550/anno</strong> (+17%).
+</li>
+<li><strong>Fattore fiscale e costo della vita (non quantificato qui):</strong> lo stipendio <strong>netto</strong> reale e il potere d'acquisto dipendono sensibilmente dal comune di residenza e dalla pressione fiscale cantonale/comunale (da valutare nella fase successiva insieme ai costi).
+</li>
+</ul>
+
+<hr>
+
+<h2 id="5-fonti-ufficiali-consultate">5. Fonti ufficiali consultate</h2>
+
+<ul>
+<li><strong>SUPSI — Dipartimento formazione e apprendimento / Alta scuola pedagogica (DFA/ASP)</strong> — Scheda <em>Bachelor of Arts SUPSI in insegnamento per il livello elementare</em>, ammissione e scadenze a.a. 2027/2028 (consultato dicembre 2026): <a href="https://www.supsi.ch/dfa" target="_blank" rel="noopener noreferrer">https://www.supsi.ch/dfa</a> | <a href="https://www.supsi.ch" target="_blank" rel="noopener noreferrer">https://www.supsi.ch</a>
+</li>
+<li><strong>CDPE / EDK</strong> — Riconoscimento intercantonale dei diplomi d'insegnamento (Accordo intercantonale 1993 / RRDI) (consultato dicembre 2026): <a href="https://www.edk.ch" target="_blank" rel="noopener noreferrer">https://www.edk.ch</a>
+</li>
+<li><strong>Repubblica e Cantone Ticino (<code>ti.ch</code>)</strong> — <em>Scala stipendi dell'Amministrazione cantonale e dei docenti valida dal 01.01.2026</em>, <em>LStip</em> (RL 173.300), <em>Regolamento funzioni e classificazioni</em> (RL 173.310), <em>Regolamento onere d'insegnamento</em> (RL 406.150) e portale supplenze GAGI/DECS (consultato dicembre 2026): <a href="https://www.ti.ch" target="_blank" rel="noopener noreferrer">https://www.ti.ch</a>
+</li>
+<li><strong>Canton Berna — WPGL (Personalamt / BKD)</strong> — <em>Gehaltsklassentabellen Lehrpersonen</em> (tabelle 2026 e rinvio tabelle ab 01.01.2027), LAG/LAV Allegato 1 (<em>Gehaltsklasse 7 — Primarstufe</em>) e sistema <em>Vorstufen/Gehaltsstufen</em> (consultato dicembre 2026): <a href="https://wpgl.be.ch/de/start/gehalt/gehaltsklassentabellen.html" target="_blank" rel="noopener noreferrer">https://wpgl.be.ch/de/start/gehalt/gehaltsklassentabellen.html</a> | <a href="https://www.be.ch" target="_blank" rel="noopener noreferrer">https://www.be.ch</a>
+</li>
+<li><strong>Fonti sindacali / cronaca istituzionale di riscontro</strong> (solo per contesto decisioni carovita 2027 TI/BE e indennità di funzione BE; consultate dicembre 2026): VPOD Ticino, OCST, MoneyMag/RSI (carovita TI dicembre 2026: +0.5%), VPOD Bern / Bildung Bern / Nau.ch (misure salariali BE 2026 e 2027: +0.4% carovita + 1.3% misure individuali; riforma supplenze da 2 settimane).
+</li>
+</ul>
+    </article>
+  </main>
+  <footer class="doc-footer">
+    <span>Convertito da <a href="../../paths/insegnante-scuola-elementare-ticino.md">paths/insegnante-scuola-elementare-ticino.md</a></span>
+    <span>Ultimo aggiornamento: 29 dicembre 2026</span>
+  </footer>
+</body>
+</html>

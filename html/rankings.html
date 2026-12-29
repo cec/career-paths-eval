@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catalogo Consolidato dei Ranking Utilizzati — Ricerca Universitaria 2027</title>
+  <style>
+:root {
+  --bg: #f6f8fb;
+  --surface: #ffffff;
+  --surface-alt: #f0f4f9;
+  --text: #1b2430;
+  --muted: #526071;
+  --border: #d8e0ea;
+  --accent: #1d4f91;
+  --accent-soft: #e8f0fb;
+  --code-bg: #eef2f7;
+  --quote-bg: #f2f6fc;
+  --shadow: 0 2px 10px rgba(20, 35, 60, 0.06);
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(29, 79, 145, 0.28);
+}
+
+a:hover {
+  border-bottom-color: var(--accent);
+  background: rgba(29, 79, 145, 0.05);
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 1px 4px rgba(15, 25, 45, 0.04);
+}
+
+.topbar-inner {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 0.65rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.6rem;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--text);
+  margin-right: 0.85rem;
+  border: none;
+  letter-spacing: -0.01em;
+}
+
+.brand:hover { background: none; color: var(--accent); }
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.nav-links a {
+  border: none;
+  padding: 0.32rem 0.7rem;
+  border-radius: 6px;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--muted);
+  transition: background 0.15s, color 0.15s;
+}
+
+.nav-links a:hover {
+  background: var(--surface-alt);
+  color: var(--text);
+}
+
+.nav-links a.active {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.container {
+  max-width: 1220px;
+  margin: 1.75rem auto 3.5rem;
+  padding: 0 1.25rem;
+}
+
+article.doc {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 2.25rem 2.5rem;
+  box-shadow: var(--shadow);
+}
+
+h1 {
+  font-size: 1.95rem;
+  line-height: 1.25;
+  margin: 0 0 1rem;
+  color: #0f2138;
+  letter-spacing: -0.02em;
+  border-bottom: 2px solid var(--accent-soft);
+  padding-bottom: 0.65rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+  line-height: 1.3;
+  margin: 2.25rem 0 0.85rem;
+  color: #14335c;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: 4.5rem;
+}
+
+h3 {
+  font-size: 1.12rem;
+  line-height: 1.35;
+  margin: 1.65rem 0 0.6rem;
+  color: #1b2f4a;
+  scroll-margin-top: 4.5rem;
+}
+
+h4 {
+  font-size: 1rem;
+  margin: 1.25rem 0 0.45rem;
+  color: var(--muted);
+  scroll-margin-top: 4.5rem;
+}
+
+p {
+  margin: 0.65rem 0;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 1.85rem 0;
+}
+
+ul, ol {
+  margin: 0.55rem 0 0.85rem;
+  padding-left: 1.5rem;
+}
+
+li {
+  margin: 0.3rem 0;
+}
+
+li > ul, li > ol {
+  margin: 0.25rem 0 0.35rem;
+}
+
+blockquote {
+  margin: 1rem 0 1.2rem;
+  padding: 0.85rem 1.15rem;
+  background: var(--quote-bg);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 8px 8px 0;
+  color: #243447;
+  font-size: 0.95rem;
+}
+
+blockquote p {
+  margin: 0.3rem 0;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.87em;
+  background: var(--code-bg);
+  color: #1a3250;
+  padding: 0.12em 0.38em;
+  border-radius: 4px;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1rem 0 1.4rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  background: var(--surface);
+}
+
+thead th {
+  background: var(--surface-alt);
+  color: #132d50;
+  font-weight: 600;
+  text-align: left;
+  padding: 0.7rem 0.85rem;
+  border-bottom: 2px solid var(--border);
+  vertical-align: bottom;
+}
+
+tbody td {
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid #e6ecf3;
+  vertical-align: top;
+}
+
+tbody tr:nth-child(even) {
+  background: #fafbfd;
+}
+
+tbody tr:hover {
+  background: #f1f5fb;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+details.toc {
+  margin: 1.1rem 0 1.75rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.65rem 1rem;
+}
+
+details.toc summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: #14335c;
+  user-select: none;
+}
+
+details.toc ul {
+  margin: 0.6rem 0 0.2rem;
+  padding-left: 1.25rem;
+  font-size: 0.9rem;
+}
+
+details.toc li {
+  margin: 0.2rem 0;
+}
+
+details.toc li.toc-h3 {
+  margin-left: 1.1rem;
+  font-size: 0.86rem;
+}
+
+details.toc a {
+  border: none;
+  color: var(--muted);
+}
+
+details.toc a:hover {
+  color: var(--accent);
+  background: none;
+  text-decoration: underline;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.25rem 1.35rem;
+  box-shadow: var(--shadow);
+  transition: transform 0.12s, border-color 0.15s;
+  color: var(--text);
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  background: var(--surface);
+}
+
+.card h3 {
+  margin: 0 0 0.45rem;
+  color: var(--accent);
+  font-size: 1.12rem;
+}
+
+.card p {
+  margin: 0 0 0.85rem;
+  color: var(--muted);
+  font-size: 0.92rem;
+  flex: 1;
+}
+
+.card .badge {
+  align-self: flex-start;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent);
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+}
+
+.meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.75rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  margin: 1.25rem 0;
+  font-size: 0.9rem;
+}
+
+.meta-item strong {
+  display: block;
+  color: #14335c;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.15rem;
+}
+
+footer.doc-footer {
+  max-width: 1220px;
+  margin: 1.5rem auto 2.5rem;
+  padding: 0 1.25rem;
+  font-size: 0.83rem;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  article.doc { padding: 1.35rem 1.15rem; }
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.22rem; }
+  table { font-size: 0.82rem; }
+  thead th, tbody td { padding: 0.5rem 0.6rem; }
+}
+
+@media print {
+  body { background: #ffffff; font-size: 10pt; }
+  .topbar, details.toc { display: none !important; }
+  .container { max-width: none; margin: 0; padding: 0; }
+  article.doc { border: none; box-shadow: none; padding: 0; }
+  .table-wrap { overflow: visible; border: none; }
+  table { font-size: 8.5pt; }
+  a { color: #000000; border: none; }
+  h2, h3 { page-break-after: avoid; }
+  tr { page-break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+  <nav class="topbar"><div class="topbar-inner"><a class="brand" href="index.html">Ricerca Universitaria 2027</a><div class="nav-links"><a href="index.html" class="">Indice</a><a href="shortlist.html">Shortlist</a><a href="ritorno-economico.html">Ritorno economico</a><a href="paths/psicologia-neuropsicologia.html">Psicologia</a><a href="paths/diritto.html">Diritto</a><a href="paths/medicina-neuropsicologia.html">Medicina</a><a href="paths/insegnante-scuola-elementare-ticino.html">DFA Locarno</a><a href="paths/farmacia.html">Farmacia</a><a href="rankings.html" class="active">Ranking</a></div></div></nav>
+  <main class="container">
+    <article class="doc">
+      <h1 id="catalogo-consolidato-dei-ranking-utilizzati">Catalogo Consolidato dei Ranking Utilizzati</h1>
+
+<details class="toc">
+<summary>Indice della pagina</summary>
+<ul>
+<li><a href="#1-ranking-per-materia-primari">1. Ranking per materia (primari)</a></li>
+<li><a href="#2-ranking-generali-solo-contesto-istituzionale">2. Ranking generali (solo contesto istituzionale)</a></li>
+<li><a href="#3-osservazioni-trasversali-sulla-metodologia">3. Osservazioni trasversali sulla metodologia</a></li>
+</ul>
+</details>
+
+<blockquote>
+<p><strong>Ultimo aggiornamento:</strong> 29 dicembre 2026<br><strong>Ambito di applicazione:</strong> utilizzato per i <strong>4 percorsi che richiedono la scelta dell'ateneo</strong>:</p>
+
+<ol>
+<li><a href="paths/psicologia-neuropsicologia.html">Psicologia (con Master in Neuropsicologia)</a>
+</li>
+<li><a href="paths/diritto.html">Diritto</a>
+</li>
+<li><a href="paths/medicina-neuropsicologia.html">Medicina con Master in Neuropsicologia</a>
+</li>
+<li><a href="paths/farmacia.html">Farmacia (Farmacista)</a>
+</li>
+</ol>
+
+<p><em>Escluso per scelta progettuale:</em> <a href="paths/insegnante-scuola-elementare-ticino.html">Insegnante di scuola elementare in Ticino (DFA/ASP SUPSI di Locarno)</a>, in quanto l'istituto è già definito.</p>
+</blockquote>
+
+<hr>
+
+<h2 id="1-ranking-per-materia-primari">1. Ranking per materia (primari)</h2>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Sistema di ranking</th><th>Edizione / Anno</th><th>Percorso e categoria esatta valutata</th><th>Nota metodologica sintetica (pesi e criteri)</th><th>Avvertenze e limiti d'uso</th><th>URL fonte ufficiale</th></tr></thead>
+<tbody>
+<tr><td><strong>QS World University Rankings by Subject</strong></td><td><strong>2026</strong></td><td><strong>Psicologia:</strong> <em>Psychology</em></td><td>Academic Reputation (40%), Employer Reputation (20%), Citations per Paper (15%), H-index (15%), International Research Network / IRN (10%). Dati bibliometrici Scopus.</td><td>Categoria più ampia della sola neuropsicologia clinica; non misura l'accesso ai tirocini clinici o alla formazione post-laurea FSP.</td><td><a href="https://www.topuniversities.com/university-subject-rankings/psychology" target="_blank" rel="noopener noreferrer">topuniversities.com/psychology</a></td></tr>
+<tr><td><strong>QS World University Rankings by Subject</strong></td><td><strong>2026</strong></td><td><strong>Diritto:</strong> <em>Law &amp; Legal Studies</em></td><td>Academic Reputation (50%), Employer Reputation (30%), H-index (15%), Citations per Paper Scopus (5%).</td><td>Forte peso alla reputazione internazionale (80%); non riflette l'abilitazione nazionale al brevetto d'avvocato in Svizzera.</td><td><a href="https://www.topuniversities.com/university-subject-rankings/law-legal-studies" target="_blank" rel="noopener noreferrer">topuniversities.com/law-legal-studies</a></td></tr>
+<tr><td><strong>QS World University Rankings by Subject</strong></td><td><strong>2026</strong></td><td><strong>Medicina:</strong> <em>Medicine</em> <em>(area Life Sciences &amp; Medicine)</em></td><td>Academic Reputation (40%), Citations per Paper (20%), H-index (20%), Employer Reputation (10%), International Research Network (10%). Dati Scopus.</td><td>Misura ricerca e reputazione accademica in medicina; non distingue le opportunità di specializzazione in neuropsicologia/neurologia né la struttura d'accesso (EMS/IMAT).</td><td><a href="https://www.topuniversities.com/university-rankings/world-university-rankings/medicine" target="_blank" rel="noopener noreferrer">topuniversities.com/medicine</a> · <a href="https://www.topuniversities.com/world-university-rankings/by-subject-methodology" target="_blank" rel="noopener noreferrer">Metodologia</a></td></tr>
+<tr><td><strong>QS World University Rankings by Subject</strong></td><td><strong>2026</strong></td><td><strong>Farmacia:</strong> <em>Pharmacy &amp; Pharmacology</em></td><td>5 indicatori (Scopus): Academic Reputation (40%), Employer Reputation (10%) e restante 50% ripartito tra Citations per Paper, H-index e IRN <em>(pesi esatti individuali dei 3 indicatori bibliometrici <code>N/D</code> nelle fonti aperte)</em>.</td><td>Combina Farmacia e Farmacologia (inclusa ricerca sperimentale/industriale); non valuta specificamente l'accesso all'esame federale o al titolo FPH.</td><td><a href="https://www.topuniversities.com/university-subject-rankings/pharmacy-pharmacology" target="_blank" rel="noopener noreferrer">topuniversities.com/pharmacy-pharmacology</a> · <a href="https://www.topuniversities.com/world-university-rankings/by-subject-methodology" target="_blank" rel="noopener noreferrer">Metodologia</a></td></tr>
+<tr><td><strong>Times Higher Education (THE) World University Rankings by Subject</strong></td><td><strong>2026</strong></td><td><strong>Psicologia:</strong> <em>Psychology</em></td><td>18 indicatori su 5 pilastri: <em>Research Quality</em> (~30–35,2%), <em>Teaching</em> (~26,8%), <em>Research Environment</em> (~26,5%), <em>International Outlook</em> (~7,5%), <em>Industry</em> (~4,0%). Soglia: ≥150 pubblicazioni/5 anni e ≥20 docenti (o 1% staff). 694 atenei valutati.</td><td>Include sottodiscipline eterogenee (clinica, educativa, sportiva, organizzativa, animale), risultando più ampia della neuropsicologia clinica.</td><td><a href="https://www.timeshighereducation.com/world-university-rankings/2026/subject-ranking/psychology" target="_blank" rel="noopener noreferrer">timeshighereducation.com/psychology</a></td></tr>
+<tr><td><strong>Times Higher Education (THE) World University Rankings by Subject</strong></td><td><strong>2026</strong></td><td><strong>Diritto:</strong> <em>Law</em></td><td>18 indicatori sui 5 pilastri THE, ricalibrati per il diritto con peso ridotto delle citazioni (<strong>12,4%</strong>). Soglia: ≥100 pubblicazioni/5 anni e ≥1% (o ≥20 FTE) docenti nel settore.</td><td>Meno penalizzante sulle monografie rispetto ai ranking puramente citazionali, ma favorisce comunque la visibilità internazionale anglofona.</td><td><a href="https://www.timeshighereducation.com/world-university-rankings/2026/subject-ranking/law" target="_blank" rel="noopener noreferrer">timeshighereducation.com/law</a></td></tr>
+<tr><td><strong>Times Higher Education (THE) World University Rankings by Subject</strong></td><td><strong>2026</strong></td><td><strong>Medicina:</strong> <em>Medical and Health</em> <em>(ex "Clinical and Health")</em><br><strong>Farmacia <em>(solo contesto)</em>:</strong> <em>Medical and Health</em> e <em>Life Sciences</em></td><td>18 indicatori su 5 pilastri ricalibrati: <em>Research Quality</em> (35,2%), <em>Teaching</em> (26,8%), <em>Research Environment</em> (26,5%), <em>International Outlook</em> (7,5%), <em>Industry</em> (4,0%). Soglia: ≥500 pubblicazioni Scopus 2020–2024; &gt;1.230 atenei.</td><td><strong>THE non pubblica una categoria dedicata esclusivamente a Farmacia.</strong> Dati puntuali per singolo ateneo non sempre estratti nelle fonti aperte; riportati solo ove verificati.</td><td><a href="https://www.timeshighereducation.com/world-university-rankings/by-subject/2026/medical-and-health" target="_blank" rel="noopener noreferrer">Medical and Health</a> · <a href="https://www.timeshighereducation.com/world-university-rankings/by-subject/2026/life-sciences" target="_blank" rel="noopener noreferrer">Life Sciences</a></td></tr>
+<tr><td><strong>ShanghaiRanking Global Ranking of Academic Subjects (GRAS)</strong></td><td><strong>2025 / 2026</strong> <em>(ed. 2026 pubbl. 15 set. 2026, dati 2021–2025)</em></td><td><strong>Psicologia:</strong> <em>Psychology</em> (ed. 2025 verificata)<br><strong>Diritto:</strong> <em>Law</em> (ed. 2025/2026)<br><strong>Medicina:</strong> <em>Clinical Medicine</em> (ed. 2026)<br><strong>Farmacia:</strong> <em>Pharmacy &amp; Pharmaceutical Sciences</em> (ed. 2026)</td><td>9 indicatori oggettivi in 5 categorie (Web of Science/InCites): <em>World-Class Faculty</em>, <em>World-Class Research Output</em>, <em>High-Quality Research</em> (riviste Q1 / top), <em>Research Impact</em> (CNCI), <em>International Collaboration</em>. Soglia tipica: 100 pubblicazioni/5 anni.</td><td>Puramente bibliometrico: <strong>penalizza strutturalmente</strong> atenei piccoli (es. UNIFR, UNINE) e facoltà di <em>civil law</em> non anglofone. Per Farmacia segnalata una discrepanza Utrecht (<code>#12</code> vs <code>#25</code>) e alcune fasce da aggregatore secondario (<code>*</code> in <code>farmacia.md</code>).</td><td><a href="https://www.shanghairanking.com/rankings/gras/2026" target="_blank" rel="noopener noreferrer">shanghairanking.com/rankings/gras/2026</a> · <a href="https://www.shanghairanking.com/rankings/gras/2025" target="_blank" rel="noopener noreferrer">Edizione 2025</a></td></tr>
+<tr><td><strong>U.S. News Best Global Universities</strong> <em>(solo contesto complementare)</em></td><td><strong>2025 / 2026</strong></td><td><strong>Psicologia:</strong> <em>Neuroscience and Behavior</em></td><td>Indicatori Clarivate (<em>Web of Science/InCites</em>): reputazione globale/regionale, volume pubblicazioni, citazioni normalizzate, quota paper top 10% e top 1%, collaborazione internazionale.</td><td><strong>Non usata per ordinare la tabella principale.</strong> Categoria focalizzata su neurobiologia/neuroingegneria/ricerca sperimentale, distinta dalla neuropsicologia clinica abilitante.</td><td><a href="https://www.usnews.com/education/best-global-universities" target="_blank" rel="noopener noreferrer">usnews.com/education/best-global-universities</a></td></tr>
+<tr><td><strong>Classifica CENSIS Università Italiane</strong> <em>(solo contesto nazionale Italia)</em></td><td><strong>2026 / 2027</strong></td><td><strong>Farmacia:</strong> <em>Farmacia e Farmacia industriale</em> (LM-13)</td><td>Progressione di carriera degli studenti e rapporti internazionali.</td><td>Aggrega <em>Farmacia</em> e <em>CTF</em> (non distingue il riconoscimento MEBEKO); usata solo come contesto nazionale italiano per <code>farmacia.md</code>.</td><td><a href="https://www.uniroma2.it" target="_blank" rel="noopener noreferrer">uniroma2.it</a> · <a href="https://www.farmacista33.it" target="_blank" rel="noopener noreferrer">farmacista33.it</a></td></tr>
+</tbody>
+</table>
+</div>
+
+<hr>
+
+<h2 id="2-ranking-generali-solo-contesto-istituzionale">2. Ranking generali (solo contesto istituzionale)</h2>
+
+<div class="table-wrap">
+<table>
+<thead><tr><th>Sistema di ranking</th><th>Edizione / Anno</th><th>Nota d'uso</th><th>URL fonte ufficiale</th></tr></thead>
+<tbody>
+<tr><td><strong>QS World University Rankings (generale)</strong></td><td><strong>2027</strong> <em>(pubblicato giu. 2026)</em> / <strong>2026</strong></td><td>Contesto trasversale d'ateneo. <em>Nota di coerenza:</em> nei singoli report sono esplicitamente indicate le edizioni citate (<code>diritto.md</code> e <code>farmacia.md</code> usano QS WUR 2027; <code>medicina</code> e <code>psicologia</code> includono riferimenti QS WUR 2026 e/o 2027 ove riportati dalle fonti — valori tipici QS WUR 2027: UNIGE <code>#168</code>, Bologna <code>#123</code>, Padova <code>#204</code>, Milano <code>#270</code>, Sapienza <code>=111</code>, TCD <code>75</code>).</td><td><a href="https://www.topuniversities.com/world-university-rankings" target="_blank" rel="noopener noreferrer">topuniversities.com/world-university-rankings</a></td></tr>
+<tr><td><strong>THE World University Rankings (generale)</strong></td><td><strong>2026</strong></td><td>Contesto istituzionale complessivo sui 5 pilastri THE.</td><td><a href="https://www.timeshighereducation.com" target="_blank" rel="noopener noreferrer">timeshighereducation.com</a></td></tr>
+<tr><td><strong>ShanghaiRanking ARWU (generale)</strong></td><td><strong>2026</strong></td><td>Contesto di ricerca pura (premi Nobel/Fields, <em>Highly Cited Researchers</em>, <em>Nature/Science</em>).</td><td><a href="https://www.shanghairanking.com" target="_blank" rel="noopener noreferrer">shanghairanking.com</a></td></tr>
+<tr><td><strong>Aggregatore svizzero (<code>universityrankings.ch</code>)</strong></td><td><strong>2026</strong></td><td>Riscontro rapido e confronto trasversale per gli atenei svizzeri (QS, THE, ARWU).</td><td><a href="https://www.universityrankings.ch" target="_blank" rel="noopener noreferrer">universityrankings.ch</a></td></tr>
+</tbody>
+</table>
+</div>
+
+<hr>
+
+<h2 id="3-osservazioni-trasversali-sulla-metodologia">3. Osservazioni trasversali sulla metodologia</h2>
+
+<ol>
+<li><strong>Divergenze tra ranking reputazionali e bibliometrici:</strong>
+
+<ul>
+<li><strong>Diritto:</strong> <em>Paris 1 Panthéon-Sorbonne</em> (QS Law <code>#19</code> vs QS WUR 2027 <code>=246</code>) e <em>Bocconi</em> (QS Law <code>#54</code> vs GRAS Law <code>151–200</code>) evidenziano quanto l'80% reputazionale di QS favorisca i grandi marchi internazionali rispetto ai criteri bibliometrici di Shanghai GRAS.
+</li>
+<li><strong>Psicologia:</strong> gli atenei olandesi e belgi (<em>UvA</em>, <em>KU Leuven</em>, <em>Maastricht</em>) dominano i ranking europei per ricerca in inglese, ma occorre verificare con cura la <strong>lingua del Bachelor</strong> (disattivazione della track EN a <em>UvA</em>, solo NL al Bachelor a <em>KU Leuven</em>).
+</li>
+<li><strong>Medicina e Farmacia:</strong> la posizione in classifica misura soprattutto ricerca biomedica, farmacologica e ospedaliera; per uno studente svizzero/italofono i fattori decisivi restano il <strong>riconoscimento diretto MEBEKO</strong> (es. <em>Farmacia</em> LM-13 vs limiti di <em>CTF</em>), la <strong>lingua</strong> e la <strong>modalità d'accesso</strong> (EMS / concorso 1° anno / Semestre Aperto / IMAT / TOLC-F / CEnT-S).
+</li>
+</ul></li>
+<li><strong>Limiti comuni a tutti i ranking:</strong> nessuno dei ranking globali misura la <strong>qualità della preparazione agli esami abilitanti nazionali</strong> (brevetto d'avvocato TI/BE, esame federale di medicina/farmacia, titolo federale di neuropsicologo/a FSP o farmacista specialista FPH) né l'<strong>efficacia dei tirocini clinici locali</strong>.
+</li>
+<li><strong>Dati mancanti (<code>N/D</code>):</strong> i ranking non pubblicano posizioni esatte per gli atenei fuori dalle fasce rese pubbliche o per istituzioni piccole/specialistiche (es. <em>UNIFR</em>, <em>UNINE</em>, <em>Bocconi</em> e <em>HSG</em> nei ranking generali). In tutto il progetto tali casi sono marcati come <code>N/D</code> anziché essere estrapolati.
+</li>
+</ol>
+    </article>
+  </main>
+  <footer class="doc-footer">
+    <span>Convertito da <a href="../rankings.md">rankings.md</a></span>
+    <span>Ultimo aggiornamento: 29 dicembre 2026</span>
+  </footer>
+</body>
+</html>

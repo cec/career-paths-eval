@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ritorno Economico (Anni 1–18) — Ricerca Universitaria 2027</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --surface: #ffffff;
+      --surface-alt: #f0f4f9;
+      --text: #1b2430;
+      --muted: #526071;
+      --border: #d8e0ea;
+      --accent: #1d4f91;
+      --accent-soft: #e8f0fb;
+      --shadow: 0 2px 10px rgba(20, 35, 60, 0.06);
+    }
+    * { box-sizing: border-box; }
+    html { font-size: 16px; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.55;
+    }
+    a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(29,79,145,0.28); }
+    a:hover { border-bottom-color: var(--accent); }
+    .topbar {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255,255,255,0.96); backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border); box-shadow: 0 1px 4px rgba(15,25,45,0.04);
+    }
+    .topbar-inner {
+      max-width: 1280px; margin: 0 auto; padding: 0.65rem 1.25rem;
+      display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.6rem;
+    }
+    .brand { font-weight: 700; font-size: 0.95rem; color: var(--text); margin-right: 0.85rem; border: none; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+    .nav-links a {
+      border: none; padding: 0.32rem 0.68rem; border-radius: 6px;
+      font-size: 0.86rem; font-weight: 500; color: var(--muted);
+    }
+    .nav-links a:hover { background: var(--surface-alt); color: var(--text); }
+    .nav-links a.active { background: var(--accent); color: #ffffff; }
+    .container { max-width: 1280px; margin: 1.75rem auto 3.5rem; padding: 0 1.25rem; }
+    .doc {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+      padding: 2rem 2.25rem; box-shadow: var(--shadow);
+    }
+    h1 {
+      font-size: 1.9rem; margin: 0 0 0.6rem; color: #0f2138;
+      border-bottom: 2px solid var(--accent-soft); padding-bottom: 0.55rem;
+    }
+    h2 {
+      font-size: 1.32rem; margin: 2rem 0 0.75rem; color: #14335c;
+      border-bottom: 1px solid var(--border); padding-bottom: 0.3rem;
+    }
+    .subtitle { color: var(--muted); margin: 0.25rem 0 1.25rem; font-size: 0.96rem; }
+    .controls {
+      display: flex; flex-wrap: wrap; gap: 0.85rem 1.25rem; align-items: center;
+      background: var(--surface-alt); border: 1px solid var(--border);
+      border-radius: 10px; padding: 0.85rem 1rem; margin-bottom: 1rem;
+    }
+    .ctrl-group { display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap; }
+    .ctrl-label { font-size: 0.8rem; font-weight: 700; color: #14335c; text-transform: uppercase; letter-spacing: 0.03em; margin-right: 0.15rem; }
+    .seg-btn {
+      border: 1px solid var(--border); background: #fff; color: var(--muted);
+      padding: 0.36rem 0.75rem; border-radius: 6px; font-size: 0.84rem; font-weight: 600;
+      cursor: pointer; transition: all 0.12s;
+    }
+    .seg-btn:hover { border-color: var(--accent); color: var(--text); }
+    .seg-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .series-bar {
+      display: flex; flex-wrap: wrap; gap: 0.45rem 0.8rem;
+      margin: 0.5rem 0 1.25rem; padding: 0.7rem 0.9rem;
+      background: #fafbfd; border: 1px solid var(--border); border-radius: 8px;
+    }
+    .series-chip {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      font-size: 0.84rem; cursor: pointer; user-select: none; color: var(--text);
+      padding: 0.2rem 0.45rem; border-radius: 6px;
+    }
+    .series-chip:hover { background: var(--surface-alt); }
+    .swatch { width: 16px; height: 4px; border-radius: 2px; display: inline-block; }
+    .charts-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+    .charts-grid.split { grid-template-columns: repeat(auto-fit, minmax(520px, 1fr)); }
+    .chart-card {
+      position: relative; background: #fff; border: 1px solid var(--border);
+      border-radius: 10px; padding: 0.9rem 0.9rem 0.6rem;
+    }
+    .chart-title { font-size: 1rem; font-weight: 700; color: #0f2138; margin: 0 0 0.35rem 0.35rem; }
+    .chart-svg { width: 100%; height: auto; display: block; }
+    .tooltip {
+      position: fixed; pointer-events: none; z-index: 999; display: none;
+      background: rgba(15, 33, 56, 0.96); color: #fff; border-radius: 8px;
+      padding: 0.65rem 0.85rem; font-size: 0.8rem; line-height: 1.4;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.22); max-width: 340px;
+    }
+    .tooltip-hdr { font-weight: 700; border-bottom: 1px solid rgba(255,255,255,0.2); padding-bottom: 0.25rem; margin-bottom: 0.35rem; }
+    .tooltip-row { display: flex; justify-content: space-between; gap: 0.75rem; align-items: baseline; padding: 0.1rem 0; }
+    .tooltip-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 0.35rem; }
+    .badge-proj { font-size: 0.68rem; background: rgba(255,255,255,0.16); padding: 0.05rem 0.3rem; border-radius: 3px; margin-left: 0.25rem; }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 8px; margin: 0.85rem 0 1.25rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th, td { padding: 0.58rem 0.72rem; border-bottom: 1px solid #e6ecf3; vertical-align: top; }
+    thead th { background: var(--surface-alt); color: #132d50; font-weight: 600; border-bottom: 2px solid var(--border); }
+    tbody tr:nth-child(even) { background: #fafbfd; }
+    tbody tr:hover { background: #f1f5fb; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .tag-est { font-size: 0.72rem; color: #7c5c10; background: #fef3c7; padding: 0.05rem 0.32rem; border-radius: 4px; margin-left: 0.2rem; }
+    blockquote {
+      margin: 1rem 0; padding: 0.85rem 1.15rem; background: #f2f6fc;
+      border-left: 4px solid var(--accent); border-radius: 0 8px 8px 0; font-size: 0.92rem;
+    }
+    footer.doc-footer {
+      max-width: 1280px; margin: 1.5rem auto 2.5rem; padding: 0 1.25rem;
+      font-size: 0.83rem; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem;
+    }
+    @media (max-width: 768px) {
+      .doc { padding: 1.25rem 1rem; }
+      .charts-grid.split { grid-template-columns: 1fr; }
+    }
+    @media print {
+      .topbar, .controls, .series-bar, .tooltip { display: none !important; }
+      body { background: #fff; }
+      .doc { border: none; box-shadow: none; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="topbar"><div class="topbar-inner"><a class="brand" href="index.html">Ricerca Universitaria 2027</a><div class="nav-links"><a href="index.html">Indice</a><a href="shortlist.html">Shortlist</a><a href="ritorno-economico.html" class="active">Ritorno economico</a><a href="paths/psicologia-neuropsicologia.html">Psicologia</a><a href="paths/diritto.html">Diritto</a><a href="paths/medicina-neuropsicologia.html">Medicina</a><a href="paths/insegnante-scuola-elementare-ticino.html">DFA Locarno</a><a href="paths/farmacia.html">Farmacia</a><a href="rankings.html">Ranking</a></div></div></nav>
+  <main class="container">
+    <article class="doc">
+      <h1>Ritorno economico complessivo (Anni 1–18)</h1>
+      <p class="subtitle">Confronto interattivo in <strong>CHF lordi reali (base 2026, 100% FTE)</strong> dall'inizio degli studi (<strong>Anno 1 = 2027/28</strong>) fino al <strong>6° anno compreso dopo la formazione più lunga</strong> (<strong>Anno 18 = 2044/45</strong>: Medicina 6a laurea + 6a FMH + 6a post-FMH).</p>
+
+      <div class="controls">
+        <div class="ctrl-group" id="ctrl-canton">
+          <span class="ctrl-label">Cantone</span>
+          <button class="seg-btn active" data-val="ti">Canton Ticino</button>
+          <button class="seg-btn" data-val="be">Canton Berna</button>
+          <button class="seg-btn" data-val="both">Affiancati (TI vs BE)</button>
+        </div>
+        <div class="ctrl-group" id="ctrl-metric">
+          <span class="ctrl-label">Metrica</span>
+          <button class="seg-btn active" data-val="cum">Guadagno cumulato</button>
+          <button class="seg-btn" data-val="sal">Stipendio annuo</button>
+        </div>
+        <div class="ctrl-group" id="ctrl-horizon">
+          <span class="ctrl-label">Orizzonte</span>
+          <button class="seg-btn active" data-val="18">18 anni (6°a post-FMH)</button>
+          <button class="seg-btn" data-val="12">12 anni (6°a post-laurea)</button>
+        </div>
+      </div>
+
+      <div class="series-bar" id="series-bar"></div>
+      <div class="charts-grid" id="charts-grid"></div>
+
+      <h2>Classifica dinamica sull'orizzonte selezionato</h2>
+      <div class="table-wrap"><table id="kpi-table"></table></div>
+
+      <h2>Dettaglio anno per anno (CHF lordi reali base 2026)</h2>
+      <div class="table-wrap"><table id="detail-table"></table></div>
+
+      <blockquote>
+        <p><strong>Nota metodologica:</strong> i valori privi di etichetta <span class="tag-est">stima</span> coincidono con gli scatti/fasce ufficiali documentati nei 5 report di percorso (es. <strong>Medicina EOC Ticino</strong> è verificata al franco per tutti e 12 gli anni di lavoro). Per l'<strong>Insegnante SE (DFA Locarno)</strong> è ipotizzato <strong>1 scatto salariale ogni 2 anni</strong> (anziché annuale) sia in Ticino sia a Berna. I valori <span class="tag-est">stima</span> sono proiezioni prudenti ancorate ai tetti contrattuali pubblicati. <strong>Esclusi:</strong> tasse universitarie, costi di perfezionamento FSP (~CHF 44k), imposte/netto fiscale, turni/picchetti medici, possibili impieghi parziali iniziali del DFA in Ticino e tirocinio CH retribuito al 5° anno del Master in Farmacia. Nessuna inflazione applicata (CHF reali 2026).</p>
+      </blockquote>
+    </article>
+  </main>
+  <footer class="doc-footer">
+    <span>Sorgente dati: <a href="../ritorno-economico.md">ritorno-economico.md</a> · SVG statici: <a href="../charts/ritorno-economico-ticino.svg">Ticino</a> · <a href="../charts/ritorno-economico-berna.svg">Berna</a></span>
+    <span>Ultimo aggiornamento: 29 dicembre 2026</span>
+  </footer>
+  <div class="tooltip" id="tooltip"></div>
+
+  <script>
+  const TRACKS = [{"id": "medicina", "label": "Medicina → FMH (Capoclinica / Oberarzt)", "short": "Medicina FMH", "color": "#b91c1c", "dash": "", "study_years": 6, "training_years": 6, "note": "6a laurea + 6a Assistente FMH + 6a post-FMH (escl. turni e picchetti)", "ti": [{"sal": 0, "phase": "Studio (Medicina)", "ver": true}, {"sal": 0, "phase": "Studio (Medicina)", "ver": true}, {"sal": 0, "phase": "Studio (Medicina)", "ver": true}, {"sal": 0, "phase": "Studio (Medicina)", "ver": true}, {"sal": 0, "phase": "Studio (Medicina)", "ver": true}, {"sal": 0, "phase": "Studio (Medicina)", "ver": true}, {"sal": 86697, "phase": "Assistente FMH A1 (EOC 01.01)", "ver": true}, {"sal": 94952, "phase": "Assistente FMH A2 (EOC 01.02)", "ver": true}, {"sal": 103259, "phase": "Assistente FMH A3 (EOC 01.03)", "ver": true}, {"sal": 111514, "phase": "Assistente FMH A4 (EOC 01.04)", "ver": true}, {"sal": 119795, "phase": "Assistente FMH A5 (EOC 01.05)", "ver": true}, {"sal": 128050, "phase": "Assistente FMH A6 (EOC 01.06)", "ver": true}, {"sal": 139932, "phase": "Capoclinica post-FMH A1 (EOC 01.01)", "ver": true}, {"sal": 145509, "phase": "Capoclinica post-FMH A2 (EOC 01.02)", "ver": true}, {"sal": 151060, "phase": "Capoclinica post-FMH A3 (EOC 01.03)", "ver": true}, {"sal": 156611, "phase": "Capoclinica post-FMH A4 (EOC 01.04)", "ver": true}, {"sal": 162175, "phase": "Capoclinica post-FMH A5 (EOC 01.05)", "ver": true}, {"sal": 167752, "phase": "Capoclinica post-FMH A6 (EOC 01.06)", "ver": true}], "be": [{"sal": 0, "phase": "Studio (Medicina)", "ver": true}, {"sal": 0, "phase": "Studio (Medicina)", "ver": true}, {"sal": 0, "phase": "Studio (Medicina)", "ver": true}, {"sal": 0, "phase": "Studio (Medicina)", "ver": true}, {"sal": 0, "phase": "Studio (Medicina)", "ver": true}, {"sal": 0, "phase": "Studio (Medicina)", "ver": true}, {"sal": 94557, "phase": "Assistente FMH A1 (Insel GAV)", "ver": true}, {"sal": 97374, "phase": "Assistente FMH A2 (Insel GAV)", "ver": true}, {"sal": 100191, "phase": "Assistente FMH A3 (Insel GAV)", "ver": true}, {"sal": 103008, "phase": "Assistente FMH A4 (Insel GAV)", "ver": true}, {"sal": 105825, "phase": "Assistente FMH A5 (Insel GAV)", "ver": true}, {"sal": 108643, "phase": "Assistente FMH A6 (Insel GAV)", "ver": true}, {"sal": 124595, "phase": "Oberarzt post-FMH A1 (rif. VSAO)", "ver": true}, {"sal": 130000, "phase": "Oberarzt post-FMH A2 (LB 24–25)", "ver": false}, {"sal": 135500, "phase": "Oberarzt post-FMH A3 (LB 24–25)", "ver": false}, {"sal": 141000, "phase": "Oberarzt post-FMH A4 (LB 24–25)", "ver": false}, {"sal": 146500, "phase": "Oberarzt post-FMH A5 (LB 24–25)", "ver": false}, {"sal": 152000, "phase": "Oberarzt post-FMH A6 (LB 24–25)", "ver": false}], "ti_cum": [0, 0, 0, 0, 0, 0, 86697, 181649, 284908, 396422, 516217, 644267, 784199, 929708, 1080768, 1237379, 1399554, 1567306], "be_cum": [0, 0, 0, 0, 0, 0, 94557, 191931, 292122, 395130, 500955, 609598, 734193, 864193, 999693, 1140693, 1287193, 1439193]}, {"id": "psicologia", "label": "Psicologia → Neuropsicologia FSP", "short": "Psicologia FSP", "color": "#7c3aed", "dash": "", "study_years": 5, "training_years": 5, "note": "5a BSc+MSc + 5a formazione FSP + 8a specialista (escl. ~CHF 44k costi corso FSP)", "ti": [{"sal": 0, "phase": "Studio (BSc+MSc Psicologia)", "ver": true}, {"sal": 0, "phase": "Studio (BSc+MSc Psicologia)", "ver": true}, {"sal": 0, "phase": "Studio (BSc+MSc Psicologia)", "ver": true}, {"sal": 0, "phase": "Studio (BSc+MSc Psicologia)", "ver": true}, {"sal": 0, "phase": "Studio (BSc+MSc Psicologia)", "ver": true}, {"sal": 83633, "phase": "Formazione FSP A1 (Cl. 9 Aum. 0)", "ver": true}, {"sal": 86738, "phase": "Formazione FSP A2 (Cl. 9 Aum. 1)", "ver": true}, {"sal": 89842, "phase": "Formazione FSP A3 (Cl. 9 Aum. 2)", "ver": true}, {"sal": 92947, "phase": "Formazione FSP A4 (Cl. 9 Aum. 3)", "ver": true}, {"sal": 96051, "phase": "Formazione FSP A5 (Cl. 9 Aum. 4)", "ver": true}, {"sal": 98638, "phase": "Post-FSP A1 (Cl. 10 con esp.)", "ver": true}, {"sal": 101972, "phase": "Post-FSP A2 (Cl. 10 con esp.)", "ver": true}, {"sal": 105306, "phase": "Post-FSP A3 (Cl. 10/11)", "ver": false}, {"sal": 108000, "phase": "Specialista FSP A4", "ver": false}, {"sal": 110500, "phase": "Specialista FSP A5", "ver": false}, {"sal": 113000, "phase": "Specialista FSP A6", "ver": false}, {"sal": 115500, "phase": "Specialista FSP A7", "ver": false}, {"sal": 118000, "phase": "Specialista FSP A8", "ver": false}], "be": [{"sal": 0, "phase": "Studio (BSc+MSc Psicologia)", "ver": true}, {"sal": 0, "phase": "Studio (BSc+MSc Psicologia)", "ver": true}, {"sal": 0, "phase": "Studio (BSc+MSc Psicologia)", "ver": true}, {"sal": 0, "phase": "Studio (BSc+MSc Psicologia)", "ver": true}, {"sal": 0, "phase": "Studio (BSc+MSc Psicologia)", "ver": true}, {"sal": 79350, "phase": "Formazione FSP A1 (GAV LB 17–18)", "ver": true}, {"sal": 82000, "phase": "Formazione FSP A2 (GAV LB 17–19)", "ver": true}, {"sal": 85400, "phase": "Formazione FSP A3 (GAV LB 18–19)", "ver": true}, {"sal": 89834, "phase": "Formazione FSP A4 (GAV LB 20 min)", "ver": true}, {"sal": 94609, "phase": "Formazione FSP A5 (GAV LB 21 min)", "ver": true}, {"sal": 99732, "phase": "Post-FSP A1 (GAV LB 22 min)", "ver": true}, {"sal": 105214, "phase": "Post-FSP A2 (GAV LB 23 min)", "ver": true}, {"sal": 111069, "phase": "Post-FSP A3 (GAV LB 24 min)", "ver": true}, {"sal": 114500, "phase": "Specialista FSP A4 (LB 23–24)", "ver": false}, {"sal": 118000, "phase": "Specialista FSP A5 (LB 23–24)", "ver": false}, {"sal": 121500, "phase": "Specialista FSP A6 (LB 23–24)", "ver": false}, {"sal": 125000, "phase": "Specialista FSP A7 (LB 23–24)", "ver": false}, {"sal": 128500, "phase": "Specialista FSP A8 (LB 23–24)", "ver": false}], "ti_cum": [0, 0, 0, 0, 0, 83633, 170371, 260213, 353160, 449211, 547849, 649821, 755127, 863127, 973627, 1086627, 1202127, 1320127], "be_cum": [0, 0, 0, 0, 0, 79350, 161350, 246750, 336584, 431193, 530925, 636139, 747208, 861708, 979708, 1101208, 1226208, 1354708]}, {"id": "diritto-avvocato", "label": "Diritto → Avvocatura (con brevetto)", "short": "Diritto (Avv.)", "color": "#1d4f91", "dash": "", "study_years": 5, "training_years": 2, "note": "5a BLaw+MLaw + 2a praticantato/esame (TI 24m, BE 18m+esame) + 11a avvocato", "ti": [{"sal": 0, "phase": "Studio (BLaw+MLaw)", "ver": true}, {"sal": 0, "phase": "Studio (BLaw+MLaw)", "ver": true}, {"sal": 0, "phase": "Studio (BLaw+MLaw)", "ver": true}, {"sal": 0, "phase": "Studio (BLaw+MLaw)", "ver": true}, {"sal": 0, "phase": "Studio (BLaw+MLaw)", "ver": true}, {"sal": 27300, "phase": "Praticantato studio A1 (Carta OATi)", "ver": true}, {"sal": 32500, "phase": "Praticantato studio A2 (Carta OATi)", "ver": true}, {"sal": 87500, "phase": "Neo-avvocato A1 (punto medio fascia)", "ver": false}, {"sal": 92500, "phase": "Avvocato A2 (punto medio fascia)", "ver": false}, {"sal": 97500, "phase": "Avvocato A3 (punto medio fascia)", "ver": false}, {"sal": 102000, "phase": "Avvocato A4", "ver": false}, {"sal": 106000, "phase": "Avvocato A5", "ver": false}, {"sal": 110000, "phase": "Avvocato A6", "ver": false}, {"sal": 114000, "phase": "Avvocato A7", "ver": false}, {"sal": 117000, "phase": "Avvocato A8", "ver": false}, {"sal": 120000, "phase": "Avvocato A9", "ver": false}, {"sal": 122500, "phase": "Avvocato A10", "ver": false}, {"sal": 125000, "phase": "Avvocato A11", "ver": false}], "be": [{"sal": 0, "phase": "Studio (BLaw+MLaw)", "ver": true}, {"sal": 0, "phase": "Studio (BLaw+MLaw)", "ver": true}, {"sal": 0, "phase": "Studio (BLaw+MLaw)", "ver": true}, {"sal": 0, "phase": "Studio (BLaw+MLaw)", "ver": true}, {"sal": 0, "phase": "Studio (BLaw+MLaw)", "ver": true}, {"sal": 38000, "phase": "Rechtspraktikum A1 (mix studio/trib.)", "ver": true}, {"sal": 21650, "phase": "Praticantato 6m trib. + 6m esame", "ver": true}, {"sal": 102500, "phase": "Neo-avvocato A1 (punto medio fascia)", "ver": false}, {"sal": 111000, "phase": "Avvocato A2 (punto medio fascia)", "ver": false}, {"sal": 120000, "phase": "Avvocato A3 (punto medio fascia)", "ver": false}, {"sal": 125000, "phase": "Avvocato A4", "ver": false}, {"sal": 129000, "phase": "Avvocato A5", "ver": false}, {"sal": 133000, "phase": "Avvocato A6", "ver": false}, {"sal": 136000, "phase": "Avvocato A7", "ver": false}, {"sal": 139000, "phase": "Avvocato A8", "ver": false}, {"sal": 141000, "phase": "Avvocato A9", "ver": false}, {"sal": 143000, "phase": "Avvocato A10", "ver": false}, {"sal": 145000, "phase": "Avvocato A11", "ver": false}], "ti_cum": [0, 0, 0, 0, 0, 27300, 59800, 147300, 239800, 337300, 439300, 545300, 655300, 769300, 886300, 1006300, 1128800, 1253800], "be_cum": [0, 0, 0, 0, 0, 38000, 59650, 162150, 273150, 393150, 518150, 647150, 780150, 916150, 1055150, 1196150, 1339150, 1484150]}, {"id": "diritto-giurista", "label": "Diritto → Giurista (senza brevetto)", "short": "Giurista", "color": "#0284c7", "dash": "6,4", "study_years": 5, "training_years": 0, "note": "5a BLaw+MLaw + 13a amministrazione/impresa (TI Cl. 9→10, BE GK 23)", "ti": [{"sal": 0, "phase": "Studio (BLaw+MLaw)", "ver": true}, {"sal": 0, "phase": "Studio (BLaw+MLaw)", "ver": true}, {"sal": 0, "phase": "Studio (BLaw+MLaw)", "ver": true}, {"sal": 0, "phase": "Studio (BLaw+MLaw)", "ver": true}, {"sal": 0, "phase": "Studio (BLaw+MLaw)", "ver": true}, {"sal": 83633, "phase": "Giurista II A1 (LStip Cl. 9 Aum. 0)", "ver": true}, {"sal": 86133, "phase": "Giurista A2 (proiez. Cl. 9/10)", "ver": false}, {"sal": 88633, "phase": "Giurista A3 (proiez. Cl. 9/10)", "ver": false}, {"sal": 91133, "phase": "Giurista A4 (proiez. Cl. 9/10)", "ver": false}, {"sal": 93633, "phase": "Giurista A5 (proiez. Cl. 9/10)", "ver": false}, {"sal": 96133, "phase": "Giurista A6 (proiez. Cl. 9/10)", "ver": false}, {"sal": 98633, "phase": "Giurista A7 (proiez. Cl. 9/10)", "ver": false}, {"sal": 101133, "phase": "Giurista A8 (proiez. Cl. 9/10)", "ver": false}, {"sal": 103633, "phase": "Giurista A9 (proiez. Cl. 9/10)", "ver": false}, {"sal": 106133, "phase": "Giurista A10 (proiez. Cl. 9/10)", "ver": false}, {"sal": 108633, "phase": "Giurista A11 (proiez. Cl. 9/10)", "ver": false}, {"sal": 111133, "phase": "Giurista A12 (proiez. Cl. 9/10)", "ver": false}, {"sal": 113633, "phase": "Giurista A13 (proiez. Cl. 9/10)", "ver": false}], "be": [{"sal": 0, "phase": "Studio (BLaw+MLaw)", "ver": true}, {"sal": 0, "phase": "Studio (BLaw+MLaw)", "ver": true}, {"sal": 0, "phase": "Studio (BLaw+MLaw)", "ver": true}, {"sal": 0, "phase": "Studio (BLaw+MLaw)", "ver": true}, {"sal": 0, "phase": "Studio (BLaw+MLaw)", "ver": true}, {"sal": 96601, "phase": "Giurista A1 (GK 23 6. VS)", "ver": true}, {"sal": 99301, "phase": "Giurista A2 (proiez. GK 23)", "ver": false}, {"sal": 102001, "phase": "Giurista A3 (proiez. GK 23)", "ver": false}, {"sal": 104701, "phase": "Giurista A4 (proiez. GK 23)", "ver": false}, {"sal": 107401, "phase": "Giurista A5 (proiez. GK 23)", "ver": false}, {"sal": 110101, "phase": "Giurista A6 (proiez. GK 23)", "ver": false}, {"sal": 112801, "phase": "Giurista A7 (proiez. GK 23)", "ver": false}, {"sal": 115501, "phase": "Giurista A8 (proiez. GK 23)", "ver": false}, {"sal": 118201, "phase": "Giurista A9 (proiez. GK 23)", "ver": false}, {"sal": 120901, "phase": "Giurista A10 (proiez. GK 23)", "ver": false}, {"sal": 123601, "phase": "Giurista A11 (proiez. GK 23)", "ver": false}, {"sal": 126301, "phase": "Giurista A12 (proiez. GK 23)", "ver": false}, {"sal": 129001, "phase": "Giurista A13 (proiez. GK 23)", "ver": false}], "ti_cum": [0, 0, 0, 0, 0, 83633, 169766, 258399, 349532, 443165, 539298, 637931, 739064, 842697, 948830, 1057463, 1168596, 1282229], "be_cum": [0, 0, 0, 0, 0, 96601, 195902, 297903, 402604, 510005, 620106, 732907, 848408, 966609, 1087510, 1211111, 1337412, 1466413]}, {"id": "farmacia-ospedale", "label": "Farmacia → Specialista FPH Ospedale", "short": "Farmacia Osp.", "color": "#0f766e", "dash": "", "study_years": 5, "training_years": 3, "note": "5a BSc+MSc/LM-13 + 3a FPH Ospedale + 10a farmacista ospedaliero", "ti": [{"sal": 0, "phase": "Studio (Farmacia)", "ver": true}, {"sal": 0, "phase": "Studio (Farmacia)", "ver": true}, {"sal": 0, "phase": "Studio (Farmacia)", "ver": true}, {"sal": 0, "phase": "Studio (Farmacia)", "ver": true}, {"sal": 0, "phase": "Studio (Farmacia)", "ver": true}, {"sal": 92000, "phase": "FPH Ospedale A1 (fascia 90–130k+)", "ver": false}, {"sal": 95000, "phase": "FPH Ospedale A2 (fascia 90–130k+)", "ver": false}, {"sal": 98000, "phase": "FPH Ospedale A3 (fascia 90–130k+)", "ver": false}, {"sal": 103632, "phase": "Post-FPH Ospedale A1 (rif. Cl. 13 min)", "ver": false}, {"sal": 106500, "phase": "Post-FPH Ospedale A2", "ver": false}, {"sal": 109500, "phase": "Post-FPH Ospedale A3", "ver": false}, {"sal": 112500, "phase": "Farmacista Osp. A4", "ver": false}, {"sal": 115000, "phase": "Farmacista Osp. A5", "ver": false}, {"sal": 117500, "phase": "Farmacista Osp. A6", "ver": false}, {"sal": 120000, "phase": "Farmacista Osp. A7", "ver": false}, {"sal": 122000, "phase": "Farmacista Osp. A8", "ver": false}, {"sal": 124000, "phase": "Farmacista Osp. A9", "ver": false}, {"sal": 126000, "phase": "Farmacista Osp. A10", "ver": false}], "be": [{"sal": 0, "phase": "Studio (Farmacia)", "ver": true}, {"sal": 0, "phase": "Studio (Farmacia)", "ver": true}, {"sal": 0, "phase": "Studio (Farmacia)", "ver": true}, {"sal": 0, "phase": "Studio (Farmacia)", "ver": true}, {"sal": 0, "phase": "Studio (Farmacia)", "ver": true}, {"sal": 92000, "phase": "FPH Ospedale A1 (LB 18–20 GAV)", "ver": false}, {"sal": 96000, "phase": "FPH Ospedale A2 (LB 18–20 GAV)", "ver": false}, {"sal": 100000, "phase": "FPH Ospedale A3 (LB 18–20 GAV)", "ver": false}, {"sal": 120000, "phase": "Post-FPH Ospedale A1 (LB 22 GAV)", "ver": false}, {"sal": 123000, "phase": "Post-FPH Ospedale A2 (LB 22 GAV)", "ver": false}, {"sal": 126000, "phase": "Post-FPH Ospedale A3 (LB 22 GAV)", "ver": false}, {"sal": 129000, "phase": "Farmacista Osp. A4 (LB 22 GAV)", "ver": false}, {"sal": 132000, "phase": "Farmacista Osp. A5 (LB 22 GAV)", "ver": false}, {"sal": 135000, "phase": "Farmacista Osp. A6 (LB 22 GAV)", "ver": false}, {"sal": 138000, "phase": "Farmacista Osp. A7 (LB 22 GAV)", "ver": false}, {"sal": 140500, "phase": "Farmacista Osp. A8 (LB 22 GAV)", "ver": false}, {"sal": 143000, "phase": "Farmacista Osp. A9 (LB 22 GAV)", "ver": false}, {"sal": 145000, "phase": "Farmacista Osp. A10 (LB 22 GAV)", "ver": false}], "ti_cum": [0, 0, 0, 0, 0, 92000, 187000, 285000, 388632, 495132, 604632, 717132, 832132, 949632, 1069632, 1191632, 1315632, 1441632], "be_cum": [0, 0, 0, 0, 0, 92000, 188000, 288000, 408000, 531000, 657000, 786000, 918000, 1053000, 1191000, 1331500, 1474500, 1619500]}, {"id": "farmacia-officina", "label": "Farmacia → Specialista FPH Officina", "short": "Farmacia Off.", "color": "#16a34a", "dash": "6,4", "study_years": 5, "training_years": 2, "note": "5a BSc+MSc/LM-13 + 2a FPH Officina + 11a specialista FPH", "ti": [{"sal": 0, "phase": "Studio (Farmacia)", "ver": true}, {"sal": 0, "phase": "Studio (Farmacia)", "ver": true}, {"sal": 0, "phase": "Studio (Farmacia)", "ver": true}, {"sal": 0, "phase": "Studio (Farmacia)", "ver": true}, {"sal": 0, "phase": "Studio (Farmacia)", "ver": true}, {"sal": 77500, "phase": "FPH Officina A1 (fascia 70–85k)", "ver": false}, {"sal": 80000, "phase": "FPH Officina A2 (fascia 70–85k)", "ver": false}, {"sal": 90000, "phase": "Post-FPH Officina A1 (fascia 85–95k)", "ver": false}, {"sal": 94000, "phase": "Post-FPH Officina A2 (fascia 88–100k)", "ver": false}, {"sal": 97500, "phase": "Post-FPH Officina A3 (fascia 90–105k+)", "ver": false}, {"sal": 100000, "phase": "Specialista FPH A4", "ver": false}, {"sal": 102000, "phase": "Specialista FPH A5", "ver": false}, {"sal": 104000, "phase": "Specialista FPH A6", "ver": false}, {"sal": 105500, "phase": "Specialista FPH A7", "ver": false}, {"sal": 107000, "phase": "Specialista FPH A8", "ver": false}, {"sal": 108000, "phase": "Specialista FPH A9", "ver": false}, {"sal": 109000, "phase": "Specialista FPH A10", "ver": false}, {"sal": 110000, "phase": "Specialista FPH A11", "ver": false}], "be": [{"sal": 0, "phase": "Studio (Farmacia)", "ver": true}, {"sal": 0, "phase": "Studio (Farmacia)", "ver": true}, {"sal": 0, "phase": "Studio (Farmacia)", "ver": true}, {"sal": 0, "phase": "Studio (Farmacia)", "ver": true}, {"sal": 0, "phase": "Studio (Farmacia)", "ver": true}, {"sal": 91000, "phase": "FPH Officina A1 (fascia 88.4–97.8k)", "ver": false}, {"sal": 95000, "phase": "FPH Officina A2 (fascia 88.4–97.8k)", "ver": false}, {"sal": 107200, "phase": "Post-FPH Officina A1 (fascia 104–110.5k)", "ver": false}, {"sal": 110000, "phase": "Post-FPH Officina A2 (fascia 105–115k)", "ver": false}, {"sal": 117500, "phase": "Post-FPH Officina A3 (fascia 110.5–125k)", "ver": false}, {"sal": 120000, "phase": "Specialista FPH A4", "ver": false}, {"sal": 122000, "phase": "Specialista FPH A5", "ver": false}, {"sal": 124000, "phase": "Specialista FPH A6", "ver": false}, {"sal": 125500, "phase": "Specialista FPH A7", "ver": false}, {"sal": 127000, "phase": "Specialista FPH A8", "ver": false}, {"sal": 128000, "phase": "Specialista FPH A9", "ver": false}, {"sal": 129000, "phase": "Specialista FPH A10", "ver": false}, {"sal": 130000, "phase": "Specialista FPH A11", "ver": false}], "ti_cum": [0, 0, 0, 0, 0, 77500, 157500, 247500, 341500, 439000, 539000, 641000, 745000, 850500, 957500, 1065500, 1174500, 1284500], "be_cum": [0, 0, 0, 0, 0, 91000, 186000, 293200, 403200, 520700, 640700, 762700, 886700, 1012200, 1139200, 1267200, 1396200, 1526200]}, {"id": "dfa-se", "label": "Insegnante SE (DFA Locarno)", "short": "Insegnante SE", "color": "#d97706", "dash": "", "study_years": 3, "training_years": 0, "note": "3a Bachelor DFA (180 ECTS) + 15a docente abilitato (100% FTE, ipotesi 1 scatto ogni 2 anni)", "ti": [{"sal": 0, "phase": "Studio (Bachelor DFA)", "ver": true}, {"sal": 0, "phase": "Studio (Bachelor DFA)", "ver": true}, {"sal": 0, "phase": "Studio (Bachelor DFA)", "ver": true}, {"sal": 80161, "phase": "Docente SE A1 (Cl. 6 Aum. 5, 1 scatto/2a)", "ver": true}, {"sal": 80161, "phase": "Docente SE A2 (Cl. 6 Aum. 5, 1 scatto/2a)", "ver": false}, {"sal": 82112, "phase": "Docente SE A3 (Cl. 6 Aum. 6, 1 scatto/2a)", "ver": false}, {"sal": 82112, "phase": "Docente SE A4 (Cl. 6 Aum. 6, 1 scatto/2a)", "ver": false}, {"sal": 84064, "phase": "Docente SE A5 (Cl. 6 Aum. 7, 1 scatto/2a)", "ver": false}, {"sal": 84064, "phase": "Docente SE A6 (Cl. 6 Aum. 7, 1 scatto/2a)", "ver": false}, {"sal": 85441, "phase": "Docente SE A7 (Cl. 6 Aum. 8, 1 scatto/2a)", "ver": false}, {"sal": 85441, "phase": "Docente SE A8 (Cl. 6 Aum. 8, 1 scatto/2a)", "ver": false}, {"sal": 86818, "phase": "Docente SE A9 (Cl. 6 Aum. 9, 1 scatto/2a)", "ver": false}, {"sal": 86818, "phase": "Docente SE A10 (Cl. 6 Aum. 9, 1 scatto/2a)", "ver": false}, {"sal": 88195, "phase": "Docente SE A11 (Cl. 6 Aum. 10, 1 scatto/2a)", "ver": false}, {"sal": 88195, "phase": "Docente SE A12 (Cl. 6 Aum. 10, 1 scatto/2a)", "ver": false}, {"sal": 89572, "phase": "Docente SE A13 (Cl. 6 Aum. 11, 1 scatto/2a)", "ver": false}, {"sal": 89572, "phase": "Docente SE A14 (Cl. 6 Aum. 11, 1 scatto/2a)", "ver": false}, {"sal": 90950, "phase": "Docente SE A15 (Cl. 6 Aum. 12, 1 scatto/2a)", "ver": false}], "be": [{"sal": 0, "phase": "Studio (Bachelor DFA)", "ver": true}, {"sal": 0, "phase": "Studio (Bachelor DFA)", "ver": true}, {"sal": 0, "phase": "Studio (Bachelor DFA)", "ver": true}, {"sal": 79891, "phase": "Docente Primarstufe A1 (GK 07, 1 scatto/2a)", "ver": true}, {"sal": 79891, "phase": "Docente Primarstufe A2 (GK 07, 1 scatto/2a)", "ver": false}, {"sal": 80790, "phase": "Docente Primarstufe A3 (GK 07, 1 scatto/2a)", "ver": false}, {"sal": 80790, "phase": "Docente Primarstufe A4 (GK 07, 1 scatto/2a)", "ver": false}, {"sal": 81688, "phase": "Docente Primarstufe A5 (GK 07, 1 scatto/2a)", "ver": false}, {"sal": 81688, "phase": "Docente Primarstufe A6 (GK 07, 1 scatto/2a)", "ver": false}, {"sal": 82587, "phase": "Docente Primarstufe A7 (GK 07, 1 scatto/2a)", "ver": false}, {"sal": 82587, "phase": "Docente Primarstufe A8 (GK 07, 1 scatto/2a)", "ver": false}, {"sal": 83486, "phase": "Docente Primarstufe A9 (GK 07, 1 scatto/2a)", "ver": false}, {"sal": 83486, "phase": "Docente Primarstufe A10 (GK 07, 1 scatto/2a)", "ver": false}, {"sal": 84385, "phase": "Docente Primarstufe A11 (GK 07, 1 scatto/2a)", "ver": false}, {"sal": 84385, "phase": "Docente Primarstufe A12 (GK 07, 1 scatto/2a)", "ver": false}, {"sal": 85283, "phase": "Docente Primarstufe A13 (GK 07, 1 scatto/2a)", "ver": false}, {"sal": 85283, "phase": "Docente Primarstufe A14 (GK 07, 1 scatto/2a)", "ver": false}, {"sal": 86182, "phase": "Docente Primarstufe A15 (GK 07, 1 scatto/2a)", "ver": false}], "ti_cum": [0, 0, 0, 80161, 160322, 242434, 324546, 408610, 492674, 578115, 663556, 750374, 837192, 925387, 1013582, 1103154, 1192726, 1283676], "be_cum": [0, 0, 0, 79891, 159782, 240572, 321362, 403050, 484738, 567325, 649912, 733398, 816884, 901269, 985654, 1070937, 1156220, 1242402]}];
+  const START_YEAR = 2027;
+  const state = {
+    canton: 'ti',
+    metric: 'cum',
+    horizon: 18,
+    enabled: new Set(TRACKS.map(t => t.id)),
+  };
+
+  const fmt = v => Math.round(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g, "'");
+  const fmtShort = v => v >= 1e6 ? (v / 1e6).toFixed(2).replace('.', ',') + 'M' : (Math.round(v / 1000) + 'k');
+
+  function buildSeriesBar() {
+    const bar = document.getElementById('series-bar');
+    bar.innerHTML = '';
+    TRACKS.forEach(t => {
+      const lbl = document.createElement('label');
+      lbl.className = 'series-chip';
+      const cb = document.createElement('input');
+      cb.type = 'checkbox';
+      cb.checked = state.enabled.has(t.id);
+      cb.addEventListener('change', () => {
+        if (cb.checked) state.enabled.add(t.id);
+        else if (state.enabled.size > 1) state.enabled.delete(t.id);
+        else cb.checked = true;
+        renderAll();
+      });
+      const sw = document.createElement('span');
+      sw.className = 'swatch';
+      sw.style.background = t.dash ? `repeating-linear-gradient(90deg, ${t.color} 0 6px, transparent 6px 9px)` : t.color;
+      const txt = document.createElement('span');
+      txt.textContent = t.short;
+      lbl.title = t.note;
+      lbl.append(cb, sw, txt);
+      bar.appendChild(lbl);
+    });
+  }
+
+  function bindSeg(id, key) {
+    document.querySelectorAll(`#${id} .seg-btn`).forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll(`#${id} .seg-btn`).forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        state[key] = key === 'horizon' ? Number(btn.dataset.val) : btn.dataset.val;
+        renderAll();
+      });
+    });
+  }
+
+  function overtakingYear(track, canton) {
+    const dfa = TRACKS.find(t => t.id === 'dfa-se');
+    if (track.id === 'dfa-se') return null;
+    for (let i = 0; i < state.horizon; i++) {
+      if (track[canton + '_cum'][i] > dfa[canton + '_cum'][i] && track[canton + '_cum'][i] > 0) return i + 1;
+    }
+    return null;
+  }
+
+  function renderChartSVG(canton, compact) {
+    const H = state.horizon;
+    const W = compact ? 620 : 1060;
+    const Ht = compact ? 410 : 470;
+    const ML = 68, MR = compact ? 132 : 185, MT = 42, MB = 52;
+    const PW = W - ML - MR, PH = Ht - MT - MB;
+
+    const active = TRACKS.filter(t => state.enabled.has(t.id));
+    let maxV = 100000;
+    active.forEach(t => {
+      const arr = state.metric === 'cum' ? t[canton + '_cum'].slice(0, H) : t[canton].slice(0, H).map(x => x.sal);
+      arr.forEach(v => { if (v > maxV) maxV = v; });
+    });
+    const step = state.metric === 'cum' ? (maxV > 1600000 ? 300000 : 200000) : (maxV > 140000 ? 30000 : 20000);
+    const yMax = Math.ceil(maxV / step) * step;
+
+    const sx = yr => ML + (yr / H) * PW;
+    const sy = v => MT + PH - (v / yMax) * PH;
+
+    const ns = 'http://www.w3.org/2000/svg';
+    const el = (tag, attrs = {}, text = null) => {
+      const e = document.createElementNS(ns, tag);
+      Object.entries(attrs).forEach(([k, v]) => e.setAttribute(k, v));
+      if (text !== null) e.textContent = text;
+      return e;
+    };
+
+    const svg = el('svg', { viewBox: `0 0 ${W} ${Ht}`, class: 'chart-svg' });
+
+    // Sfondo formazione max (Anni 0..12)
+    const x12 = sx(Math.min(12, H));
+    svg.appendChild(el('rect', { x: sx(0), y: MT, width: x12 - sx(0), height: PH, fill: '#f4f7fb', opacity: 0.7 }));
+    if (H > 12) svg.appendChild(el('rect', { x: x12, y: MT, width: sx(H) - x12, height: PH, fill: '#fdf6f6', opacity: 0.5 }));
+
+    // Griglia Y
+    for (let v = 0; v <= yMax; v += step) {
+      const y = sy(v);
+      svg.appendChild(el('line', { x1: ML, y1: y, x2: ML + PW, y2: y, stroke: '#e2e8f0', 'stroke-width': 1 }));
+      svg.appendChild(el('text', { x: ML - 8, y: y + 4, 'font-size': 11, fill: '#526071', 'text-anchor': 'end' }, v === 0 ? '0' : fmtShort(v)));
+    }
+
+    // Milestone verticali
+    [[3, 'DFA 3a', '#d97706'], [6, 'Med. 6a', '#b91c1c'], [12, 'FMH 12a', '#b91c1c']].forEach(([yr, lbl, col]) => {
+      if (yr <= H) {
+        const x = sx(yr);
+        svg.appendChild(el('line', { x1: x, y1: MT, x2: x, y2: MT + PH, stroke: col, 'stroke-dasharray': '3,3', opacity: 0.5 }));
+        svg.appendChild(el('text', { x, y: MT - 8, 'font-size': 10, 'font-weight': 600, fill: col, 'text-anchor': yr === H ? 'end' : 'middle' }, lbl));
+      }
+    });
+
+    // Asse X
+    const xStep = compact ? 3 : 2;
+    for (let yr = 0; yr <= H; yr += xStep) {
+      const x = sx(yr);
+      svg.appendChild(el('line', { x1: x, y1: MT + PH, x2: x, y2: MT + PH + 4, stroke: '#64748b' }));
+      svg.appendChild(el('text', { x, y: MT + PH + 18, 'font-size': 10.5, fill: '#334155', 'text-anchor': 'middle' }, `A${yr}`));
+      svg.appendChild(el('text', { x, y: MT + PH + 32, 'font-size': 9.5, fill: '#64748b', 'text-anchor': 'middle' }, START_YEAR + yr));
+    }
+
+    svg.appendChild(el('line', { x1: ML, y1: MT + PH, x2: ML + PW, y2: MT + PH, stroke: '#64748b', 'stroke-width': 1.2 }));
+    svg.appendChild(el('line', { x1: ML, y1: MT, x2: ML, y2: MT + PH, stroke: '#64748b', 'stroke-width': 1.2 }));
+
+    // Curve
+    const labels = [];
+    active.forEach(t => {
+      const arr = state.metric === 'cum' ? t[canton + '_cum'].slice(0, H) : t[canton].slice(0, H).map(x => x.sal);
+      const pts = [`${sx(0).toFixed(1)},${sy(0).toFixed(1)}`];
+      arr.forEach((v, i) => pts.push(`${sx(i + 1).toFixed(1)},${sy(v).toFixed(1)}`));
+      const pAttrs = { fill: 'none', stroke: t.color, 'stroke-width': 2.5, 'stroke-linejoin': 'round', points: pts.join(' ') };
+      if (t.dash) pAttrs['stroke-dasharray'] = t.dash;
+      svg.appendChild(el('polyline', pAttrs));
+      const endV = arr[arr.length - 1];
+      svg.appendChild(el('circle', { cx: sx(H), cy: sy(endV), r: 3.6, fill: t.color, stroke: '#fff', 'stroke-width': 1.1 }));
+      labels.push({ y: sy(endV), val: endV, short: t.short, color: t.color });
+    });
+
+    // Etichette finali con anti-collisione
+    labels.sort((a, b) => a.y - b.y);
+    const gap = compact ? 15 : 18;
+    const placed = [];
+    labels.forEach(d => {
+      let ly = d.y;
+      if (placed.length && ly - placed[placed.length - 1].ly < gap) ly = placed[placed.length - 1].ly + gap;
+      placed.push({ ...d, ly });
+    });
+    if (placed.length && placed[placed.length - 1].ly > MT + PH - 2) {
+      const shift = placed[placed.length - 1].ly - (MT + PH - 2);
+      placed.forEach(d => d.ly -= shift);
+    }
+    placed.forEach(d => {
+      svg.appendChild(el('text', {
+        x: ML + PW + 10, y: d.ly + 4, 'font-size': compact ? 10.2 : 11.2, 'font-weight': 600, fill: d.color
+      }, `${d.short}: ${fmtShort(d.val)}`));
+    });
+
+    // Hover crosshair interattivo
+    const hoverLine = el('line', { x1: 0, y1: MT, x2: 0, y2: MT + PH, stroke: '#1d4f91', 'stroke-width': 1, 'stroke-dasharray': '2,2', visibility: 'hidden' });
+    svg.appendChild(hoverLine);
+    const hit = el('rect', { x: ML, y: MT, width: PW, height: PH, fill: 'transparent', style: 'cursor:crosshair' });
+    const tip = document.getElementById('tooltip');
+
+    hit.addEventListener('mousemove', ev => {
+      const rect = svg.getBoundingClientRect();
+      const relX = ((ev.clientX - rect.left) / rect.width) * W;
+      const yr = Math.max(1, Math.min(H, Math.round(((relX - ML) / PW) * H)));
+      hoverLine.setAttribute('x1', sx(yr));
+      hoverLine.setAttribute('x2', sx(yr));
+      hoverLine.setAttribute('visibility', 'visible');
+      const rows = active.map(t => {
+        const info = t[canton][yr - 1];
+        const val = state.metric === 'cum' ? t[canton + '_cum'][yr - 1] : info.sal;
+        return { t, val, info };
+      }).sort((a, b) => b.val - a.val);
+      const cname = canton === 'ti' ? 'Canton Ticino' : 'Canton Berna';
+      const mname = state.metric === 'cum' ? 'Cumulato' : 'Annuo';
+      tip.innerHTML = `<div class="tooltip-hdr">Anno ${yr} (${START_YEAR + yr - 1}/${START_YEAR + yr}) — ${cname} · ${mname}</div>`
+        + rows.map(r => `<div class="tooltip-row"><span><span class="tooltip-dot" style="background:${r.t.color}"></span>${r.t.short}${r.info.ver || r.info.sal === 0 ? '' : '<span class="badge-proj">stima</span>'}</span><strong>CHF ${fmt(r.val)}</strong></div>`).join('');
+      tip.style.display = 'block';
+      const tx = ev.clientX + 16 + tip.offsetWidth > window.innerWidth ? ev.clientX - tip.offsetWidth - 16 : ev.clientX + 16;
+      const ty = Math.min(window.innerHeight - tip.offsetHeight - 12, Math.max(12, ev.clientY - 20));
+      tip.style.left = tx + 'px';
+      tip.style.top = ty + 'px';
+    });
+    hit.addEventListener('mouseleave', () => {
+      hoverLine.setAttribute('visibility', 'hidden');
+      tip.style.display = 'none';
+    });
+    svg.appendChild(hit);
+    return svg;
+  }
+
+  function renderTables() {
+    const H = state.horizon;
+    const active = TRACKS.filter(t => state.enabled.has(t.id));
+    const kpi = document.getElementById('kpi-table');
+    const cList = state.canton === 'both' ? ['ti', 'be'] : [state.canton];
+
+    if (cList.length === 1) {
+      const c = cList[0];
+      const rows = [...active].sort((a, b) => b[c + '_cum'][H - 1] - a[c + '_cum'][H - 1]);
+      kpi.innerHTML = `<thead><tr><th>Pos.</th><th>Percorso</th><th class="num">Cumulato Anno ${H}</th><th class="num">Stipendio Anno ${H}</th><th>Anni studio + form.</th><th>Sorpasso su DFA</th></tr></thead><tbody>`
+        + rows.map((t, idx) => {
+          const ov = overtakingYear(t, c);
+          const ovTxt = t.id === 'dfa-se' ? '—' : (ov ? `Anno ${ov} (${START_YEAR + ov - 1})` : 'Mai');
+          return `<tr><td>${idx + 1}°</td><td><span class="tooltip-dot" style="background:${t.color}"></span><strong>${t.label}</strong></td><td class="num"><strong>CHF ${fmt(t[c + '_cum'][H - 1])}</strong></td><td class="num">CHF ${fmt(t[c][H - 1].sal)}</td><td>${t.study_years}a + ${t.training_years}a</td><td>${ovTxt}</td></tr>`;
+        }).join('') + '</tbody>';
+    } else {
+      const rows = [...active].sort((a, b) => b.ti_cum[H - 1] - a.ti_cum[H - 1]);
+      kpi.innerHTML = `<thead><tr><th>Percorso</th><th class="num">TI Cumulato A${H}</th><th class="num">BE Cumulato A${H}</th><th class="num">Diff. BE vs TI</th><th>Sorpasso DFA (TI / BE)</th></tr></thead><tbody>`
+        + rows.map(t => {
+          const tiV = t.ti_cum[H - 1], beV = t.be_cum[H - 1], diff = beV - tiV;
+          const ovT = t.id === 'dfa-se' ? '—' : (overtakingYear(t, 'ti') ? 'A' + overtakingYear(t, 'ti') : 'Mai');
+          const ovB = t.id === 'dfa-se' ? '—' : (overtakingYear(t, 'be') ? 'A' + overtakingYear(t, 'be') : 'Mai');
+          return `<tr><td><span class="tooltip-dot" style="background:${t.color}"></span><strong>${t.label}</strong></td><td class="num">CHF ${fmt(tiV)}</td><td class="num">CHF ${fmt(beV)}</td><td class="num"><strong>${diff >= 0 ? '+' : '−'}CHF ${fmt(Math.abs(diff))}</strong></td><td>${ovT} / ${ovB}</td></tr>`;
+        }).join('') + '</tbody>';
+    }
+
+    // Tabella anno per anno per il primo cantone attivo
+    const det = document.getElementById('detail-table');
+    const dc = cList[0];
+    const cname = dc === 'ti' ? 'Canton Ticino' : 'Canton Berna';
+    det.innerHTML = `<thead><tr><th>Anno (${cname})</th>` + active.map(t => `<th class="num">${t.short}</th>`).join('') + '</tr></thead><tbody>'
+      + Array.from({ length: H }, (_, yr) => {
+        const lbl = `<strong>A${yr + 1}</strong> (${START_YEAR + yr})${yr === 11 ? ' · <em>Fine FMH</em>' : ''}`;
+        return `<tr><td>${lbl}</td>` + active.map(t => {
+          const info = t[dc][yr];
+          const val = state.metric === 'cum' ? t[dc + '_cum'][yr] : info.sal;
+          const sub = state.metric === 'cum' ? `annuo ${fmt(info.sal)}` : `cum. ${fmt(t[dc + '_cum'][yr])}`;
+          const est = info.ver || info.sal === 0 ? '' : '<span class="tag-est">stima</span>';
+          return `<td class="num" title="${info.phase}"><strong>${fmt(val)}</strong>${est}<br><small style="color:#64748b">${sub}</small></td>`;
+        }).join('') + '</tr>';
+      }).join('') + '</tbody>';
+  }
+
+  function renderAll() {
+    const grid = document.getElementById('charts-grid');
+    grid.innerHTML = '';
+    const isBoth = state.canton === 'both';
+    grid.classList.toggle('split', isBoth);
+    const list = isBoth ? ['ti', 'be'] : [state.canton];
+    list.forEach(c => {
+      const card = document.createElement('div');
+      card.className = 'chart-card';
+      const title = document.createElement('div');
+      title.className = 'chart-title';
+      title.textContent = (c === 'ti' ? 'Canton Ticino' : 'Canton Berna') + ' — ' + (state.metric === 'cum' ? 'Guadagno cumulato lordo (CHF)' : 'Stipendio annuo lordo (CHF)');
+      card.appendChild(title);
+      card.appendChild(renderChartSVG(c, isBoth));
+      grid.appendChild(card);
+    });
+    renderTables();
+  }
+
+  buildSeriesBar();
+  bindSeg('ctrl-canton', 'canton');
+  bindSeg('ctrl-metric', 'metric');
+  bindSeg('ctrl-horizon', 'horizon');
+  renderAll();
+  </script>
+</body>
+</html>
